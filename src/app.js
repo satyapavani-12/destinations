@@ -200,7 +200,7 @@ async function boot() {
         const brandSub = document.querySelector(".brand-sub");
         if (brandTitle) {
           brandTitle.textContent =
-            lang === "te" ? t("te", "stateTs") : t(lang, "stateAp");
+            state === "ts" ? t(lang, "stateTs") : t(lang, "stateAp");
         }
         if (brandSub) {
           const total =
@@ -456,7 +456,7 @@ async function boot() {
   const brandMark = document.getElementById("brand-mark");
   const brandLang = ui.getLang();
   if (brandTitle) {
-    brandTitle.textContent = brandLang === "te" ? t("te", "stateTs") : t(brandLang, "stateAp");
+    brandTitle.textContent = state === "ts" ? t(brandLang, "stateTs") : t(brandLang, "stateAp");
   }
   if (brandSub) {
     const total = data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0);
