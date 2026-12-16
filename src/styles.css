@@ -986,8 +986,8 @@ body[data-lang="te"] .card-title {
   }
 
   .search {
-    flex: 1 1 auto;
-    max-width: none;
+    flex: 0 1 auto;
+    max-width: 170px;
   }
 
   .segmented {
@@ -996,6 +996,18 @@ body[data-lang="te"] .card-title {
 
   .rail-toggle {
     display: grid;
+    margin-left: 8px;
+  }
+
+  .lang-toggle {
+    margin-left: 8px;
+  }
+
+  .topbar-actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
   }
 
   .rail {
@@ -1009,6 +1021,7 @@ body[data-lang="te"] .card-title {
     opacity: 1;
     pointer-events: none;
     transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 200ms ease;
+    z-index: 30;
   }
 
   .rail.is-open {
@@ -1026,7 +1039,7 @@ body[data-lang="te"] .card-title {
   }
 
   .card-media {
-    max-height: 90px;
+    max-height: 70px;
     aspect-ratio: auto;
   }
 
