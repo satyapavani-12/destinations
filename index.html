@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Andhra Pradesh 3D Explorer — 228 destinations</title>
+    <title>Destinations 3D Explorer — Andhra Pradesh &amp; Telangana</title>
     <meta
       name="description"
-      content="An interactive 3D map of Andhra Pradesh. Explore 228 destinations across 26 districts in terrain, satellite and street view."
+      content="An interactive 3D atlas of destinations across Andhra Pradesh and Telangana. Choose a state from the dropdown and explore every destination pinned on satellite terrain."
     />
     <link
       rel="icon"
@@ -21,13 +21,21 @@
     <div class="vignette" aria-hidden="true"></div>
 
     <header class="topbar">
-      <a class="brand" href="#/" aria-label="Andhra Pradesh 3D Explorer — home">
-        <span class="brand-mark" aria-hidden="true">ఆం</span>
+      <a class="brand" href="#/" aria-label="Destinations 3D Explorer — home">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true">ఆం</span>
         <span class="brand-text">
-          <span class="brand-title" data-i18n="brand">Andhra Pradesh</span>
-          <span class="brand-sub" data-i18n="brandSub">228 places · 3D atlas</span>
+          <span class="brand-title">Andhra Pradesh</span>
+          <span class="brand-sub" data-i18n="brandSub">destinations · 3D atlas</span>
         </span>
       </a>
+
+      <div class="state-selector" role="group" aria-label="Choose state">
+        <label class="state-label" data-i18n="stateLabel">State</label>
+        <select id="state-select" aria-label="Choose state">
+          <option value="ap">Andhra Pradesh</option>
+          <option value="ts">Telangana</option>
+        </select>
+      </div>
 
       <div class="search" role="search">
         <svg viewBox="0 0 24 24" aria-hidden="true" class="search-icon">
@@ -40,8 +48,8 @@
           autocomplete="off"
           spellcheck="false"
           data-i18n-placeholder="searchPlaceholder"
-          placeholder="Search 228 places…"
-          aria-label="Search places"
+          placeholder="Search destinations…"
+          aria-label="Search destinations"
         />
         <button id="search-clear" class="search-clear" type="button" hidden aria-label="Clear search">
           ×
@@ -54,22 +62,7 @@
           <button type="button" data-mode="terrain" data-i18n="terrain">Terrain</button>
           <button type="button" data-mode="streets" data-i18n="streets">Streets</button>
         </div>
-        <div class="segmented" id="category-filter" role="group" data-i18n-aria="categoryLabel" hidden>
-          <button type="button" data-cat="" data-i18n="categoryAll" class="active">All</button>
-          <button type="button" data-cat="temple" data-i18n="catTemple">Temple</button>
-          <button type="button" data-cat="beach" data-i18n="catBeach">Beach</button>
-          <button type="button" data-cat="waterfall" data-i18n="catWaterfall">Waterfall</button>
-          <button type="button" data-cat="fort" data-i18n="catFort">Fort</button>
-          <button type="button" data-cat="cave" data-i18n="catCave">Cave</button>
-          <button type="button" data-cat="wildlife" data-i18n="catWildlife">Wildlife</button>
-          <button type="button" data-cat="hill" data-i18n="catHill">Hill</button>
-          <button type="button" data-cat="lake" data-i18n="catLake">Lake</button>
-          <button type="button" data-cat="museum" data-i18n="catMuseum">Museum</button>
-          <button type="button" data-cat="craft" data-i18n="catCraft">Craft</button>
-          <button type="button" data-cat="other" data-i18n="catOther">Other</button>
-        </div>
         <button id="lang-toggle" class="lang-toggle" type="button" lang="te">తెలుగు</button>
-        <button id="state-toggle" class="state-toggle" type="button" data-state="ap" aria-label="Switch state">Andhra Pradesh</button>
         <button id="rail-toggle" class="rail-toggle" type="button" aria-expanded="true" data-i18n-aria="districts">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg>
         </button>

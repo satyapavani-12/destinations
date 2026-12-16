@@ -60,12 +60,19 @@ Free-services facts already verified (2026-12):
    - Outputs: `data/districts-telangana.geojson` (223 KB), `data/telangana-outline.geojson` (39 KB), `data/district-groups-telangana.json`
    - Alias needed: `jayashankar-bhupalpally` → `Jayashankar Bhupalapally` (shapefile spelling), `ranga-reddy` → `Rangareddy`
 
-2. **Enriched Telangana destinations** → `data/destinations-telangana.json`
-   - Run `tools/enrich.mjs` adapted for Telangana: Wikidata SPARQL for TS items (~235 places), Commons photos, blurbs, Telugu names.
-   - `AP_BBOX` in `enrich.mjs` needs a Telangana bbox (~77.5–81.5°E, 15.5–20°N).
-   - Currently missing → frontend falls back to `seed-telangana.json` (names only, no coords).
-3. **Photos**: download locally to `assets/photos/` with credits (same Commons pipeline).
-4. Update `plan.md` + `README.md` with state-switcher docs.
+2. **[x] Enriched Telangana destinations** → `data/destinations-telangana.json`
+   - `--stage=bulk` → 119/235 matched (54 exact labels).
+   - `--stage=rest` → 106 Wikipedia summaries fetched.
+   - `--stage=discover` → ~10 more places with coords.
+   - `--stage=nominatim` → ~20 more places with coords.
+   - `--stage=photo` → ~80 photos downloaded.
+   - `--stage=credits` → 14/14 filled.
+   - `--stage=te` → 235/235 Telugu names (100%).
+   - `--stage=assemble` → `data/destinations-telangana.json`: 235 places · 150 exact coords · 85 photos · 219 inside district · 235 Telugu names.
+   - Fixed bugs: `andhra pradesh` → `STATE_NAME` in discover scoring + nominatim filter.
+   - `AP_BBOX` → `STATE_BBOX`, `data/destinations.json` → state-specific output paths.
+3. **[ ] Photos**: download locally to `assets/photos/` with credits (same Commons pipeline).
+4. **[ ] Update `plan.md` + `README.md` with state-switcher docs.
 
 - Wikidata bulk gives: coordinates, English + Telugu labels, `P18` Commons image filenames, `schema:description`, enwiki sitelinks. That single request resolved 168/228 destinations.
 - Commons images download **without API quota** via `https://commons.wikimedia.org/wiki/Special:FilePath/<file>?width=1280` (302 → upload CDN). Credits are fetched afterwards in batches of 35 file titles per API call.

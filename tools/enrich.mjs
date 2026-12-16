@@ -22,12 +22,10 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const CACHE_PATH = resolve(ROOT, "data/raw/enrich-cache.json");
-const BULK_PATH = resolve(ROOT, "data/raw/wikidata-ap.json");
 const PHOTO_DIR = resolve(ROOT, "assets/photos");
 const UA = "AP3DExplorerBuild/0.2 (personal offline travel-map project)";
-const AP_BBOX = [76.5, 12.5, 85.5, 20.0]; // minLon, minLat, maxLon, maxLat
 
+// ---- state selection ----------------------------------------------------
 const args = Object.fromEntries(
   process.argv.slice(2).map((arg) => {
     const [key, value = "true"] = arg.replace(/^--/, "").split("=");
@@ -37,6 +35,25 @@ const args = Object.fromEntries(
 const LIMIT = args.limit ? Number(args.limit) : Infinity;
 const ONLY_STAGE = args.stage && args.stage !== "all" ? args.stage : null;
 const wants = (stage) => !ONLY_STAGE || ONLY_STAGE === stage;
+
+const STATE = (args.state ?? "ap").toLowerCase();
+const IS_TS = STATE === "telangana";
+const STATE_NAME = IS_TS ? "Telangana" : "Andhra Pradesh";
+const STATE_CODE = IS_TS ? "telangana" : "ap";
+
+// Wikidata Q ID for the state (used in the bulk SPARQL P131+ query)
+const STATE_QID = IS_TS ? "Q677037" : "Q1159";
+
+// State bounding box (minLon, minLat, maxLon, maxLat)
+const STATE_BBOX = IS_TS ? [77.5, 15.5, 81.5, 20.0] : [76.5, 12.5, 85.5, 20.0];
+
+const BULK_PATH = resolve(ROOT, `data/raw/wikidata-${STATE_CODE}.json`);
+const CACHE_PATH = resolve(ROOT, `data/raw/enrich-cache-${STATE_CODE}.json`);
+const OUT_PATH = resolve(ROOT, `data/destinations-${IS_TS ? "telangana" : ""}.json`);
+const DISTRICTS_PATH = resolve(ROOT, `data/districts-${IS_TS ? "telangana" : ""}.geojson`);
+const OUTLINE_PATH = resolve(ROOT, `data/${IS_TS ? "telangana-outline" : "ap-outline"}.geojson`);
+const GROUPS_PATH = resolve(ROOT, `data/district-groups-${IS_TS ? "telangana" : ""}.json`);
+const SEED_PATH = resolve(ROOT, `data/seed-${IS_TS ? "telangana" : ""}.json`);
 
 // ---------------------------------------------------------------- utilities
 const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
@@ -71,7 +88,7 @@ function similarity(a, b) {
 }
 
 const inBbox = ([lon, lat]) =>
-  lon >= AP_BBOX[0] && lon <= AP_BBOX[2] && lat >= AP_BBOX[1] && lat <= AP_BBOX[3];
+  lon >= STATE_BBOX[0] && lon <= STATE_BBOX[2] && lat >= STATE_BBOX[1] && lat <= STATE_BBOX[3];
 
 function pointInGeometry(point, geometry) {
   const [x, y] = point;
@@ -293,7 +310,7 @@ function nearGeometry(point, geometry, pad = 0.14) {
 // --------------------------------------------------------------- stage: bulk
 const BULK_QUERY = `
 SELECT ?item ?label ?coord ?image ?teLabel ?desc ?enwiki WHERE {
-  ?item wdt:P131+ wd:Q1159 ;
+  ?item wdt:P131+ wd:${STATE_QID} ;
         wdt:P625 ?coord ;
         rdfs:label ?label .
   FILTER(lang(?label) = "en")
@@ -597,13 +614,13 @@ function spreadDuplicates(places) {
 
 // --------------------------------------------------------------- main
 async function main() {
-  const seed = await loadJson(resolve(ROOT, "data/seed.json"), null);
-  if (!seed) throw new Error("data/seed.json missing — run tools/parse.mjs first");
+  const seed = await loadJson(SEED_PATH, null);
+  if (!seed) throw new Error(`data/seed-${STATE_CODE}.json missing — run tools/parse.mjs --state=${STATE} first`);
 
-  const { groups = [] } = await loadJson(resolve(ROOT, "data/district-groups.json"), { groups: [] });
+  const { groups = [] } = await loadJson(GROUPS_PATH, { groups: [] });
   const groupById = new Map(groups.map((group) => [group.id, group]));
-  const districtsGeo = await loadJson(resolve(ROOT, "data/districts.geojson"), { features: [] });
-  const outline = await loadJson(resolve(ROOT, "data/ap-outline.geojson"), null);
+  const districtsGeo = await loadJson(DISTRICTS_PATH, { features: [] });
+  const outline = await loadJson(OUTLINE_PATH, null);
   const featureById = new Map(districtsGeo.features.map((f) => [f.properties.id, f]));
 
   const cache = await loadJson(CACHE_PATH, { version: 3, places: {} });
@@ -755,13 +772,13 @@ async function main() {
     console.log(`discover: ${pending.length} places need a lookup`);
     for (const [index, place] of pending.entries()) {
       const entry = (cache.places[place.id] ??= {});
-      const results = await wikipediaSearchREST(`${place.name} ${place.districtName} Andhra Pradesh`);
+      const results = await wikipediaSearchREST(`${place.name} ${place.districtName} ${STATE_NAME}`);
       const best = results
         .map((result) => ({
           ...result,
           score:
             similarity(result.title, place.name) +
-            (/andhra pradesh/i.test(result.description) ? 0.15 : 0),
+            (new RegExp(STATE_NAME, "i").test(result.description) ? 0.15 : 0),
         }))
         .sort((a, b) => b.score - a.score)[0];
 
@@ -799,8 +816,8 @@ async function main() {
     for (const [index, place] of pending.entries()) {
       const entry = (cache.places[place.id] ??= {});
       const queries = [
-        `${place.name}, ${place.districtName} district, Andhra Pradesh, India`,
-        `${place.name}, Andhra Pradesh, India`,
+        `${place.name}, ${place.districtName} district, ${STATE_NAME}, India`,
+        `${place.name}, ${STATE_NAME}, India`,
       ];
       for (const query of queries) {
         const url =
@@ -814,7 +831,8 @@ async function main() {
           }))
           .find(
             (row) =>
-              inBbox(row.coords) && /andhra pradesh/i.test(String(row.label ?? "")),
+              inBbox(row.coords) &&
+              new RegExp(STATE_NAME, "i").test(String(row.label ?? "")),
           );
         if (hit) {
           entry.coords = hit.coords;
@@ -855,7 +873,7 @@ async function main() {
       }
 
       if (!src) {
-        const openverse = await openverseSearch(`${place.name} Andhra Pradesh`);
+        const openverse = await openverseSearch(`${place.name} ${STATE_NAME}`);
         if (openverse?.url) {
           src = await downloadPhoto(place.id, openverse.url);
           if (src) source = `openverse:${openverse.source}`;
@@ -1067,9 +1085,9 @@ async function main() {
       },
       districts: out,
     };
-    await saveJson(resolve(ROOT, "data/destinations.json"), payload);
+    await saveJson(OUT_PATH, payload);
     console.log(
-      `wrote data/destinations.json — ${payload.meta.total} places · ` +
+      `wrote data/destinations${IS_TS ? "-telangana" : ""}.json — ${payload.meta.total} places · ` +
         `${stats.exact} exact coords · ${stats.photos} photos · ` +
         `${stats.inside} inside their district · ${stats.te} Telugu names`,
     );

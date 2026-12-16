@@ -1,0 +1,5288 @@
+{
+  "version": 3,
+  "places": {
+    "gayatri-waterfalls": {
+      "item": null,
+      "coords": [
+        78.58333306,
+        19.01666694
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "waterfall",
+      "wikiTitle": "Gayatri Waterfalls",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gayatri_Waterfalls",
+      "blurb": "Gayatri Waterfalls is one of the several waterfalls around Adilabad district, along with Kuntala Waterfall and Pochera Falls. The waterfall is situated in a remote, forested area and is located approximately 5 km from Tarnam Khurd, near Neredigonda in Adilabad district of the Indian state of Telangana.",
+      "pageImage": null,
+      "discoverDone": true,
+      "photoDone": true,
+      "nameTe": "గాయత్రీ వాటర్ఫాల్స్",
+      "teDone": true
+    },
+    "jainath-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "జైనథ్ టెంపుల్",
+      "teDone": true
+    },
+    "kuntala-waterfalls": {
+      "item": {
+        "id": "Q3765318",
+        "label": "Kuntala",
+        "te": "కుంటాల జలపాతం",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kuntala_Mandal",
+        "images": []
+      },
+      "coords": [
+        79.101388888,
+        19.173333333
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Kuntala is a village and mandal in Nirmal district in the Indian state of Telangana. Kuntala mandal headquarters is Kuntala. Kuntala mandal is different from Kuntala Waterfall.",
+      "wikiTitle": "Kuntala Mandal",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kuntala_Mandal",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "కుంటాల జలపాతం",
+      "teDone": true
+    },
+    "nagoba-temple-and-jatara-keslapur": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "నాగోబా టెంపుల్ అండ్ జాతర",
+      "teDone": true
+    },
+    "pochera-waterfalls": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పొచ్చెర వాటర్ఫాల్స్",
+      "teDone": true
+    },
+    "kinnerasani-wildlife-sanctuary-and-dam": {
+      "item": {
+        "id": "Q6414074",
+        "label": "Kinnerasani Wildlife Sanctuary",
+        "te": "కిన్నెరసాని వన్యప్రాణుల అభయారణ్యం",
+        "desc": "wildlife sanctuary in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kinnerasani_Wildlife_Sanctuary",
+        "images": [
+          "View from a dam in Kinnarsani WS, AP W IMG 5776.jpg"
+        ]
+      },
+      "coords": [
+        80.559,
+        17.775
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "blurb": "Kinnerasani Wildlife Sanctuary is a forest located in Bhadradri Kothagudem district, Telangana, India. The wildlife sanctuary is spread over an area of 635.40 km2 with the picturesque Kinnerasani Lake with densely forested islands in the middle of the sanctuary. It is 15 km (9.3 mi) from the district's headquarters is in Kothagudem and 25 km (16 mi) from temple town Bhadrachalam.",
+      "wikiTitle": "Kinnerasani Wildlife Sanctuary",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kinnerasani_Wildlife_Sanctuary",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/View_from_a_dam_in_Kinnarsani_WS%2C_AP_W_IMG_5776.jpg/330px-View_from_a_dam_in_Kinnarsani_WS%2C_AP_W_IMG_5776.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/kinnerasani-wildlife-sanctuary-and-dam.jpg",
+        "source": "commons-p18",
+        "credit": "J.M.Garg, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "View from a dam in Kinnarsani WS, AP W IMG 5776.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "కిన్నెరసాని వన్యప్రాణుల అభయారణ్యం",
+      "teDone": true
+    },
+    "parnashala": {
+      "item": null,
+      "coords": [
+        80.9181588,
+        17.9161882
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Government Homoeo Dispensary, Parnashala (NRHM), Chinna Bandirevu, Dummugudem mandal, Bhadradri Kothagudem, Telangana, 507137, India",
+      "photoDone": true,
+      "nameTe": "పర్ణశాల",
+      "teDone": true
+    },
+    "sri-sita-ramachandra-swamy-temple-bhadrachalam": {
+      "item": {
+        "id": "Q759204",
+        "label": "Bhadrachalam",
+        "te": "భద్రాచలం",
+        "desc": "census town in Bhadrachalam mandal of Bhadradri Kottagudem district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Bhadrachalam",
+        "images": [
+          "Sri sita rama temple bhadrachalam sunset view.jpg",
+          "A View of Bhadrachalam Gopuram.JPG"
+        ]
+      },
+      "coords": [
+        80.882645313,
+        17.666903835
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Bhadrachalam is a census town in Bhadradri Kothagudem district in the Indian state of Telangana. It is an important Hindu pilgrimage town with the Bhadrachalam Temple of Rama, situated on the banks of Godavari River. It is located 325 kilometres (202 mi) east of state capital, Hyderabad,115 kilometres (71 mi) from Khammam,178 kilometres (111 mi) from Suryapet,180 kilometres (112 mi) from Warangal,187 kilometres (116 mi) from Vijayawada, 220 kilometres (137 mi) and 350 kilometres (217 mi) from Visakhapatnam.",
+      "wikiTitle": "Bhadrachalam",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bhadrachalam",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sri_sita_rama_temple_bhadrachalam_temple_view.jpg/330px-Sri_sita_rama_temple_bhadrachalam_temple_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/sri-sita-ramachandra-swamy-temple-bhadrachalam.jpg",
+        "source": "commons-p18",
+        "credit": "WithShivaram, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Sri sita rama temple bhadrachalam sunset view.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "భద్రాచలం",
+      "teDone": true
+    },
+    "dummugudem-lift-irrigation": {
+      "item": {
+        "id": "Q3426011",
+        "label": "Dummugudem",
+        "te": "దుమ్ముగూడెం",
+        "desc": "human settlement in Dummugudem mandal, Bhadradri Kothagudem district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Dummugudem",
+        "images": [
+          "Dummugudem Barrage on Godavari Khammam District.jpg"
+        ]
+      },
+      "coords": [
+        80.85,
+        17.85
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Dummugudem is a village in Bhadradri Kothagudem district of the Indian state of Telangana. It is located in Dummugudem mandal of Bhadrachalam revenue division.",
+      "wikiTitle": "Dummugudem",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dummugudem",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Dummugudem_Barrage_on_Godavari_Khammam_District.jpg/330px-Dummugudem_Barrage_on_Godavari_Khammam_District.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/dummugudem-lift-irrigation.jpg",
+        "source": "commons-p18",
+        "credit": "Adityamadhav83, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Dummugudem Barrage on Godavari Khammam District.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "దుమ్ముగూడెం",
+      "teDone": true
+    },
+    "nava-bharat-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "నవ భారత్ టెంపుల్",
+      "teDone": true
+    },
+    "pedhamma-temple": {
+      "item": null,
+      "coords": [
+        79.4273865,
+        17.8588963
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Pedhamma thalli temple area, Zaffergadh mandal, Jangaon, Telangana, India",
+      "photoDone": true,
+      "nameTe": "పెద్దమ్మ టెంపుల్",
+      "teDone": true
+    },
+    "bhadrakali-lake": {
+      "item": null,
+      "coords": [
+        79.5801374,
+        17.9899811
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Bhadrakali Lake, Nakkala Gutta, Hanamkonda, Hanamkonda mandal, Hanumakonda, Telangana, 506371, India",
+      "photoDone": true,
+      "nameTe": "భద్రకాళి లేక్",
+      "teDone": true
+    },
+    "bhadrakali-temple": {
+      "item": {
+        "id": "Q16342368",
+        "label": "Bhadrakali Temple",
+        "te": "భద్రకాళీ దేవాలయం (వరంగల్)",
+        "desc": "Hindu temple in Warangal, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Bhadrakali_Temple,_Warangal",
+        "images": [
+          "Bhadrakali Temple, Warangal.jpg"
+        ]
+      },
+      "coords": [
+        79.5828,
+        17.9949
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Bhadrakali Temple is one of the oldest temples for Goddess Bhadrakali, situated on a hilltop in the city of Warangal, Telangana, India.",
+      "wikiTitle": "Bhadrakali Temple, Warangal",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bhadrakali_Temple%2C_Warangal",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bhadrakali_Temple%2C_Warangal.jpg/330px-Bhadrakali_Temple%2C_Warangal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/bhadrakali-temple.jpg",
+        "source": "commons-p18",
+        "credit": "Warangalite, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Bhadrakali Temple, Warangal.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "భద్రకాళీ దేవాలయం (వరంగల్)",
+      "teDone": true
+    },
+    "kakatiya-musical-garden": {
+      "item": {
+        "id": "Q48727737",
+        "label": "Kakatiya Musical Garden",
+        "te": "కాకతీయ మ్యూజికల్ గార్డెన్",
+        "desc": "park in Hanamakonda, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kakatiya_Musical_Garden",
+        "images": []
+      },
+      "coords": [
+        79.5886,
+        17.9909
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Kakatiya Musical Garden is a musical garden located near the Bhadrakali temple in Warangal, Telangana.",
+      "wikiTitle": "Kakatiya Musical Garden",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Musical_Garden",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "కాకతీయ మ్యూజికల్ గార్డెన్",
+      "teDone": true
+    },
+    "kakatiya-rock-garden": {
+      "item": {
+        "id": "Q17151930",
+        "label": "Kakatiya Kala Thoranam",
+        "te": "కాకతీయ కళా తోరణం",
+        "desc": "building in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+        "images": [
+          "Warangal fort.jpg"
+        ]
+      },
+      "coords": [
+        79.6161,
+        17.9563
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Kakatiya Kala Thoranam is a historical arch in the Warangal district, of the Indian state of Telangana. The Warangal Fort has four ornamental gates which originally formed the gates to the ruins of the great Shiva temple which are known as Kakatiya Kala Thoranam or Warangal Gates. The architectural feature of these historical arches of the Warangal Fort has been adopted as the symbol of the Kakatiya Dynasty and has been officially incorporated as the Emblem of Telangana for the state of Telangana.",
+      "wikiTitle": "Kakatiya Kala Thoranam",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/A_torana%2C_gate_to_sacred_precinct%2C_Warangal_Fort_Park_and_Museum%2C_Telangana%2C_India_-_8.jpg/330px-A_torana%2C_gate_to_sacred_precinct%2C_Warangal_Fort_Park_and_Museum%2C_Telangana%2C_India_-_8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/kakatiya-rock-garden.jpg",
+        "source": "commons-p18",
+        "credit": "Skorthiw at English Wikipedia, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": "Warangal fort.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "కాకతీయ కళా తోరణం",
+      "teDone": true
+    },
+    "mettugutta-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మెట్టుగుట్ట టెంపుల్",
+      "teDone": true
+    },
+    "padmakshi-temple": {
+      "item": {
+        "id": "Q19894997",
+        "label": "Padmakshi Temple",
+        "te": "పద్మాక్షి దేవాలయం",
+        "desc": "Hindu temple dedicated to Lakshmi",
+        "enwiki": "https://en.wikipedia.org/wiki/Padmakshi_Temple",
+        "images": [
+          "Jain Tirthankara Reliefs at Padmakshi Gutta 03.jpg"
+        ]
+      },
+      "coords": [
+        79.5669959,
+        17.9979519
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Padmakshi Temple is one of the oldest temples in the Hanamakonda area of Telangana, India. It is dedicated to the Hindu goddess Padmakshi (Lakshmi) originally Jain Goddess Padmāvatī.",
+      "wikiTitle": "Padmakshi Temple",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Padmakshi_Temple",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Padmakshi_Temple.jpeg/330px-Padmakshi_Temple.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/padmakshi-temple.jpg",
+        "source": "commons-p18",
+        "credit": "Adityamadhav83, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Jain Tirthankara Reliefs at Padmakshi Gutta 03.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "పద్మాక్షి దేవాలయం",
+      "teDone": true
+    },
+    "regional-science-centre": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "museum",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "రీజినల్ సైన్స్ సెంటర్",
+      "teDone": true
+    },
+    "thousand-pillar-temple": {
+      "item": {
+        "id": "Q7797068",
+        "label": "Thousand Pillar Temple",
+        "te": "వేయి స్తంభాల గుడి",
+        "desc": "12th century Hindu trikuta temple in Hanamkonda, Telangana (Shiva, Vishnu, Surya)",
+        "enwiki": "https://en.wikipedia.org/wiki/Thousand_Pillar_Temple",
+        "images": [
+          "Thousand Pillar Temple-Warangal.jpg"
+        ]
+      },
+      "coords": [
+        79.57469995,
+        18.00375518
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "The Thousand Pillar Temple or Rudreswara Swamy Temple is a historical Hindu temple located in the city of Hanamakonda, Telangana, India. It is dedicated to Shiva, Vishnu and Surya. The Thousand Pillar Temple, along with the Warangal Fort and the Kakatiya Kala Thoranam were added to the tentative list of UNESCO World Heritage sites.",
+      "wikiTitle": "Thousand Pillar Temple",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Thousand_Pillar_Temple",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1000pillar_temple_warangal.jpg/330px-1000pillar_temple_warangal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/thousand-pillar-temple.jpg",
+        "source": "commons-p18",
+        "credit": "Gopal Veeranala, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Thousand Pillar Temple-Warangal.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "వేయి స్తంభాల గుడి",
+      "teDone": true
+    },
+    "warangal-planetarium": {
+      "item": {
+        "id": "Q25563103",
+        "label": "Warangal",
+        "te": "వరంగల్ నగరం",
+        "desc": "city in Warangal district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Warangal",
+        "images": [
+          "WarangalMontage.jpg"
+        ]
+      },
+      "coords": [
+        79.601111111,
+        17.975555555
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "museum",
+      "blurb": "Warangal, also known as Orugallu, is a city in the Indian state of Telangana and the district headquarters of Warangal district. It is the second largest city in Telangana with a population of 811,844 per 2011 Census of India, and spreading over an 406 km2 (157 sq mi). Warangal served as the capital of the Kakatiya dynasty which was established in 1163. The monuments left by the Kakatiyas include fortresses, lakes, temples and stone gateways which, in the present, helped the city to become a popular tourist attraction. The Kakatiya Kala Thoranam was included in the emblem of Telangana by the state government and Warangal is also touted as the cultural capital of Telangana.",
+      "wikiTitle": "Warangal",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Warangal",
+      "pageImage": "https://upload.wikimedia.org/wikipedia/commons/6/6e/WarangalMontage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/warangal-planetarium.jpg",
+        "source": "commons-p18",
+        "credit": "JohnnyBlaze007, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "WarangalMontage.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "వరంగల్ నగరం",
+      "teDone": true
+    },
+    "badshahi-ashurkhana": {
+      "item": null,
+      "coords": [
+        78.475726,
+        17.36909
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "other",
+      "wikiTitle": "Badshahi Ashurkhana",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Badshahi_Ashurkhana",
+      "blurb": "Badshahi Ashurkhana is an ashurkhana near Charminar in Hyderabad, India. It was constructed in memory of martyrdom of Imam Hussain, and is used during the mourning period of Moharram.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hyderabad%2C_Badshahi_Ashurkhana%2C_interno_01.jpg/330px-Hyderabad%2C_Badshahi_Ashurkhana%2C_interno_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/badshahi-ashurkhana.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Sailko, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "బాద్షాహి ఆషూర్ఖానా",
+      "teDone": true
+    },
+    "charminar": {
+      "item": {
+        "id": "Q1771696",
+        "label": "Charminar",
+        "te": "చార్మినారు",
+        "desc": "mosque in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Charminar",
+        "images": [
+          "Charminar-Pride of Hyderabad.jpg"
+        ]
+      },
+      "coords": [
+        78.47465723,
+        17.36160692
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "The Charminar is a monument located in Hyderabad, Telangana, India. Constructed in 1591, the landmark is a symbol of Hyderabad and officially incorporated in the emblem of Telangana. It remained the tallest structure in Hyderabad for 396 years until 1987. The Charminar's long history includes the existence of a mosque on its top floor for more than 435 years. While both historically and religiously significant, it is also known for its popular and busy local markets surrounding the structure, and has become one of the most frequented tourist attractions in Hyderabad. Charminar is also a site of numerous festival celebrations, such as Eid-ul-adha and Eid al-Fitr, as it is adjacent to the city's main mosque, the Makkah Masjid.",
+      "wikiTitle": "Charminar",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Charminar",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Charminar_Hyderabad_1.jpg/330px-Charminar_Hyderabad_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/charminar.jpg",
+        "source": "commons-p18",
+        "credit": "Gopikrishna Narla, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Charminar-Pride of Hyderabad.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "చార్మినారు",
+      "teDone": true
+    },
+    "chowmahalla-palace": {
+      "item": {
+        "id": "Q3380670",
+        "label": "Chowmahalla Palace",
+        "te": "చౌమహల్లా పాలస్",
+        "desc": "Palace in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Chowmahalla_Palace",
+        "images": [
+          "Hyderabad, Chowmahalla Palace, edificio centrale 02.jpg"
+        ]
+      },
+      "coords": [
+        78.471705,
+        17.357725
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Chowmahalla Palace or Chowmahallat is the palace of the Nizams of Hyderabad State located in Hyderabad, Telangana, India. It was the seat of power of the Asaf Jahi dynasty (1720–1948) and was the official residence of the Nizams during their reign. The palace has been converted into a museum and the ownership still lies with the family.",
+      "wikiTitle": "Chowmahalla Palace",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chowmahalla_Palace",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chowmahalla_Palace_01.jpg/330px-Chowmahalla_Palace_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/chowmahalla-palace.jpg",
+        "source": "commons-p18",
+        "credit": "Sailko, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": "Hyderabad, Chowmahalla Palace, edificio centrale 02.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "చౌమహల్లా పాలస్",
+      "teDone": true
+    },
+    "city-central-library": {
+      "item": {
+        "id": "Q28450960",
+        "label": "City Central Library",
+        "te": "నగర కేంద్ర గ్రంథాలయం",
+        "desc": "library in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/City_Central_Library,_Hyderabad",
+        "images": [
+          "City Central Library.JPG"
+        ]
+      },
+      "coords": [
+        78.491896912,
+        17.404112964
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "City Central Library is a public library located in Chikkadpally, Hyderabad, India. It was established in the early 1960s.",
+      "wikiTitle": "City Central Library, Hyderabad",
+      "wikiUrl": "https://en.wikipedia.org/wiki/City_Central_Library%2C_Hyderabad",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/City_Central_Library.JPG/330px-City_Central_Library.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/city-central-library.jpg",
+        "source": "commons-p18",
+        "credit": "Krzna, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "City Central Library.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "నగర కేంద్ర గ్రంథాలయం",
+      "teDone": true
+    },
+    "city-college": {
+      "item": {
+        "id": "Q5123117",
+        "label": "Government City College, Hyderabad",
+        "te": "గవర్నమెంట్ సిటీ కాలేజీ, హైదరాబాద్",
+        "desc": "educational institute in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Government_City_College,_Hyderabad",
+        "images": [
+          "Citycollege 7.JPG"
+        ]
+      },
+      "coords": [
+        78.4698,
+        17.3686
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Government City College Hyderabad is an Under Graduate and Post-Graduate autonomous college located in Hyderabad. The campus is one of the oldest Heritage structures in Hyderabad. Government City College has been re-accredited with 'A++' grade and 3.67 CGPA by National Assessment and Accreditation Council in its IV Cycle. It has been conferred with autonomy by the University Grants Commission, Osmania University and the Telangana State Government since 2004. The college has adopted CBCS since the academic year 2014–15. Its centenary celebrations were observed with cultural programmes on 25, 26 and 27 August 2022.",
+      "wikiTitle": "Government City College, Hyderabad",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Government_City_College%2C_Hyderabad",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/77/The_Hyderabad_Govt_City_P.G._College.png/330px-The_Hyderabad_Govt_City_P.G._College.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/city-college.jpg",
+        "source": "commons-p18",
+        "credit": "Bhaskaranaidu, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Citycollege 7.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "గవర్నమెంట్ సిటీ కాలేజీ, హైదరాబాద్",
+      "teDone": true
+    },
+    "dr-b-r-ambedkar-statue": {
+      "item": {
+        "id": "Q117447723",
+        "label": "Dr. B.R. Ambedkar statue",
+        "te": "డా. బి.ఆర్. అంబేద్కర్ స్మృతివనం",
+        "desc": "175 ft tall Statue of B. R. Ambedkar in Hyderabad, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Statue_of_B._R._Ambedkar,_Hyderabad",
+        "images": [
+          "125 feet Ambedkar Statue in Hyderabad, Telangana (cropped).jpg"
+        ]
+      },
+      "coords": [
+        78.4674698,
+        17.4132457
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "The Dr. B. R. Ambedkar Statue is a 125 feet (38 m) statue located in Hyderabad, the capital city of Telangana, India.",
+      "wikiTitle": "Statue of B. R. Ambedkar, Hyderabad",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Statue_of_B._R._Ambedkar%2C_Hyderabad",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/125_feet_Ambedkar_Statue_in_Hyderabad%2C_Telangana_%28cropped%29.jpg/330px-125_feet_Ambedkar_Statue_in_Hyderabad%2C_Telangana_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/dr-b-r-ambedkar-statue.jpg",
+        "source": "commons-p18",
+        "credit": "Pranayraj1985, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "125 feet Ambedkar Statue in Hyderabad, Telangana (cropped).jpg"
+      },
+      "photoDone": true,
+      "nameTe": "డా. బి.ఆర్. అంబేద్కర్ స్మృతివనం",
+      "teDone": true
+    },
+    "falaknuma-palace": {
+      "item": {
+        "id": "Q2263539",
+        "label": "Falaknuma Palace",
+        "te": "ఫలక్నుమా ప్యాలెస్",
+        "desc": "former palace in Hyderabad, India and now a luxury hotel",
+        "enwiki": "https://en.wikipedia.org/wiki/Falaknuma_Palace",
+        "images": [
+          "Falaknuma Palace 01.jpg"
+        ]
+      },
+      "coords": [
+        78.467504,
+        17.330955
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Falaknuma Palace is a palace and a luxury hotel in Hyderabad, Telangana, India. It originally belonged to the Paigah family, and was later owned by the Nizam of Hyderabad. It is on a hillock and covers a 13-hectare (32-acre) area in Falaknuma, 5 kilometres (3.1 mi) from Charminar.",
+      "wikiTitle": "Falaknuma Palace",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Falaknuma_Palace",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Falaknuma_Palace_01.jpg/330px-Falaknuma_Palace_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/falaknuma-palace.jpg",
+        "source": "commons-p18",
+        "credit": "Bernard Gagnon, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Falaknuma Palace 01.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "ఫలక్నుమా ప్యాలెస్",
+      "teDone": true
+    },
+    "golconda-fort": {
+      "item": {
+        "id": "Q4141623",
+        "label": "Golconda",
+        "te": "గోల్కొండ",
+        "desc": "fortified citadel and former city in central Hyderabad, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Golconda",
+        "images": [
+          "Golkonda Fort 12.jpg"
+        ]
+      },
+      "coords": [
+        78.404169444,
+        17.383336111
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Golconda or Muhammadnagar is a fortified citadel and ruined city located on the western outskirts of Hyderabad, Telangana, India. The fort was initially built by Kakatiya ruler Pratāparudra in the 11th century out of mud walls, and was expanded into the current stone citadel by the Qutb Shahs. It was ceded to the Bahmani Kings from Musunuri Nayakas during the reign of Bahmani Sultan Mohammed Shah I, during the first Bahmani–Vijayanagara War. Following the death of Sultan Mahmood Shah, the Sultanate disintegrated and Sultan Quli, who had been appointed as the Governor of Hyderabad by the Bahmani Kings, fortified the city and made it the capital of the Sultanate of Golconda. Because of the vicinity of diamond mines, especially Kollur Mine, Golconda flourished as a trade centre of large diamo",
+      "wikiTitle": "Golconda",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Golconda",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Golconda_Fort_005.jpg/330px-Golconda_Fort_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/golconda-fort.jpg",
+        "source": "commons-p18",
+        "credit": "Khadeeja Henna, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Golkonda Fort 12.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "గోల్కొండ",
+      "teDone": true
+    },
+    "hussain-sagar-lake-and-buddha-statue": {
+      "item": {
+        "id": "Q3275994",
+        "label": "Hussain Sagar",
+        "te": "హుస్సేన్ సాగర్",
+        "desc": "Lake in Hyderabad, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Hussain_Sagar",
+        "images": [
+          "View of Hussainsagar on a rainy day from Tankbund.JPG"
+        ]
+      },
+      "coords": [
+        78.47389,
+        17.42222
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "blurb": "Hussain Sagar is a heart-shaped lake in Hyderabad, Telangana, India, built by Ibrahim Quli Qutb Shah in 1562. It is spread across an area of 5.7 square kilometres (2.2 sq mi) and is fed by the River Musi. A large monolithic statue of the Gautama Buddha, erected in 1992, stands on Gibraltar Rock in the middle of the lake. The lake separates the city centre of Hyderabad from the neighbourhood of Secunderabad. The maximum depth of the lake is 32 feet (9.8 m).",
+      "wikiTitle": "Hussain Sagar",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Hussain_Sagar",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg/330px-Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/hussain-sagar-lake-and-buddha-statue.jpg",
+        "source": "commons-p18",
+        "credit": "Adityamadhav83, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "View of Hussainsagar on a rainy day from Tankbund.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "హుస్సేన్ సాగర్",
+      "teDone": true
+    },
+    "lumbini-park": {
+      "item": null,
+      "coords": [
+        78.4722,
+        17.41
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "lake",
+      "wikiTitle": "Lumbini Park",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lumbini_Park",
+      "blurb": "Lumbini Park, officially T. Anjaiah Lumbini Park, is a small public, urban park of 3 hectares adjacent to Hussain Sagar in Hyderabad, India. Since it is located in the centre of the city and is in close proximity to other tourist attractions, such as Birla Mandir and Necklace Road, it attracts many visitors throughout the year. Boating is one of the best attractions and people go to the Buddha idol placed in the middle of the Tank Band in the boats. Constructed in 1994, the park is named after the former Chief Minister of Andhra Pradesh T. Anjaiah. The park is maintained by the Buddha Purnima Project Authority of the Government of Telangana. In 2007, it was one of the targets of the 25 August 2007 Hyderabad bombings that killed 44 people.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lumbini_Park%2C_Hyderabad.jpg/330px-Lumbini_Park%2C_Hyderabad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/lumbini-park.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "TripodStories- AB, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "లుంబినీ పార్కు",
+      "teDone": true
+    },
+    "mahboob-chowk-clock-tower": {
+      "item": {
+        "id": "Q24906388",
+        "label": "Mahboob Chowk Clock Tower",
+        "te": "మహబూబ్ చౌక్ క్లాక్ టవర్",
+        "desc": "clock tower built in 1892 in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Mahboob_Chowk_Clock_Tower",
+        "images": [
+          "Mahbob chowk clock tower.jpg"
+        ]
+      },
+      "coords": [
+        78.47092,
+        17.36177
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": null,
+      "wikiTitle": "Mahboob Chowk Clock Tower",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mahboob_Chowk_Clock_Tower",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mahboob_chowk_clock_tower_03.jpg/330px-Mahboob_chowk_clock_tower_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/mahboob-chowk-clock-tower.jpg",
+        "source": "commons-p18",
+        "credit": "Sohailshahrukhkhan786, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Mahbob chowk clock tower.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "మహబూబ్ చౌక్ క్లాక్ టవర్",
+      "teDone": true
+    },
+    "mecca-masjid": {
+      "item": {
+        "id": "Q536288",
+        "label": "Mecca Masjid",
+        "te": "మక్కా మసీదు",
+        "desc": "mosque in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Makkah_Masjid,_Hyderabad",
+        "images": [
+          "Mecca Masjid Hyderabad.JPG"
+        ]
+      },
+      "coords": [
+        78.473333333,
+        17.360555555
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Mecca Masjid, also called Makkah Masjid, is a mosque located in Hyderabad in the state of Telangana, India. It is the largest mosque in the city, and one of the largest in the country, with a capacity of 10,000 worshippers. The mosque was built during the 17th century, and is a state-protected monument. It was completed by Mughal Emperor Aurangzeb in 1694 CE. It serves as the primary mosque for the Old City of Hyderabad, and is located close to the historic landmarks of Charminar, Chowmahalla Palace and Laad Bazaar.",
+      "wikiTitle": "Makkah Masjid, Hyderabad",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Makkah_Masjid%2C_Hyderabad",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mecca_Masjid_Hyderabad.JPG/330px-Mecca_Masjid_Hyderabad.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/mecca-masjid.jpg",
+        "source": "commons-p18",
+        "credit": "Suraj Garg, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Mecca Masjid Hyderabad.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "మక్కా మసీదు",
+      "teDone": true
+    },
+    "naya-qila": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "fort",
+      "wikiTitle": "Naya Qila",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Naya_Qila",
+      "blurb": "Naya Qila is an extended portion of Golkonda Fort in Hyderabad, India. It was built in 1656 by Sultan Abdullah Qutb Shah as further defence for the Mughal armies. This integral part of the Golkonda fort contains many historic structures. There are strange figures and animals worked out of stone and stucco on the walls of the outer fort facing the Naya Qila. It is one of the least explored heritage sites of India, partly because it has become part of a golf course, which makes access for visitors complicated.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Golconda_View.jpg/330px-Golconda_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photo": {
+        "src": "assets/photos/naya-qila.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Negikun, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "నయా కీల",
+      "teDone": true
+    },
+    "ntr-gardens": {
+      "item": {
+        "id": "Q6955496",
+        "label": "NTR Gardens",
+        "te": "ఎన్టీఆర్ గార్డెన్స్",
+        "desc": "park in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/NTR_Gardens",
+        "images": [
+          "NTR Memorial.jpg"
+        ]
+      },
+      "coords": [
+        78.4722,
+        17.41
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "NTR Gardens is a small public, urban park of 15 hectares adjacent to Hussain Sagar lake in Hyderabad, where earlier a thermal power station building stood until 1995. It is named after the former Chief minister of Andhra Pradesh, N. T. Rama Rao. Constructed in several phases since 1999, the area that is predominantly a park is geographically located in the centre of the city, and is close to other tourist attractions such as Birla Mandir, Necklace Road and Lumbini Park. It is maintained by the Buddha Purnima Project Authority of the Government of Telangana.",
+      "wikiTitle": "NTR Gardens",
+      "wikiUrl": "https://en.wikipedia.org/wiki/NTR_Gardens",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/NTR_Memorial.jpg/330px-NTR_Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/ntr-gardens.jpg",
+        "source": "commons-p18",
+        "credit": "Saikiranstuffguy, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "NTR Memorial.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "ఎన్టీఆర్ గార్డెన్స్",
+      "teDone": true
+    },
+    "qutb-shahi-tombs": {
+      "item": {
+        "id": "Q7273006",
+        "label": "Qutb Shahi tombs",
+        "te": "కుతుబ్ షాహి సమాధులు",
+        "desc": "Tomb",
+        "enwiki": "https://en.wikipedia.org/wiki/Qutb_Shahi_tombs",
+        "images": [
+          "Tomb of Hayath Bakshi Begum 01.jpg"
+        ]
+      },
+      "coords": [
+        78.396,
+        17.395
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "The Qutub Shahi tombs are a series of Islamic tombs and mosques built by the various kings of the Qutub Shahi dynasty, located in the Ibrahim Bagh, close to the famous Golconda Fort in Hyderabad, in the Hyderabad district of the state of Telangana, India.",
+      "wikiTitle": "Qutb Shahi tombs",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Qutb_Shahi_tombs",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Qutb_Shahi_Tomb_5.jpg/330px-Qutb_Shahi_Tomb_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/qutb-shahi-tombs.jpg",
+        "source": "commons-p18",
+        "credit": "Bernard Gagnon, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Tomb of Hayath Bakshi Begum 01.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "కుతుబ్ షాహి సమాధులు",
+      "teDone": true
+    },
+    "salar-jung-museum": {
+      "item": {
+        "id": "Q1864572",
+        "label": "Salar Jung Museum",
+        "te": "సాలార్ జంగ్ మ్యూజియం",
+        "desc": "art museum in Hyderabad, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Salar_Jung_Museum",
+        "images": [
+          "Salar Jung Museum, the building and complex in Hyderabad 21.jpg",
+          "Collections of the Nizam's Salarjung Museum in Hyderabad 04.jpg"
+        ]
+      },
+      "coords": [
+        78.480347,
+        17.371426
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "museum",
+      "blurb": "The Salar Jung Museum is an art museum located at Dar-ul-Shifa, on the southern bank of the Musi River in the city of Hyderabad, Telangana, India. It is one of the notable National Museums of India. Originally a private art collection of the Salar Jung family, it was endowed to the nation after the death of Salar Jung III. It was inaugurated on 16 December 1951.",
+      "wikiTitle": "Salar Jung Museum",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Salar_Jung_Museum",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Salar_Jung_Museum%2C_Hyderabad%2C_India.jpg/330px-Salar_Jung_Museum%2C_Hyderabad%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/salar-jung-museum.jpg",
+        "source": "commons-p18",
+        "credit": "Pinakpani, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Salar Jung Museum, the building and complex in Hyderabad 21.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "సాలార్ జంగ్ మ్యూజియం",
+      "teDone": true
+    },
+    "sanjeevaiah-park": {
+      "item": {
+        "id": "Q7418524",
+        "label": "Sanjeevaiah Park",
+        "te": "సంజీవయ్య పార్క్",
+        "desc": "public park in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Sanjeevaiah_Park",
+        "images": [
+          "Tabebuia aurea in Hyderabad W IMG 7091.jpg"
+        ]
+      },
+      "coords": [
+        78.4757,
+        17.4328
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Sanjeevaiah Park is a public greenspace and park in the heart of Hyderabad, in Telangana, India. Built on 92 acres (37 ha) along the banks of Hussain Sagar lake, the park is named after Damodaram Sanjivayya, an erstwhile Chief Minister of Andhra Pradesh. The park is managed by the Hyderabad Metropolitan Development Authority (HMDA). The park won the Best Open Landscape Award during the 2010 Indian National Trust for Art and Cultural Heritage award presentations. The park also houses the second tallest Indian flag.",
+      "wikiTitle": "Sanjeevaiah Park",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sanjeevaiah_Park",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Tabebuia_aurea_in_Hyderabad_W_IMG_7091.jpg/330px-Tabebuia_aurea_in_Hyderabad_W_IMG_7091.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/sanjeevaiah-park.jpg",
+        "source": "commons-p18",
+        "credit": "J.M.Garg, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": "Tabebuia aurea in Hyderabad W IMG 7091.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "సంజీవయ్య పార్క్",
+      "teDone": true
+    },
+    "shaikpet-sarai": {
+      "item": {
+        "id": "Q60775979",
+        "label": "Shaikpet Sarai",
+        "te": "షేక్పేట సరాయి",
+        "desc": "ভারতের হায়দ্রাবাদে একটি সরাইখানা (বিশ্রাম কেন্দ্র)",
+        "enwiki": "https://en.wikipedia.org/wiki/Shaikpet_Mosque_and_Sarai",
+        "images": [
+          "Shaikpet Sarai.jpg"
+        ]
+      },
+      "coords": [
+        78.396576713,
+        17.406308709
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "The Shaikpet Mosque and Sarai is a former mosque and a sarai in a partial ruinous state, located near Golconda in Hyderabad, in the Hyderabad District of the state of Telangana, India. The former mosque and serai are listed as a state protected monument.",
+      "wikiTitle": "Shaikpet Mosque and Sarai",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shaikpet_Mosque_and_Sarai",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Shaikpet_Sarai.jpg/330px-Shaikpet_Sarai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/shaikpet-sarai.jpg",
+        "source": "commons-p18",
+        "credit": "Mdyasser, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Shaikpet Sarai.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "షేక్పేట సరాయి",
+      "teDone": true
+    },
+    "taramati-baradari": {
+      "item": {
+        "id": "Q7685364",
+        "label": "Taramati Baradari",
+        "te": "తారమతి బరాదారి",
+        "desc": "building in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Taramati_Baradari",
+        "images": [
+          "Taramati-Baradari.jpg"
+        ]
+      },
+      "coords": [
+        78.378117,
+        17.37608
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Taramati Baradari is a historical sarai as part of Ibrahim Bagh, a Persian style garden built during the reign of Ibrahim Quli Qutub Shah, the fourth Sultan of Golconda.",
+      "wikiTitle": "Taramati Baradari",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Taramati_Baradari",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Taramati-Baradari.jpg/330px-Taramati-Baradari.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/taramati-baradari.jpg",
+        "source": "commons-p18",
+        "credit": "Arvind.vindhu, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Taramati-Baradari.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "తారమతి బరాదారి",
+      "teDone": true
+    },
+    "telangana-high-court": {
+      "item": {
+        "id": "Q3276107",
+        "label": "Telangana High Court",
+        "te": "తెలంగాణ హైకోర్టు",
+        "desc": "High Court for the state of Telangana at Hyderabad",
+        "enwiki": "https://en.wikipedia.org/wiki/Telangana_High_Court",
+        "images": [
+          "High Court of Telangana in Hyderabad.jpg"
+        ]
+      },
+      "coords": [
+        78.472039,
+        17.369181
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "The Telangana High Court is the High Court for the Indian state of Telangana. Founded by the 7th Nizam of Hyderabad Mir Osman Ali Khan, It was established as the High Court for the erstwhile Hyderabad State and in November 1956 after the formation of Andhra Pradesh renamed as High Court of Andhra Pradesh. In 2014, after the bifurcation of Andhra Pradesh, the court was again renamed as High Court of Judicature at Hyderabad.",
+      "wikiTitle": "Telangana High Court",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Telangana_High_Court",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/High_Court_of_Telangana_in_Hyderabad06.jpg/330px-High_Court_of_Telangana_in_Hyderabad06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/telangana-high-court.jpg",
+        "source": "commons-p18",
+        "credit": "iMahesh, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "High Court of Telangana in Hyderabad.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "తెలంగాణ హైకోర్టు",
+      "teDone": true
+    },
+    "telangana-state-secretariat": {
+      "item": {
+        "id": "Q28169423",
+        "label": "Dr. B.R. Ambedkar Telangana State Secretariat",
+        "te": "డాక్టర్ బి.ఆర్. అంబేడ్కర్ తెలంగాణ రాష్ట్ర సచివాలయం",
+        "desc": "building in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Telangana_Secretariat",
+        "images": [
+          "Telangana Secretariat in Tricolour during Independence Day Celebrations (20.08.2023) 01.jpg"
+        ]
+      },
+      "coords": [
+        78.5,
+        17.45
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Telangana Secretariat, officially known as Dr. B. R. Ambedkar Telangana Secretariat situated at Hyderabad, is the administrative office of the employees of the Government of Telangana in India. The Telangana government on 15 September 2022 has decided to name the new Secretariat complex as Dr. B. R. Ambedkar Telangana Secretariat. Designed by Chennai-based Architects Ponni Concessao and Oscar Concessao, the complex has been built by Shapoorji Pallonji and Company Pvt Limited with all Green Building Council norms. There is a 125-ft tall statue of Ambedkar beside the Telangana Secretariat.",
+      "wikiTitle": "Telangana Secretariat",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Telangana_Secretariat",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Dr._B.R._Ambedkar_Telangana_State_Secretariat_complex_in_Hyderabad.jpg/330px-Dr._B.R._Ambedkar_Telangana_State_Secretariat_complex_in_Hyderabad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/telangana-state-secretariat.jpg",
+        "source": "commons-p18",
+        "credit": "Department of Language and Culture, Government of Telangana, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Telangana Secretariat in Tricolour during Independence Day Celebrations (20.08.2023) 01.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "డాక్టర్ బి.ఆర్. అంబేడ్కర్ తెలంగాణ రాష్ట్ర సచివాలయం",
+      "teDone": true
+    },
+    "birla-mandir": {
+      "item": {
+        "id": "Q4916532",
+        "label": "Birla Mandir, Hyderabad",
+        "te": "బిర్లా మందిరం, హైదరాబాదు",
+        "desc": "Hindu temple in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Birla_Mandir,_Hyderabad",
+        "images": [
+          "BirlaMandir.jpg",
+          "Birla Mandir in Hyderabad, 2015.JPG"
+        ]
+      },
+      "coords": [
+        78.4,
+        17.38
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Birla Mandir is a Hindu temple built on a 280 feet (85 m) high hillock called Naubath Pahad 13 acres (53,000 m2) plot in Hyderabad, Telangana, India. Naubat Pahad which was once also known as Band Rock so called because long ago all official communications from Mughals to the Nizams were proclaimed from this hill accompanied by music.",
+      "wikiTitle": "Birla Mandir, Hyderabad",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Mandir%2C_Hyderabad",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Birla_Mandir%2C_Hyderabad.png/330px-Birla_Mandir%2C_Hyderabad.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/birla-mandir.jpg",
+        "source": "commons-p18",
+        "credit": "Naveenji, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "BirlaMandir.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "బిర్లా మందిరం, హైదరాబాదు",
+      "teDone": true
+    },
+    "nehru-zoological-park": {
+      "item": {
+        "id": "Q3493970",
+        "label": "Nehru Zoological Park",
+        "te": "నెహ్రూ జంతుప్రదర్శనశాల",
+        "desc": "zoo located near Mir Alam Tank in Hyderabad, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Nehru_Zoological_Park",
+        "images": [
+          "Hyderabad zoo.jpg"
+        ]
+      },
+      "coords": [
+        78.44972222,
+        17.35111111
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "blurb": "Nehru Zoological Park is a zoo located near Mir Alam Tank in Bahadurpura, Telangana, India. It is one of the most visited destinations in Hyderabad.",
+      "wikiTitle": "Nehru Zoological Park",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nehru_Zoological_Park",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hyderabad_zoo.jpg/330px-Hyderabad_zoo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/nehru-zoological-park.jpg",
+        "source": "commons-p18",
+        "credit": "Cephas 405 at en.wikipedia ), CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Hyderabad zoo.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "నెహ్రూ జంతుప్రదర్శనశాల",
+      "teDone": true
+    },
+    "paigah-tombs": {
+      "item": {
+        "id": "Q7124701",
+        "label": "Paigah Tombs",
+        "te": "పైగా సమాధులు",
+        "desc": "building in Hyderabad",
+        "enwiki": "https://en.wikipedia.org/wiki/Paigah_Tombs",
+        "images": [
+          "Paigah Tombs 03.jpg"
+        ]
+      },
+      "coords": [
+        78.504131,
+        17.343983
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Paigah Tombs or Maqbara Shams al-Umara, are the tombs belonging to the nobility of Paigah family, who were fierce loyalists of the Nizams, served as statespeople, philanthropists and generals under and alongside them. The Paigah tombs are among the major wonders of Hyderabad State which are known for their architectural excellence as shown in their laid mosaic tiles and craftsmanship. Since it was Amir-e-Kabir H.E. Nawab Sir Khursheed Jah Bahadur who built the Paigah Tombs, he gave special preference in terms of construction to his immediate family. Of all the arches at Paigah Tombs, it is only the arch of his family's tomb that is bigger compared to the others. The entire necropolis was built earlier then the architecture would have been the same for all the tombs but instead in terms of ",
+      "wikiTitle": "Paigah Tombs",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Paigah_Tombs",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Paigah_Tombs.jpg/330px-Paigah_Tombs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/paigah-tombs.jpg",
+        "source": "commons-p18",
+        "credit": "Bernard Gagnon, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Paigah Tombs 03.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "పైగా సమాధులు",
+      "teDone": true
+    },
+    "dharmapuri-lakshmi-narasimha-swamy-temple": {
+      "item": {
+        "id": "Q1224758",
+        "label": "Dharmapuri",
+        "te": "ధర్మపురి",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Dharmapuri,_Telangana",
+        "images": []
+      },
+      "coords": [
+        79.094,
+        18.9475
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Dharmapuri is a municipality and the mandal headquarters of Dharmapuri mandal in Jagtial district of Telangana, India.",
+      "wikiTitle": "Dharmapuri, Telangana",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dharmapuri%2C_Telangana",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Lakshmi_Narasimha_Swamy_temple%2C_Dharmapuri_Telangana_-_02.jpg/330px-Lakshmi_Narasimha_Swamy_temple%2C_Dharmapuri_Telangana_-_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/dharmapuri-lakshmi-narasimha-swamy-temple.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "P. Madhusudan, CC0",
+        "page": null,
+        "license": "CC0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "ధర్మపురి",
+      "teDone": true
+    },
+    "kondagattu-anjaneya-swamy-temple": {
+      "item": null,
+      "coords": [
+        78.5521,
+        18.4045
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "temple",
+      "wikiTitle": "Kondagattu Anjaneya Swamy Temple",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kondagattu_Anjaneya_Swamy_Temple",
+      "blurb": "Kondagattu Anjaneya Swamy Temple is a temple dedicated to Lord Anjaneya Swamy. It is one of the famous temples, located in Muthyumpeta village of Mallial mandal, Jagitial district, Telangana, India. It is located about 15 km from Jagtial, 35 km from Karimnagar.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kondagattu_temple_near_Karimnagar%2C_India.jpg/330px-Kondagattu_temple_near_Karimnagar%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/kondagattu-anjaneya-swamy-temple.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Manasa.mani, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "కొండగట్టు ఆంజనేయ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "kotilingala-archaeological-site": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కోటిలింగాల ఆర్కియాలజికల్ సైట్",
+      "teDone": true
+    },
+    "jeedikal-sri-ramachandra-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "జీడికల్ శ్రీ రామచంద్ర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "palakurthi-someshwara-temple": {
+      "item": {
+        "id": "Q2227394",
+        "label": "Palakurthi",
+        "te": "పాలకుర్తి",
+        "desc": "human settlement in Jangaon district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Palakurthi",
+        "images": []
+      },
+      "coords": [
+        79.4324505,
+        17.6588004
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Palakurthi is a census town in Jangaon district in the Indian state of Telangana.",
+      "wikiTitle": "Palakurthi",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Palakurthi",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Palakurthy_Police_Station.jpg/330px-Palakurthy_Police_Station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/palakurthi-someshwara-temple.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "ప్రభాకర్ గౌడ్ నోముల, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "పాలకుర్తి",
+      "teDone": true
+    },
+    "pembarthi-metal-crafts-village": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "craft",
+      "wikiTitle": "Pembarthi Metal Craft",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Pembarthi_Metal_Craft",
+      "blurb": "Pembarthi Metal Craft is a metal handicraft made in Pembarthi, Jangaon district, Telangana State, India. They are popular for their exquisite brassware, sheet metal art works. A few decades back there were about 150 families depend on the profession, now the artisans decreased to about 20 to 30 due to lack of marketing avenues, now crafts are being marketing globally through www.metalartisan.in website. Pembarthi's crafts includes idols, figurines, and other decorative pieces. For such metal craftwork the village Pembarthi has been chosen by the Ministry of Tourism as the best tourism villages in Telangana for the year 2023.",
+      "pageImage": null,
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పెంబర్తి మెటల్ క్రాఫ్ట్స్ విల్లగె",
+      "teDone": true
+    },
+    "bammera-pothana-memorial": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "museum",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "బమ్మెర పోతన మెమోరియల్",
+      "teDone": true
+    },
+    "kaleshwara-mukteshwara-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కాళేశ్వర ముక్తేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "kaleshwaram-godavari-pranahita-confluence": {
+      "item": {
+        "id": "Q6352173",
+        "label": "Kaleshwaram",
+        "te": "కాళేశ్వరం",
+        "desc": "village in Mahadevpur Mandal in Karimnagar district in the Indian state of Telangana",
+        "enwiki": "https://en.wikipedia.org/wiki/Kaleshwaram",
+        "images": []
+      },
+      "coords": [
+        79.906666666,
+        18.811388888
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Kaleshwaram is a village in Mahadevpur Mandal in Jayashankar Bhupalpally district in the Indian state of Telangana. This name refers more broadly to the state of Telangana & Kaleshwaram Temple.",
+      "wikiTitle": "Kaleshwaram",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kaleshwaram",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "కాళేశ్వరం",
+      "teDone": true
+    },
+    "kaleshwaram-lift-irrigation-project": {
+      "item": {
+        "id": "Q55615596",
+        "label": "Kaleshwaram Lift Irrigation Project",
+        "te": "కాళేశ్వరం ఎత్తిపోతల పథకం",
+        "desc": "multi-purpose irrigation project on the Godavari River in Kaleshwaram, Bhoopalpally, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kaleshwaram_Lift_Irrigation_Project",
+        "images": [
+          "Canal near Lakshmi pump house.png"
+        ]
+      },
+      "coords": [
+        79.906666666,
+        18.811388888
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "blurb": "The Kaleshwaram Lift Irrigation Project (KLIP) is a multi-purpose irrigation project on the Godavari River in Kaleshwaram, Bhupalpally, Telangana, India. Currently the world's largest multi-stage lift irrigation project, its farthest upstream influence is at the confluence of the Pranahita and Godavari rivers. The Pranahita River is itself a confluence of various smaller tributaries including the Wardha, Painganga, and Wainganga rivers which combine to form the seventh-largest drainage basin on the subcontinent, with an estimated annual discharge of more than 6,427,900 acre-feet or 280 TMC. It remains untapped as its course is principally through dense forests and other ecologically sensitive zones such as wildlife sanctuaries.",
+      "wikiTitle": "Kaleshwaram Lift Irrigation Project",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kaleshwaram_Lift_Irrigation_Project",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Lakshmi_pumphouse_aerial_view.png/330px-Lakshmi_pumphouse_aerial_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/kaleshwaram-lift-irrigation-project.png",
+        "source": "commons-p18",
+        "credit": "Megha Engineering and Infrastructures Ltd, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": "Canal near Lakshmi pump house.png"
+      },
+      "photoDone": true,
+      "nameTe": "కాళేశ్వరం ఎత్తిపోతల పథకం",
+      "teDone": true
+    },
+    "nainpaka-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "నాయింపక టెంపుల్",
+      "teDone": true
+    },
+    "pandavula-gutta-rock-art-site": {
+      "item": null,
+      "coords": [
+        79.81805556,
+        18.25638889
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "cave",
+      "wikiTitle": "Pandavula Gutta",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Pandavula_Gutta",
+      "blurb": "Pandavula Gutta is an ancient geological site and cave located near Kothapally village in Regonda mandal of Jayashankar Bhupalpally district in the Indian state of Telangana. It was designated as the only geoheritage site of Telangana. Telangana tourism and Forest department developed the entire area into a significant ecotourism centre. The site is situated 55 k.m from Warangal.",
+      "pageImage": null,
+      "discoverDone": true,
+      "photoDone": true,
+      "nameTe": "పాండవుల గుట్ట రాక్ ఆర్ట్ సైట్",
+      "teDone": true
+    },
+    "kotagullu-ghanpur-temples": {
+      "item": {
+        "id": "Q16246736",
+        "label": "Ghanpur",
+        "te": null,
+        "desc": "village in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Ghanpur,_Mulugu_district",
+        "images": [
+          "Kota gullu.jpg"
+        ]
+      },
+      "coords": [
+        79.8722,
+        18.3111
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Ghanpur is a village and a mandal in Mulugu district in the state of Telangana in India.",
+      "wikiTitle": "Ghanpur, Mulugu district",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ghanpur%2C_Mulugu_district",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kota_gullu.jpg/330px-Kota_gullu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/kotagullu-ghanpur-temples.jpg",
+        "source": "commons-p18",
+        "credit": "Pruthvi34, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Kota gullu.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "కోటగుళ్లు (ఘన్పూర్ టెంపుల్స్)",
+      "teDone": true
+    },
+    "alampur-jogulamba-temple-complex": {
+      "item": {
+        "id": "Q101314175",
+        "label": "Alampur Jogulamba Temple",
+        "te": "జోగులాంబ దేవాలయం",
+        "desc": "Hindu temple in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Jogulamba_Temple,_Alampur",
+        "images": [
+          "Jogulamba temple gopuram alampur.JPG"
+        ]
+      },
+      "coords": [
+        78.132,
+        15.877
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Jogulamba Temple is a Hindu temple dedicated to Goddess Jogulamba, a form of Shakti located in Alampuram, Jogulamba Gadwal district,Telangana, India. The temple is one of the Maha Shakta pithas, a group of eighteen (Ashtadasa) temples considered the most significant shrines and pilgrimage destinations in Shaktism. It is the 5th Shakthi pitha of the 18 Shakthi pithas. Alampur is located on the banks of the Tungabhadra river near its confluence with Krishna river. Jogulamba temple is located in the same complex as that of the Navabrahma Temples, a group of nine Shiva temples built between the seventh and eighth century CE.",
+      "wikiTitle": "Jogulamba Temple, Alampur",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Jogulamba_Temple%2C_Alampur",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Jogulamba_temple_gopuram_alampur.JPG/330px-Jogulamba_temple_gopuram_alampur.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/alampur-jogulamba-temple-complex.jpg",
+        "source": "commons-p18",
+        "credit": "రహ్మానుద్దీన్, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Jogulamba temple gopuram alampur.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "జోగులాంబ దేవాలయం",
+      "teDone": true
+    },
+    "beechupally-hanuman-temple": {
+      "item": {
+        "id": "Q4879669",
+        "label": "Beechupally",
+        "te": "బీచుపల్లి",
+        "desc": "village in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Beechupally",
+        "images": [
+          "Ramalayam,Beechupally.jpg"
+        ]
+      },
+      "coords": [
+        77.929166666,
+        16.160555555
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Beechupally in Jogulamba Gadwal district, Telangana, India, is a shrine of the Hindu god Hanuman. It is located on the banks of the Krishna River about 30 kilometers downstream from the Jurala Project.",
+      "wikiTitle": "Beechupally",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Beechupally",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Ramalayam%2CBeechupally.jpg/330px-Ramalayam%2CBeechupally.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/beechupally-hanuman-temple.jpg",
+        "source": "commons-p18",
+        "credit": "Naidugari Jayanna, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Ramalayam,Beechupally.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "బీచుపల్లి",
+      "teDone": true
+    },
+    "jurala-dam": {
+      "item": null,
+      "coords": [
+        77.7040907,
+        16.3389148
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Priyadarshini Jurala Dam, Amarchintha mandal, Wanaparthy, Telangana, India",
+      "photoDone": true,
+      "nameTe": "జూరాల డాం",
+      "teDone": true
+    },
+    "gadwal-fort": {
+      "item": {
+        "id": "Q1525224",
+        "label": "Gadwal",
+        "te": "గద్వాల",
+        "desc": "city in Gadwal mandal of Jogulamba Gadvala district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Gadwal",
+        "images": [
+          "Chennakeshava swamy temple in Gadwal Fort.jpg"
+        ]
+      },
+      "coords": [
+        77.8,
+        16.23
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Gadwal is a City and the district headquarters of Jogulamba Gadwal district in the Indian state of Telangana. It is located 188 km (117 mi) from the state capital Hyderabad And 59 km From Kurnool and is a state assembly constituency. Gadwal historically served as the capital of Gadwal Samsthanam, a vassal of the Nizam of Hyderabad. Gadwal was previously a part of the Hyderabad State.",
+      "wikiTitle": "Gadwal",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gadwal",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Chennakeshava_swamy_temple_in_Gadwal_Fort.jpg/330px-Chennakeshava_swamy_temple_in_Gadwal_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/gadwal-fort.jpg",
+        "source": "commons-p18",
+        "credit": "Naidugari Jayanna, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Chennakeshava swamy temple in Gadwal Fort.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "గద్వాల",
+      "teDone": true
+    },
+    "rajoli-dam": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "రాజోలి డాం",
+      "teDone": true
+    },
+    "thummilla-lift-irrigation-project": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "తుమ్మిళ్ల లిఫ్ట్ ఇరిగేషన్ ప్రాజెక్ట్",
+      "teDone": true
+    },
+    "domakonda-fort": {
+      "item": {
+        "id": "Q11104747",
+        "label": "Domakonda",
+        "te": "దోమకొండ",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Domakonda",
+        "images": []
+      },
+      "coords": [
+        78.43777778,
+        18.25361111
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Domakonda is a village in the Kamareddy district of the Indian state of Telangana. It is located in Domakonda mandal.",
+      "wikiTitle": "Domakonda",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Domakonda",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "దోమకొండ",
+      "teDone": true
+    },
+    "nizam-sagar-dam": {
+      "item": {
+        "id": "Q7042101",
+        "label": "Nizam Sagar",
+        "te": "నిజాంసాగర్ ప్రాజెక్టు",
+        "desc": "dam in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Nizam_Sagar_Dam",
+        "images": [
+          "Nizam Sagar,Nizamabad.jpg"
+        ]
+      },
+      "coords": [
+        77.923888888,
+        18.2025
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "blurb": "Nizam Sagar Dam is an Indian dam named after the Nizam of Hyderabad. It is a reservoir constructed across the Manjira River, a tributary of the Godavari River, between Achampet and BanjePally villages of the Kamareddy district in Telangana, India. It is located at about 144 km (89 mi) north-west of Hyderabad. Nizam Sagar is the oldest dam in the state of Telangana.",
+      "wikiTitle": "Nizam Sagar Dam",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nizam_Sagar_Dam",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Nizam_Sagar%2CNizamabad.jpg/330px-Nizam_Sagar%2CNizamabad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/nizam-sagar-dam.jpg",
+        "source": "commons-p18",
+        "credit": "Rizwanmahai, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Nizam Sagar,Nizamabad.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "నిజాంసాగర్ ప్రాజెక్టు",
+      "teDone": true
+    },
+    "pocharam-reservoir-and-dam": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పోచారం రెసెర్వొఇర్ అండ్ డం",
+      "teDone": true
+    },
+    "ayyappa-swamy-temple-bichkunda": {
+      "item": {
+        "id": "Q12934936",
+        "label": "Bichkunda",
+        "te": "బిచ్కుంద",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Bichkunda",
+        "images": []
+      },
+      "coords": [
+        77.7167,
+        18.4
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Bichkunda or Bichkonda is a Mandal in Kamareddy district of state of Telangana, India.",
+      "wikiTitle": "Bichkunda",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bichkunda",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "బిచ్కుంద",
+      "teDone": true
+    },
+    "bugga-ramalingeswara-temple-maddikunta": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "బుగ్గ రామలింగేశ్వర టెంపుల్",
+      "teDone": true
+    },
+    "jaksani-naganna-bavi-stepwell-lingampet": {
+      "item": {
+        "id": "Q6553761",
+        "label": "Lingampet",
+        "te": "లింగంపేట",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Lingampet",
+        "images": []
+      },
+      "coords": [
+        78.130277777,
+        18.238333333
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Lingampet is a panchayat village and Mandal in Kamareddy district in the state of Telangana in India Lingampet village was established by Raja Venkata Narasimha Reddy and Queen Lingayamma, after whom it is named. Fort walls, lakes and many wells were constructed during their reign for the protection and development of the village. Papannapeta Samasthanam was extended and developed during the reign of Raja Venkata Narasimha Reddy. Construction of Jaksani Naganna Bavi (stepwell) in Lingampet village was also carried out during his reign.",
+      "wikiTitle": "Lingampet",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lingampet",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "లింగంపేట",
+      "teDone": true
+    },
+    "kalabhairava-swamy-temple-isannapally": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కాలభైరవ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "koulas-fort": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "fort",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కౌలాస్ ఫోర్ట్",
+      "teDone": true
+    },
+    "koulas-nala-project": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కౌలాస్ నల ప్రాజెక్ట్",
+      "teDone": true
+    },
+    "kowlas-yellamma-temple-jukkal": {
+      "item": {
+        "id": "Q3765593",
+        "label": "Jukkal",
+        "te": "జుక్కల్",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Jukkal",
+        "images": []
+      },
+      "coords": [
+        77.6169,
+        18.3689
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Jukkal is a Town in the Kamareddy revenue division of Kamareddy district in the Indian state of Telangana.",
+      "wikiTitle": "Jukkal",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Jukkal",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "జుక్కల్",
+      "teDone": true
+    },
+    "lakshmi-narasimha-swamy-temple-chukkapur": {
+      "item": {
+        "id": "Q97143306",
+        "label": "Narasimha Swamy Temple",
+        "te": null,
+        "desc": null,
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.021666666,
+        18.696666666
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "లక్ష్మి నరసింహ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "mirzapur-hanuman-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మిరజాపుర్ హనుమాన్ టెంపుల్",
+      "teDone": true
+    },
+    "raja-rajeshwara-swamy-temple-banda-rameshwarpalle": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "రాజ రాజేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "sai-baba-temple-nemli": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "సాయి బాబా టెంపుల్",
+      "teDone": true
+    },
+    "santhana-venugopala-swamy-temple-chinoor": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "సంతాన వేణుగోపాల స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "siddharameshwara-swamy-temple-bhiknoor": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "సిద్ధరామేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "somalingeswara-swamy-temple-durki": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "సోమలింగేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "tirumala-venkateswara-swamy-temple-thimmapur": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "తిరుమల వెంకటేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "trilinga-rameshwara-temple-tandur": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "త్రిలింగ రామేశ్వర టెంపుల్",
+      "teDone": true
+    },
+    "elgandal-fort": {
+      "item": {
+        "id": "Q5359956",
+        "label": "Elgandal Fort",
+        "te": "ఎలగందల్ కోట",
+        "desc": "hill fort in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Elgandal_Fort",
+        "images": [
+          "Elgandal Fort.jpg"
+        ]
+      },
+      "coords": [
+        79.042601,
+        18.420751
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Elgandal Fort is situated amidst palm groves on the banks of the Manair River, approximately 10 kilometres (6.2 mi) from Karimnagar on the Sircilla Road in the Indian state of Telangana. It was once under the control of the Qutub Shahi dynasty, the Mughal Empire, and the Nizams of Hyderabad. During the Nizam era it was the headquarters of Karimnagar.",
+      "wikiTitle": "Elgandal Fort",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Elgandal_Fort",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Wide_Angle_of_the_Mosque_Prayer_Hall_of_the_Elgandal_Fort.jpg/330px-Wide_Angle_of_the_Mosque_Prayer_Hall_of_the_Elgandal_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/elgandal-fort.jpg",
+        "source": "commons-p18",
+        "credit": "Munawar12, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Elgandal Fort.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "ఎలగందల్ కోట",
+      "teDone": true
+    },
+    "lower-manair-dam": {
+      "item": {
+        "id": "Q18127543",
+        "label": "Lower Manair Dam",
+        "te": "దిగువ మానేరు డ్యామ్",
+        "desc": "dam in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Lower_Manair_Dam",
+        "images": [
+          "Manair Reservoir, India.jpg"
+        ]
+      },
+      "coords": [
+        79.1311,
+        18.3997
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "blurb": "Lower Manair Dam also known as LMD was constructed across the Manair River, at Alugunur village, Thimmapur mandal, Karimnagar District, in the Indian state of Telangana during 1974 to 1985. It provides irrigation to a gross command area of 163,000 hectares.",
+      "wikiTitle": "Lower Manair Dam",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lower_Manair_Dam",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Manair_Reservoir%2C_India.jpg/330px-Manair_Reservoir%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/lower-manair-dam.jpg",
+        "source": "commons-p18",
+        "credit": "Nikhilb239, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Manair Reservoir, India.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "దిగువ మానేరు డ్యామ్",
+      "teDone": true
+    },
+    "rajiv-gandhi-deer-park": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "రాజీవ్ గాంధీ డీర్ పార్క్",
+      "teDone": true
+    },
+    "ujwala-park": {
+      "item": null,
+      "coords": [
+        79.12983,
+        18.403986
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Ujwala Park, Karimnagar, Karimnagar mandal, Karimnagar, Telangana, 505001, India",
+      "photoDone": true,
+      "nameTe": "ఉజ్వల పార్క్",
+      "teDone": true
+    },
+    "karimnagar-flagpole": {
+      "item": {
+        "id": "Q16039783",
+        "label": "Karimnagar",
+        "te": "కరీంనగర్",
+        "desc": "city in Karimnagar district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Karimnagar",
+        "images": [
+          "Historic And Tourist Sites of Karimnagar City.jpg"
+        ]
+      },
+      "coords": [
+        79.13371,
+        18.43554
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Karimnagar, formerly known as Elagandula, is a city and District Headquarters in the Indian state of Telangana. Karimnagar is a major urban agglomeration in the state. It is the 4th largest City in the state after Hyderabad, Warangal and Nizamabad and is the Municipal Corporation headquarters of the Karimnagar district. It is situated on the banks of Manair River, which is a tributary of the Godavari River. It is the third largest and fastest growing urban settlement in the state, according to the 2011 census. It has registered a population growth rate of 45.46% and 38.87% respectively over the past two decades between 1991 and 2011, which is the highest growth rate among major cities of Telangana. It serves as a major educational and health hub for the northern districts of Telangana. It ",
+      "wikiTitle": "Karimnagar",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Karimnagar",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Teen_minar_Elgandal_fort_Karimnagar.jpg/330px-Teen_minar_Elgandal_fort_Karimnagar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/karimnagar-flagpole.jpg",
+        "source": "commons-p18",
+        "credit": "Naani1991, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Historic And Tourist Sites of Karimnagar City.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "కరీంనగర్",
+      "teDone": true
+    },
+    "jamalapuram-venkateswara-temple": {
+      "item": {
+        "id": "Q6127660",
+        "label": "Jamalapuram",
+        "te": "జమలాపురం",
+        "desc": "village in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Jamalapuram",
+        "images": []
+      },
+      "coords": [
+        80.519722222,
+        16.831666666
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Jamalapuram is a small village located near Errupalem, a town in the Khammam district of Telangana, India. The village has a population of more than 3000 people. Its main landmark is a temple dedicated to Venkateswara.",
+      "wikiTitle": "Jamalapuram",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Jamalapuram",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "జమలాపురం",
+      "teDone": true
+    },
+    "kusumanchi-shiva-temple": {
+      "item": {
+        "id": "Q3420749",
+        "label": "Kusumanchi",
+        "te": "కూసుమంచి",
+        "desc": "human settlement in Kusumanchi mandal, Khammam district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kusumanchi",
+        "images": []
+      },
+      "coords": [
+        79.96685,
+        17.22631
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Kusumanchi is a village in Khammam district of Telangana in India. It is the headquarters of the Kusumanchi mandal.",
+      "wikiTitle": "Kusumanchi",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kusumanchi",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "కూసుమంచి",
+      "teDone": true
+    },
+    "lakaram-lake": {
+      "item": null,
+      "coords": [
+        80.15902778,
+        17.24822222
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "lake",
+      "wikiTitle": "Lakaram lake",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lakaram_lake",
+      "blurb": "Lakaram lake is a lake in the city of Khammam. Located nearly 4 kilometres (2.5 mi) from a bus station, it is one of the main tourist attractions of the city. It has been developed recently under the auspices of Khammam MLA Sri Puvvada Ajay Kumar by the State government of Telangana under Mission Kakatiya.",
+      "pageImage": null,
+      "discoverDone": true,
+      "photoDone": true,
+      "nameTe": "లకారం లేక్",
+      "teDone": true
+    },
+    "nelakondapalli-buddhist-site": {
+      "item": {
+        "id": "Q3430011",
+        "label": "Nelakondapalli",
+        "te": "నేలకొండపల్లి",
+        "desc": "town in Khammam district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Nelakondapalli",
+        "images": [
+          "Boudda Sthupam.JPG"
+        ]
+      },
+      "coords": [
+        80.0506,
+        17.1
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Nelakondapally, also referred to as Nelakondapalli or Nela Kondapalli, is a town and headquarters of a mandal in Khammam district, Telangana, India. It is also an archaeological site important to early Buddhism and Hinduism, where excavations have discovered a major stupa site near an ancient manmade lake, another site where Buddhist and Hindu artwork were carved in pre-3rd century India, both sites also yielding hundreds of ancient rare coins with Shaiva and Vaishnava inscriptions from the dynasties of Andhra Ikshvakus and Vishnukundinas. Nelakondapally is also the birthplace of Bhakta Ramadasu.",
+      "wikiTitle": "Nelakondapalli",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nelakondapalli",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/100_BCE_%E2%80%93_300_CE_Viratrajgadde%2C_Erradibba_Buddhist_Stupa_Khammam%2C_Telangana_India_-_13.jpg/330px-100_BCE_%E2%80%93_300_CE_Viratrajgadde%2C_Erradibba_Buddhist_Stupa_Khammam%2C_Telangana_India_-_13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/nelakondapalli-buddhist-site.jpg",
+        "source": "commons-p18",
+        "credit": "Moinuddin10888, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Boudda Sthupam.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "నేలకొండపల్లి",
+      "teDone": true
+    },
+    "palair-lake": {
+      "item": {
+        "id": "Q111169485",
+        "label": "Palair",
+        "te": null,
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Palair,_Khammam",
+        "images": []
+      },
+      "coords": [
+        79.923,
+        17.208
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "blurb": "Palair or Paleru is a village in Kusumanchi tehsil, Khammam district, in the state of Telangana, India. It is located on the Khammam to Suryapet road, about 30 km (19 mi) from the district headquarters of Khammam, on the banks of the Paleru lake. As of the 2011 Census of India, Palair had a population of 5,143, spread over 1,204 households. Of these, 2,625 were males while females numbered 2,518.",
+      "wikiTitle": "Palair, Khammam",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Palair%2C_Khammam",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "పాలైరి లేక్",
+      "teDone": true
+    },
+    "wyra-lake": {
+      "item": {
+        "id": "Q3430056",
+        "label": "Wyra",
+        "te": "వైరా",
+        "desc": "human settlement in Wyra mandal, Khammam district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Wyra",
+        "images": []
+      },
+      "coords": [
+        80.3591,
+        17.1943
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "blurb": "Wyra is a municipal council, town and mandal headquarters in Khammam district of Telangana, India. First Municipal chairman of wyra is Mr. Suthakani Jaipal. The nearest city is Khammam. The nearest railway station is Khammam. The nearest airport is Vijayawada airport. There is one movie theatre – Vasavi Theatre. The present MLA of Wyra constituency is Maloth Ramdas Naik. This town is a Municipal council. The town is the main joint for Madhira, Khammam, Sathupalli, Kothagudem and Tallada. Wyra Reservoir is a tourist attraction in Khammam district. The nearest bus station is TSRTC Wyra Bus Station. The assembly constituency contains Konijerla, Karepalli, Julurpadu, Enkoor and Wyra. Wyra was a revenue mandal of Khammam revenue division. There are some private schools. There are many function ",
+      "wikiTitle": "Wyra",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Wyra",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "వైరా",
+      "teDone": true
+    },
+    "puligundala-eco-tourism-project": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పులిగుండాల ఏకో-టూరిజం ప్రాజెక్ట్",
+      "teDone": true
+    },
+    "gangapur-balaji-temple": {
+      "item": {
+        "id": "Q142387346",
+        "label": "Gangapur",
+        "te": "గంగాపూర్",
+        "desc": null,
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        79.4356098,
+        19.2693857
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "గంగాపూర్",
+      "teDone": true
+    },
+    "jodeghat": {
+      "item": null,
+      "coords": [
+        79.0413389,
+        19.4423764
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Jodeghat, Sultan Guda, Kerameri mandal, Kumuram Bheem Asifabad, Telangana, India",
+      "photoDone": true,
+      "nameTe": "జోడేఘాట్",
+      "teDone": true
+    },
+    "kadamba-forest-reserve": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కదంబ ఫారెస్ట్ రిజర్వు",
+      "teDone": true
+    },
+    "kerameri-ghats": {
+      "item": {
+        "id": "Q3430024",
+        "label": "Kerameri",
+        "te": "కెరమెరి",
+        "desc": "human settlement in Kerameri mandal, Kumaram Bheem Asifabad district, Telangana, India",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        79.05,
+        19.4333
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photoDone": true,
+      "nameTe": "కెరమెరి",
+      "teDone": true
+    },
+    "komaram-bheem-irrigation-project": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కొమరం భీమ్ ఇరిగేషన్ ప్రాజెక్ట్",
+      "teDone": true
+    },
+    "mitta-saptagundala-waterfalls": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మిట్ట (సప్తగుండాల) వాటర్ఫాల్స్",
+      "teDone": true
+    },
+    "palarapu-guttalu-vulture-reserve": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పాలరాపు గుట్టలు వల్టర్ రిజర్వు",
+      "teDone": true
+    },
+    "shiva-mallanna-temple-easgaon": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "శివ మల్లన్న టెంపుల్",
+      "teDone": true
+    },
+    "shivakeshava-temple-wankidi": {
+      "item": {
+        "id": "Q24949746",
+        "label": "Wankidi",
+        "te": null,
+        "desc": "human settlement in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Wankidi",
+        "images": []
+      },
+      "coords": [
+        79.3165056,
+        19.481768
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Wankidi is a mandal headquarter in Komaram Bheem district of the Indian state of Telangana. It is located in of Asifabad, Telangana revenue division.",
+      "wikiTitle": "Wankidi",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Wankidi",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "శివకేశవ టెంపుల్",
+      "teDone": true
+    },
+    "sirpur-forest-reserve": {
+      "item": {
+        "id": "Q7530597",
+        "label": "Sirpur",
+        "te": "సిర్పూర్",
+        "desc": "village in north Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Sirpur_(T)",
+        "images": [
+          "Sirpur fort.jpg"
+        ]
+      },
+      "coords": [
+        79.6,
+        19.4833
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "blurb": "Sirpur (T) is a town and a mandal in Komaram Bheem district of the Indian state of Telangana.",
+      "wikiTitle": "Sirpur (T)",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sirpur_(T)",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sirpur_fort.jpg/330px-Sirpur_fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/sirpur-forest-reserve.jpg",
+        "source": "commons-p18",
+        "credit": "Kurvatkar, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Sirpur fort.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "సిర్పూర్",
+      "teDone": true
+    },
+    "tonkini-hanuman-temple-sirpur-t": {
+      "item": {
+        "id": "Q7530597",
+        "label": "Sirpur",
+        "te": "సిర్పూర్",
+        "desc": "village in north Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Sirpur_(T)",
+        "images": [
+          "Sirpur fort.jpg"
+        ]
+      },
+      "coords": [
+        79.6,
+        19.4833
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Sirpur (T) is a town and a mandal in Komaram Bheem district of the Indian state of Telangana.",
+      "wikiTitle": "Sirpur (T)",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sirpur_(T)",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sirpur_fort.jpg/330px-Sirpur_fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/tonkini-hanuman-temple-sirpur-t.jpg",
+        "source": "commons-p18",
+        "credit": "Kurvatkar, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Sirpur fort.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "సిర్పూర్",
+      "teDone": true
+    },
+    "trishul-pahad-kagaznagar": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "త్రిశూల్ పహాడ్",
+      "teDone": true
+    },
+    "vattivagu-project": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "వట్టివాగు ప్రాజెక్ట్",
+      "teDone": true
+    },
+    "bheemuni-paadam-waterfalls": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "భీముని పాదం వాటర్ఫాల్స్",
+      "teDone": true
+    },
+    "kuravi-veerabhadra-swamy-temple": {
+      "item": {
+        "id": "Q6445673",
+        "label": "Kuravi",
+        "te": "కురవి",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kuravi",
+        "images": []
+      },
+      "coords": [
+        80.0014,
+        17.525
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "blurb": "Kuravi is a village in Mahabubabad district of the Indian state of Telangana. It is located in Kuravi mandal.",
+      "wikiTitle": "Kuravi",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kuravi",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "కురవి",
+      "teDone": true
+    },
+    "koil-sagar-dam": {
+      "item": {
+        "id": "Q6426280",
+        "label": "Koil Sagar",
+        "te": "కోయిల్ సాగర్ ప్రాజెక్టు",
+        "desc": "dam in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Koil_Sagar",
+        "images": [
+          "Koilsagar Dam Devarakadra Mahabubnagar Telangana India.jpg"
+        ]
+      },
+      "coords": [
+        77.77638889,
+        16.70777778
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "blurb": "Koilsagar Dam is located at Koilsagar Village of Deverakadra Mandal in Mahabubnagar District. Koilsagar Dam is one of the famous tourist attractions of Mahabubnagar District. Beside Koilsagar there is Veerabadhra Temple called KoilKonda. Every year there is a celebration (Jathara) held by nearby villagers.",
+      "wikiTitle": "Koil Sagar",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Koil_Sagar",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Koilsagar_project.jpg/330px-Koilsagar_project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/koil-sagar-dam.jpg",
+        "source": "commons-p18",
+        "credit": "Kavali Chandrakanth KCK, CC0",
+        "page": null,
+        "license": "CC0",
+        "file": "Koilsagar Dam Devarakadra Mahabubnagar Telangana India.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "కోయిల్ సాగర్ ప్రాజెక్టు",
+      "teDone": true
+    },
+    "koilkonda-fort": {
+      "item": {
+        "id": "Q3416891",
+        "label": "Koilkonda",
+        "te": "కోయిలకొండ మండలం",
+        "desc": "human settlement in Mahbubnagar district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Koilkonda",
+        "images": []
+      },
+      "coords": [
+        77.7833,
+        16.75
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Koilkonda is a Mandal in Mahbubnagar district, Telangana. This town is Mainly Connected to Mahabubnagar - Maddur, MBNR - Nrpt Towns/City.",
+      "wikiTitle": "Koilkonda",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Koilkonda",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "కోయిలకొండ మండలం",
+      "teDone": true
+    },
+    "manyamkonda-sri-venkateswara-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మన్యంకొండ శ్రీ వెంకటేశ్వర టెంపుల్",
+      "teDone": true
+    },
+    "megalithic-burial-sites": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మెగాలిథిక్ బరియల్ సైట్స్",
+      "teDone": true
+    },
+    "pedda-cheruvu": {
+      "item": null,
+      "coords": [
+        78.5540979,
+        17.4210177
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Pedda Cheruvu, Ward 6 Nacharam, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, India",
+      "photoDone": true,
+      "nameTe": "పెద్ద చెరువు",
+      "teDone": true
+    },
+    "pillalamarri-banyan-tree": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పిల్లలమఱ్ఱి బన్యన్ ట్రీ",
+      "teDone": true
+    },
+    "mayuri-haritha-vanam-eco-park": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మయూరి హరిత వనం కో పార్క్",
+      "teDone": true
+    },
+    "gandhari-khilla": {
+      "item": {
+        "id": "Q23808225",
+        "label": "Gandhari khilla",
+        "te": "గాంధారి ఖిల్లా",
+        "desc": "hill fort near Bokkalagutta, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Gandhari_khilla",
+        "images": [
+          "Entrance way of Gandhari Khalla.jpg"
+        ]
+      },
+      "coords": [
+        79.414633456,
+        18.950135953
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "blurb": "Gandhari khilla is a hill fort located near Bokkalagutta, in Mandamarri Mandal in Mancherial district in the Indian state of Telangana. It is located on the sand rock hills. It is 270 kilometres (157 mi) north east of the state capital, Hyderabad. The fort was built within a thickly forested area which has a wealth of plant species which includes many medicinal herbs. The fort has not been fully excavated and is still partially covered by forest. Mahankali Jatara is conducted every year which attracts more than 10,000 people. Gandhari maisamma jatra is done in the temple on the fort of Gandhari for every 2 years and tribal people from Vindhya region i.e maharastra, Chattisghad on the other bankside joins it. The Mancherial – Chandrapur - Nagpur NH 363 passes close to the fort, which is 3 k",
+      "wikiTitle": "Gandhari khilla",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gandhari_khilla",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gandhari_Khilla_arial_view.jpg/330px-Gandhari_Khilla_arial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "restDone": true,
+      "photo": {
+        "src": "assets/photos/gandhari-khilla.jpg",
+        "source": "commons-p18",
+        "credit": "Kondi mama, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Entrance way of Gandhari Khalla.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "గాంధారి ఖిల్లా",
+      "teDone": true
+    },
+    "gudem-gutta-satyanarayana-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "గూడెం గుట్టా సత్యనారాయణ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "shivaram-wildlife-sanctuary-shared-with-peddapalli": {
+      "item": {
+        "id": "Q7499351",
+        "label": "Shivaram Wildlife Sanctuary",
+        "te": "శివ్వారం వన్యప్రాణుల అభయారణ్యం",
+        "desc": "wildlife preserve in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Shivaram_Wildlife_Sanctuary",
+        "images": []
+      },
+      "coords": [
+        79.697,
+        18.705
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "blurb": "Shivaram Wildlife Sanctuary is a wildlife preserve in India located in Mancherial district of Telangana and is located 10 km from Manthani, 40 km from Peddapalli, 80 km from Karimnagar and 30 km from Godavarikhani. This riverine forest mixed with teak and terminalia is spread over 36.29 square kilometres (14.01 sq mi) and is home to marsh crocodiles from the river Godavari. It also harbours Indian leopards, sloth bears, nilgai, blackbucks, chitals, pythons, and langurs. The undulating natural terrain adds to the beauty of the sanctuary. It also has bird species like parrots, peacocks, harpy eagles, vultures, and the pretty macaws",
+      "wikiTitle": "Shivaram Wildlife Sanctuary",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shivaram_Wildlife_Sanctuary",
+      "restDone": true,
+      "photoDone": true,
+      "nameTe": "శివ్వారం వన్యప్రాణుల అభయారణ్యం",
+      "teDone": true
+    },
+    "kawal-tiger-reserve-jannaram-gateway": {
+      "item": {
+        "id": "Q3317091",
+        "label": "Jannaram",
+        "te": "జన్నారం",
+        "desc": "village in Telangana, India",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.998972222,
+        19.118894444
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "photoDone": true,
+      "nameTe": "జన్నారం",
+      "teDone": true
+    },
+    "edupayala-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "ఏడుపాయల టెంపుల్",
+      "teDone": true
+    },
+    "komtoor-old-mosque": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కొంటూర్ ఓల్డ్ మోస్క్యూ",
+      "teDone": true
+    },
+    "kuchadri-venkateswara-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కుచాద్రి వెంకటేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "medak-cathedral": {
+      "item": {
+        "id": "Q6804998",
+        "label": "Medak Cathedral",
+        "te": "మెదక్ కేథడ్రల్",
+        "desc": "church in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Medak_Cathedral",
+        "images": [
+          "Medak Cathedral (1).jpg"
+        ]
+      },
+      "coords": [
+        78.2671,
+        18.0537
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/medak-cathedral.jpg",
+        "source": "commons-p18",
+        "credit": "Kithnkin, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Medak Cathedral (1).jpg"
+      },
+      "photoDone": true,
+      "nameTe": "మెదక్ కేథడ్రల్",
+      "teDone": true
+    },
+    "medak-fort": {
+      "item": {
+        "id": "Q6805001",
+        "label": "Medak Fort",
+        "te": "మెదక్ కోట",
+        "desc": "historic site in Telangana, India pin code",
+        "enwiki": "https://en.wikipedia.org/wiki/Medak_Fort",
+        "images": []
+      },
+      "coords": [
+        78.255,
+        18.04361111
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photoDone": true,
+      "nameTe": "మెదక్ కోట",
+      "teDone": true
+    },
+    "pocharam-wildlife-sanctuary-medak-kamareddy": {
+      "item": {
+        "id": "Q7206319",
+        "label": "Pocharam Wildlife Sanctuary",
+        "te": "పోచారం అభయారణ్యం",
+        "desc": null,
+        "enwiki": "https://en.wikipedia.org/wiki/Pocharam_Wildlife_Sanctuary",
+        "images": [
+          "A view from Pocharam Lake with Herons, Egrets, Openbills etc W IMG 9727.jpg"
+        ]
+      },
+      "coords": [
+        78.2,
+        18.125
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "photo": {
+        "src": "assets/photos/pocharam-wildlife-sanctuary-medak-kamareddy.jpg",
+        "source": "commons-p18",
+        "credit": "J.M.Garg, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": "A view from Pocharam Lake with Herons, Egrets, Openbills etc W IMG 9727.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "పోచారం అభయారణ్యం",
+      "teDone": true
+    },
+    "sri-chamundeshwari-devi-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "శ్రీ చాముండేశ్వరి దేవి టెంపుల్",
+      "teDone": true
+    },
+    "narsapur-urban-forest": {
+      "item": {
+        "id": "Q13000654",
+        "label": "Narsapur",
+        "te": "నర్సాపూర్",
+        "desc": "village in Narsapur mandalam of Medak district, Telangana",
+        "enwiki": "https://en.wikipedia.org/wiki/Narsapur,_Medak_district",
+        "images": []
+      },
+      "coords": [
+        78.282777777,
+        17.738611111
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photoDone": true,
+      "nameTe": "నర్సాపూర్",
+      "teDone": true
+    },
+    "keesaragutta-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "wikiTitle": "Keesaragutta Temple",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Keesaragutta_Temple",
+      "blurb": "Keesaragutta Temple is a Hindu temple dedicated to Lord Shiva and his consort, Parvati, at Keesaragutta, Keesara Village, Medchal-Malkajgiri district, Telangana, India. It is located on a small hillock, roughly 30 km from central Hyderabad, and 12 km (7 mi) from ECIL. The temple draws several lakh devotees for the Maha Shivaratri festival, as well as during the month of Kartika on the Hindu calendar.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Temple_at_Keesaragutta%2C_AP_W_IMG_9127.jpg/330px-Temple_at_Keesaragutta%2C_AP_W_IMG_9127.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photo": {
+        "src": "assets/photos/keesaragutta-temple.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "J.M.Garg, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "కీసరగుట్ట టెంపుల్",
+      "teDone": true
+    },
+    "shamirpet-deer-park": {
+      "item": {
+        "id": "Q16339099",
+        "label": "Shamirpet",
+        "te": "షామీర్పేట్",
+        "desc": "village in Shamirpet mandal, Medchal–Malkajgiri district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Shamirpet",
+        "images": []
+      },
+      "coords": [
+        78.582222222,
+        17.591666666
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photoDone": true,
+      "nameTe": "షామీర్పేట్",
+      "teDone": true
+    },
+    "shamirpet-lake": {
+      "item": {
+        "id": "Q7348705",
+        "label": "Shamirpet Lake",
+        "te": "షామీర్పేట్ చెరువు",
+        "desc": "lake in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Shamirpet_Lake",
+        "images": [
+          "Shamirpet Lake.jpg"
+        ]
+      },
+      "coords": [
+        78.563,
+        17.61
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photo": {
+        "src": "assets/photos/shamirpet-lake.jpg",
+        "source": "commons-p18",
+        "credit": "Abhiomkar, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": "Shamirpet Lake.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "షామీర్పేట్ చెరువు",
+      "teDone": true
+    },
+    "bogatha-waterfall": {
+      "item": null,
+      "coords": [
+        80.500027,
+        18.476135
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "waterfall",
+      "wikiTitle": "Bogatha Waterfall",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bogatha_Waterfall",
+      "blurb": "Bogatha Waterfall is a waterfall located on the Cheekupally stream, Wazeedu Mandal, Mulugu district, Telangana. It is located 120 kilometers (75 mi) from Bhadrachalam, 90 kilometers (56 mi) from Mulugu and 140 kilometers (87 mi) from Warangal. The newly constructed Eturnagaram bridge on National Highway 163 reduced the travelling distance to Hyderabad from 440 kilometers (270 mi) to 329 kilometers (204 mi).",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bogatha_Water_Falls.png/330px-Bogatha_Water_Falls.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/bogatha-waterfall.png",
+        "source": "wikipedia-thumb",
+        "credit": "Telangana forest Department, CC BY 3.0",
+        "page": null,
+        "license": "CC BY 3.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "బొగత వాటర్ఫాల్",
+      "teDone": true
+    },
+    "eturnagaram-wildlife-sanctuary": {
+      "item": {
+        "id": "Q5405089",
+        "label": "Eturnagaram",
+        "te": "ఏటూరునాగారం",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Eturnagaram",
+        "images": [
+          "Forest at Chintoor in Khammam district, Andhra Pradesh.JPG"
+        ]
+      },
+      "coords": [
+        80.4292,
+        18.3389
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "photo": {
+        "src": "assets/photos/eturnagaram-wildlife-sanctuary.jpg",
+        "source": "commons-p18",
+        "credit": "Adityamadhav83, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Forest at Chintoor in Khammam district, Andhra Pradesh.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "ఏటూరునాగారం",
+      "teDone": true
+    },
+    "laknavaram-lake": {
+      "item": {
+        "id": "Q25567504",
+        "label": "Laknavaram Lake",
+        "te": "లక్నవరం సరస్సు",
+        "desc": "body of water",
+        "enwiki": "https://en.wikipedia.org/wiki/Laknavaram_Lake",
+        "images": [
+          "View of Laknavaram lake, from suspension bridge.jpg"
+        ]
+      },
+      "coords": [
+        80.076944444,
+        18.148333333
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photo": {
+        "src": "assets/photos/laknavaram-lake.jpg",
+        "source": "commons-p18",
+        "credit": "SRIKANTH9911, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "View of Laknavaram lake, from suspension bridge.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "లక్నవరం సరస్సు",
+      "teDone": true
+    },
+    "mallur-hemachala-lakshmi-narasimha-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మల్లూరు హేమాచల లక్ష్మి నరసింహ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "medaram-sammakka-saralamma-jatara-site": {
+      "item": {
+        "id": "Q6805144",
+        "label": "Medaram",
+        "te": "మేడారం (సమ్మక్కజాతర)",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Medaram",
+        "images": []
+      },
+      "coords": [
+        80.243458,
+        18.319225
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photoDone": true,
+      "nameTe": "మేడారం (సమ్మక్కజాతర)",
+      "teDone": true
+    },
+    "ramappa-rudreshwara-temple": {
+      "item": {
+        "id": "Q3380656",
+        "label": "Ramappa Temple",
+        "te": "రామప్ప దేవాలయం",
+        "desc": "13th century Kakatiya temple in Telangana",
+        "enwiki": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+        "images": [
+          "Master piece of ramappa temple.jpg"
+        ]
+      },
+      "coords": [
+        79.9425,
+        18.259444444
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/ramappa-rudreshwara-temple.jpg",
+        "source": "commons-p18",
+        "credit": "SukuPhotography, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Master piece of ramappa temple.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "రామప్ప దేవాలయం",
+      "teDone": true
+    },
+    "ramappa-lake": {
+      "item": null,
+      "coords": [
+        79.9393958,
+        18.2339634
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "lake",
+      "wikiTitle": "Ramappa Lake",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ramappa_Lake",
+      "blurb": "Ramappa Lake is a lake situated in Palampeta village, Venkatapur mandal, Mulugu district, Telangana, India. The lake is one of the prominent reservoirs built by Kakatiya rulers.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Historic_Ramappa_Lake-6.JPG/330px-Historic_Ramappa_Lake-6.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Ramappa Cheruvu, Barigalapally, Mulug mandal, Mulugu, Telangana, 506352, India",
+      "photo": {
+        "src": "assets/photos/ramappa-lake.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Thirumal Prasad Patil, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "రామప్ప లేక్",
+      "teDone": true
+    },
+    "tadvai-forest-huts": {
+      "item": {
+        "id": "Q7674690",
+        "label": "Tadvai",
+        "te": "తద్వై",
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Tadvai",
+        "images": []
+      },
+      "coords": [
+        80.3139,
+        18.2333
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photoDone": true,
+      "nameTe": "తద్వై",
+      "teDone": true
+    },
+    "jetprole-jatprole-temple-site": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "జెట్ప్రొలే (జటప్రోలు) టెంపుల్ సైట్",
+      "teDone": true
+    },
+    "somasila-temple-and-krishna-backwaters": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "సోమశిల టెంపుల్ అండ్ కృష్ణ బాసీక్వటర్స్",
+      "teDone": true
+    },
+    "uma-maheshwaram-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "ఉమ మహేశ్వరం టెంపుల్",
+      "teDone": true
+    },
+    "amrabad-tiger-reserve": {
+      "item": {
+        "id": "Q4748609",
+        "label": "Amrabad",
+        "te": "అమ్రాబాద్ (మహబూబ్ నగర్)",
+        "desc": "village in Amrabad mandalam in Nagarkurnool district of Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Amrabad",
+        "images": []
+      },
+      "coords": [
+        78.8333,
+        16.3833
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "photoDone": true,
+      "nameTe": "అమ్రాబాద్ (మహబూబ్ నగర్)",
+      "teDone": true
+    },
+    "farahabad-viewpoint": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "hill",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "ఫరహాబాద్ వ్యూపాయింట్",
+      "teDone": true
+    },
+    "kollapur-madhava-swamy-temple": {
+      "item": {
+        "id": "Q3413618",
+        "label": "Kollapur",
+        "te": "కొల్లాపూర్",
+        "desc": "town in Kollapur mandal, Nagarkurnool district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kollapur",
+        "images": [
+          "Kollapur palace.JPG"
+        ]
+      },
+      "coords": [
+        78.320555555,
+        16.104638888
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/kollapur-madhava-swamy-temple.jpg",
+        "source": "commons-p18",
+        "credit": "Kkkishore, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": "Kollapur palace.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "కొల్లాపూర్",
+      "teDone": true
+    },
+    "mallela-theertham-waterfall": {
+      "item": null,
+      "coords": [
+        78.856403,
+        16.266144
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "waterfall",
+      "wikiTitle": "Mallela Theertham",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mallela_Theertham",
+      "blurb": "Mallela Theertham is a waterfall located in the Nallamala Forest in Nagarkurnool, Telangana, India. The River Krishna flows through this forest. It is located around 58 km from Srisailam and 185 km from Hyderabad.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mallelatheertham.JPG/330px-Mallelatheertham.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/mallela-theertham-waterfall.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Ylnr123, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "మల్లెల తీర్థం వాటర్ఫాల్",
+      "teDone": true
+    },
+    "mannanur": {
+      "item": {
+        "id": "Q13005535",
+        "label": "Mannanur",
+        "te": "మన్ననూర్ (అమ్రాబాద్)",
+        "desc": "human settlement in Amrabad, Nagarkurnool district, Telangana, India",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.760462969,
+        16.365370288
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photoDone": true,
+      "nameTe": "మన్ననూర్ (అమ్రాబాద్)",
+      "teDone": true
+    },
+    "nagarkurnool-tank-bund": {
+      "item": {
+        "id": "Q31502217",
+        "label": "Nagarkurnool",
+        "te": "నాగర్కర్నూల్",
+        "desc": "human settlement in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Nagarkurnool",
+        "images": []
+      },
+      "coords": [
+        78.3102,
+        16.4939
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photoDone": true,
+      "nameTe": "నాగర్కర్నూల్",
+      "teDone": true
+    },
+    "saleshwaram": {
+      "item": null,
+      "coords": [
+        78.6393123,
+        16.1688892
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Saleshwaram Lingamayya Swamy Temple, Rampur, Amrabad mandal, Nagarkurnool, Telangana, India",
+      "photoDone": true,
+      "nameTe": "సలేశ్వరం",
+      "teDone": true
+    },
+    "devarakonda-fort": {
+      "item": {
+        "id": "Q1254798",
+        "label": "Devarakonda",
+        "te": "దేవరకొండ",
+        "desc": "census town in Devarakonda mandal of Nalgonda district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Devarakonda",
+        "images": [
+          "Devarakondafromhill.JPG"
+        ]
+      },
+      "coords": [
+        78.9333,
+        16.7
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photo": {
+        "src": "assets/photos/devarakonda-fort.jpg",
+        "source": "commons-p18",
+        "credit": "User:Ssjasper2003, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": "Devarakondafromhill.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "దేవరకొండ",
+      "teDone": true
+    },
+    "nagarjuna-sagar-dam-telangana-side": {
+      "item": {
+        "id": "Q1112896",
+        "label": "Nagarjuna Sagar Dam",
+        "te": "నాగార్జునసాగర్",
+        "desc": "dam",
+        "enwiki": "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam",
+        "images": [
+          "NagarjunaSagarDam.JPG"
+        ]
+      },
+      "coords": [
+        79.31222222,
+        16.57666667
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photo": {
+        "src": "assets/photos/nagarjuna-sagar-dam-telangana-side.jpg",
+        "source": "commons-p18",
+        "credit": "Sumanthk at English Wikipedia, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": "NagarjunaSagarDam.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "నాగార్జునసాగర్",
+      "teDone": true
+    },
+    "nandikonda": {
+      "item": null,
+      "coords": [
+        79.7844636,
+        19.5126721
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Nandikonda, Babapur, Chintalamanepally mandal, Kumuram Bheem Asifabad, Telangana, 504299, India",
+      "photoDone": true,
+      "nameTe": "నందికొండ",
+      "teDone": true
+    },
+    "pachala-someswara-temple-panagal": {
+      "item": {
+        "id": "Q7121969",
+        "label": "Pachala Someswara temple",
+        "te": "పచ్చల సోమేశ్వర దేవాలయం",
+        "desc": "11th-12th century Hindu temple in Telangana",
+        "enwiki": "https://en.wikipedia.org/wiki/Pachala_Someswara_Temple",
+        "images": [
+          "11th 12th century Pachala Someshwara Temple reliefs and mandapams, Panagal Telangana India - 8.jpg"
+        ]
+      },
+      "coords": [
+        79.288194444,
+        17.079666666
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/pachala-someswara-temple-panagal.jpg",
+        "source": "commons-p18",
+        "credit": "P. Madhusudan, CC0",
+        "page": null,
+        "license": "CC0",
+        "file": "11th 12th century Pachala Someshwara Temple reliefs and mandapams, Panagal Telangana India - 8.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "పచ్చల సోమేశ్వర దేవాలయం",
+      "teDone": true
+    },
+    "panagal-district-museum": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "museum",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పానగల్ డిస్ట్రిక్ట్ ముసెఉం",
+      "teDone": true
+    },
+    "chaya-someshwara-temple-panagal": {
+      "item": {
+        "id": "Q7129809",
+        "label": "Panagal",
+        "te": "పానగల్లు",
+        "desc": "village in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Panagal,_Nalgonda_district",
+        "images": [
+          "Sri Chaya Someswara Temple at Pangal.jpg"
+        ]
+      },
+      "coords": [
+        79.287336,
+        17.077236
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/chaya-someshwara-temple-panagal.jpg",
+        "source": "commons-p18",
+        "credit": "Adityamadhav83, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Sri Chaya Someswara Temple at Pangal.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "పానగల్లు",
+      "teDone": true
+    },
+    "chervugattu-shivalayam": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "చెర్వుగట్టు శివాలయం",
+      "teDone": true
+    },
+    "gudeballore-sri-swayambhu-lakshmi-venkateswara-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "గుడెబల్లూరే శ్రీ స్వయంభూ లక్ష్మీ వెంకటేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "krishna-village-sri-ksheera-lingeswara-temple": {
+      "item": {
+        "id": "Q106713303",
+        "label": "Krishna",
+        "te": null,
+        "desc": "village in Maganoor Mandal of Mahabubnagar District of Telangana",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        77.330717037,
+        16.409629309
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "కృష్ణ విల్లగె శ్రీ క్షీర లింగేశ్వర టెంపుల్",
+      "teDone": true
+    },
+    "krishna-bhima-confluence-and-sri-viranjaneya-swamy-temple-tangidi": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కృష్ణ–భీమా కాన్ఫ్లుయెన్స్ అండ్ శ్రీ వీరాంజనేయ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "sri-kshetra-vallabhapuram-pasupula": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "శ్రీ క్షేత్ర వల్లభాపురం",
+      "teDone": true
+    },
+    "sri-padamati-anjaneya-swamy-temple-makthal": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "శ్రీ పడమటి ఆంజనేయ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "gnana-saraswati-temple-basara": {
+      "item": {
+        "id": "Q5574073",
+        "label": "Gnana Saraswati Temple",
+        "te": "శ్రీ జ్ఞాన సరస్వతి దేవస్థానము, బాసర",
+        "desc": "Hindu temple located on the banks of the Godavari River",
+        "enwiki": "https://en.wikipedia.org/wiki/Gnana_Saraswati_Temple",
+        "images": [
+          "Basar Temple view 02.jpg"
+        ]
+      },
+      "coords": [
+        77.95638889,
+        18.87777778
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/gnana-saraswati-temple-basara.jpg",
+        "source": "commons-p18",
+        "credit": "RameshSharma, CC BY 2.0",
+        "page": null,
+        "license": "CC BY 2.0",
+        "file": "Basar Temple view 02.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "శ్రీ జ్ఞాన సరస్వతి దేవస్థానము, బాసర",
+      "teDone": true
+    },
+    "kadem-reservoir": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కడెం రెసెర్వొఇర్",
+      "teDone": true
+    },
+    "nirmal-paintings-and-toy-crafts": {
+      "item": {
+        "id": "Q2087729",
+        "label": "Nirmal",
+        "te": "నిర్మల్",
+        "desc": "city in Nirmal district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Nirmal",
+        "images": [
+          "Nirmal Handicrafts Shop.jpg"
+        ]
+      },
+      "coords": [
+        78.35,
+        19.1
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photo": {
+        "src": "assets/photos/nirmal-paintings-and-toy-crafts.jpg",
+        "source": "commons-p18",
+        "credit": "Rajkumar6182, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Nirmal Handicrafts Shop.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "నిర్మల్",
+      "teDone": true
+    },
+    "ali-sagar": {
+      "item": null,
+      "coords": [
+        77.9885066,
+        18.7585827
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "ALI SAGAR LIFT CANAL, Bhagepalle, Renjal mandal, Nizamabad, Telangana, India",
+      "photoDone": true,
+      "nameTe": "అలీ సాగర్",
+      "teDone": true
+    },
+    "ashok-sagar": {
+      "item": null,
+      "coords": [
+        79.3903283,
+        16.708914
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Ashok Nagar, Boya Guda, Tirumalagiri_Sagar mandal, Nalgonda, Telangana, India",
+      "photoDone": true,
+      "nameTe": "అశోక్ సాగర్",
+      "teDone": true
+    },
+    "dichpally-ramalayam": {
+      "item": {
+        "id": "Q5272541",
+        "label": "Dichpally Ramalayam",
+        "te": "ఖిల్లా రామాలయం",
+        "desc": "building in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Dichpally_Ramalayam",
+        "images": [
+          "Dichpally ramalayam nizamabad TS.jpg"
+        ]
+      },
+      "coords": [
+        78.101,
+        18.392
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photo": {
+        "src": "assets/photos/dichpally-ramalayam.jpg",
+        "source": "commons-p18",
+        "credit": "pullurinaveen, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Dichpally ramalayam nizamabad TS.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "ఖిల్లా రామాలయం",
+      "teDone": true
+    },
+    "mallaram-forest": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మల్లారం ఫారెస్ట్",
+      "teDone": true
+    },
+    "raghunatha-temple": {
+      "item": null,
+      "coords": [
+        78.5263371,
+        17.364493
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Raghunatha estates, Sai Baba Temple Road, Lalitha Nagar, Ward 23 Gaddiannaram, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Saroornagar mandal, Ranga Reddy, Telangana, 500060, India",
+      "photoDone": true,
+      "nameTe": "రఘునాథ టెంపుల్",
+      "teDone": true
+    },
+    "siddulagutta-temple-armoor": {
+      "item": {
+        "id": "Q3429927",
+        "label": "Armoor",
+        "te": "ఆర్మూరు",
+        "desc": "city in Armur mandal of Nizamabad district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Armoor",
+        "images": []
+      },
+      "coords": [
+        78.29,
+        18.79
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "ఆర్మూరు",
+      "teDone": true
+    },
+    "dhulikatta-buddhist-stupa": {
+      "item": {
+        "id": "Q142542369",
+        "label": "Buddhist Stupa Dhulikatta",
+        "te": null,
+        "desc": null,
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        79.271944444,
+        18.609444444
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "ధూళికట్ట బుద్ధిష్ట్ స్తూప",
+      "teDone": true
+    },
+    "peddabonkuru-archaeological-site": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పెద్దబొంకూరు ఆర్కియాలజికల్ సైట్",
+      "teDone": true
+    },
+    "ramagiri-fort": {
+      "item": {
+        "id": "Q20890437",
+        "label": "Ramagiri Fort",
+        "te": "రామగిరిఖిల్లా",
+        "desc": "Fort in Peddapalli",
+        "enwiki": "https://en.wikipedia.org/wiki/Ramagiri_Fort",
+        "images": [
+          "Ramagiri Fort.jpg"
+        ]
+      },
+      "coords": [
+        79.533,
+        18.583
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photo": {
+        "src": "assets/photos/ramagiri-fort.jpg",
+        "source": "commons-p18",
+        "credit": "Urssiva, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Ramagiri Fort.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "రామగిరిఖిల్లా",
+      "teDone": true
+    },
+    "sabitham-waterfalls": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "సబితమ్ వాటర్ఫాల్స్",
+      "teDone": true
+    },
+    "nampally-gutta-lakshmi-narasimha-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "నాంపల్లి గుట్టా లక్ష్మి నరసింహ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "singa-samudram-cheruvu": {
+      "item": null,
+      "coords": [
+        78.6013302,
+        18.3555795
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Singa Samudram Cheruvu, Yellareddypet mandal, Rajanna Sircilla, Telangana, India",
+      "photoDone": true,
+      "nameTe": "సింగ సముద్రం చెరువు",
+      "teDone": true
+    },
+    "vemulawada-sri-raja-rajeshwara-swamy-temple": {
+      "item": {
+        "id": "Q59066208",
+        "label": "Vemulawada",
+        "te": "వేములవాడ",
+        "desc": "census town in Vemulawada 038 mandal of Karimnagar district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Vemulawada,_Rajanna_Sircilla_district",
+        "images": []
+      },
+      "coords": [
+        78.88333333,
+        18.46666667
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "వేములవాడ",
+      "teDone": true
+    },
+    "chilkur-balaji-temple": {
+      "item": {
+        "id": "Q5098989",
+        "label": "Chilkur Balaji Temple",
+        "te": "చిలుకూరు బాలాజీ దేవాలయం",
+        "desc": "Hindu temple",
+        "enwiki": "https://en.wikipedia.org/wiki/Chilkoor_Balaji_Temple",
+        "images": [
+          "Gopuram at Chilkur Temple1.jpg"
+        ]
+      },
+      "coords": [
+        78.29861111,
+        17.35833333
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/chilkur-balaji-temple.jpg",
+        "source": "commons-p18",
+        "credit": "Adityamadhav83, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Gopuram at Chilkur Temple1.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "చిలుకూరు బాలాజీ దేవాలయం",
+      "teDone": true
+    },
+    "himayat-sagar-lake": {
+      "item": null,
+      "coords": [
+        78.35,
+        17.3
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "lake",
+      "wikiTitle": "Himayat Sagar",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Himayat_Sagar",
+      "blurb": "Himayat Sagar is an artificial lake about 20 kilometres (12 mi) from Hyderabad in the Ranga Reddy district of Telangana, India. It lies parallel to a larger artificial lake called Osman Sagar. The storage capacity of the reservoir is 84,016 cubic metres.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Himayat_Sagar.jpg/330px-Himayat_Sagar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/himayat-sagar-lake.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "User:Randhirreddy, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "హిమాయత్ సాగర్ లేక్",
+      "teDone": true
+    },
+    "mrugavani-national-park": {
+      "item": {
+        "id": "Q3092307",
+        "label": "Mrugavani National Park",
+        "te": "మృగవని జాతీయ వనం",
+        "desc": "national park of India",
+        "enwiki": "https://en.wikipedia.org/wiki/Mrugavani_National_Park",
+        "images": [
+          "Daboia head.jpg"
+        ]
+      },
+      "coords": [
+        78.34111111,
+        17.35777778
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "wildlife",
+      "photo": {
+        "src": "assets/photos/mrugavani-national-park.jpg",
+        "source": "commons-p18",
+        "credit": "CC BY-SA 2.5",
+        "page": null,
+        "license": "CC BY-SA 2.5",
+        "file": "Daboia head.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "మృగవని జాతీయ వనం",
+      "teDone": true
+    },
+    "osman-sagar-lake": {
+      "item": {
+        "id": "Q7107102",
+        "label": "Osman Sagar",
+        "te": "ఉస్మాన్ సాగర్",
+        "desc": "reservoir near Hyderabad in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Osman_Sagar",
+        "images": [
+          "BalancingRocks OsmanSagar.jpg"
+        ]
+      },
+      "coords": [
+        78.3,
+        17.383333333
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photo": {
+        "src": "assets/photos/osman-sagar-lake.jpg",
+        "source": "commons-p18",
+        "credit": "Swaanan, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": "BalancingRocks OsmanSagar.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "ఉస్మాన్ సాగర్",
+      "teDone": true
+    },
+    "statue-of-equality": {
+      "item": {
+        "id": "Q30668287",
+        "label": "Statue of Equality",
+        "te": "సమతామూర్తి",
+        "desc": "Statue of Sri Ramanuja in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Statue_of_Equality_(Ramanuja)",
+        "images": [
+          "Statue Of Equality Samatha Murthy.jpg"
+        ]
+      },
+      "coords": [
+        78.3332,
+        17.186
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photo": {
+        "src": "assets/photos/statue-of-equality.jpg",
+        "source": "commons-p18",
+        "credit": "Kasyap, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Statue Of Equality Samatha Murthy.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "సమతామూర్తి",
+      "teDone": true
+    },
+    "mount-opera": {
+      "item": null,
+      "coords": [
+        78.7214486,
+        17.3151492
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Mount Opera, NH65, Kothaguda, Batasingaram, Abdullapurmet mandal, Ranga Reddy, Telangana, 501512, India",
+      "photoDone": true,
+      "nameTe": "మౌంట్ ఓపెరా",
+      "teDone": true
+    },
+    "ocean-park": {
+      "item": null,
+      "coords": [
+        78.3290447,
+        17.3898533
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Ocean Park India, Pavani Boulevard Rd, Kokapet, Gandipet mandal, Ranga Reddy, Telangana, 500075, India",
+      "photoDone": true,
+      "nameTe": "ఓషన్ పార్క్",
+      "teDone": true
+    },
+    "ramoji-film-city": {
+      "item": {
+        "id": "Q1786944",
+        "label": "Ramoji Film City",
+        "te": "రామోజీ ఫిల్మ్ సిటీ",
+        "desc": "film studio in Hyderabad, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Ramoji_Film_City",
+        "images": [
+          "Ramoji Film City.jpg"
+        ]
+      },
+      "coords": [
+        78.6802,
+        17.2523
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "other",
+      "photo": {
+        "src": "assets/photos/ramoji-film-city.jpg",
+        "source": "commons-p18",
+        "credit": "Shillika, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Ramoji Film City.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "రామోజీ ఫిల్మ్ సిటీ",
+      "teDone": true
+    },
+    "sanghi-temple": {
+      "item": {
+        "id": "Q7417988",
+        "label": "Sanghi Temple",
+        "te": "sanghi temple",
+        "desc": "building in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Sanghi_Temple",
+        "images": [
+          "Sanghi Temple, Hyderabad.jpg"
+        ]
+      },
+      "coords": [
+        78.6758,
+        17.2668
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/sanghi-temple.jpg",
+        "source": "commons-p18",
+        "credit": "Naidugari Jayanna, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Sanghi Temple, Hyderabad.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "sanghi temple",
+      "teDone": true
+    },
+    "heritage-jail-museum": {
+      "item": {
+        "id": "Q48731402",
+        "label": "Heritage Jail Museum",
+        "te": "హెరిటేజ్ జైలు మ్యూజియం",
+        "desc": "prison museum in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Heritage_Jail_Museum",
+        "images": []
+      },
+      "coords": [
+        78.086844,
+        17.630175
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "museum",
+      "photoDone": true,
+      "nameTe": "హెరిటేజ్ జైలు మ్యూజియం",
+      "teDone": true
+    },
+    "kondapur-archaeological-museum": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "museum",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కొండాపూర్ ఆర్కియాలజికల్ ముసెఉం",
+      "teDone": true
+    },
+    "manjeera-reservoir": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మంజీరా రెసెర్వొఇర్",
+      "teDone": true
+    },
+    "manjeera-wildlife-sanctuary": {
+      "item": null,
+      "coords": [
+        78.0727893,
+        17.6510314
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "wildlife",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "Manjeera Wildlife Sanctuary, Kalabgoor, Sangareddy mandal, Sangareddy, Telangana, India",
+      "photoDone": true,
+      "nameTe": "మంజీరా వైల్డ్లైఫ్ సాంకేటుగారి",
+      "teDone": true
+    },
+    "singur-dam": {
+      "item": {
+        "id": "Q7524285",
+        "label": "Singur Dam",
+        "te": "సింగూర్ డ్యాం",
+        "desc": "dam in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Singur_Dam",
+        "images": [
+          "Singur Landsat 8 OLI 20171102 cc431.png"
+        ]
+      },
+      "coords": [
+        77.9278,
+        17.7496
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photo": {
+        "src": "assets/photos/singur-dam.png",
+        "source": "commons-p18",
+        "credit": "Paul Passy, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "Singur Landsat 8 OLI 20171102 cc431.png"
+      },
+      "photoDone": true,
+      "nameTe": "సింగూర్ డ్యాం",
+      "teDone": true
+    },
+    "komati-cheruvu": {
+      "item": {
+        "id": "Q135041711",
+        "label": "Komati Cheruvu",
+        "te": "కోమటి చెరువు",
+        "desc": "Komati Cheruvu is a lake, often referred to as a mini Tank Bund, located in Siddipet, Telangana, India.",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.840861,
+        18.095306
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photoDone": true,
+      "nameTe": "కోమటి చెరువు",
+      "teDone": true
+    },
+    "komuravelli-mallikarjuna-swamy-temple": {
+      "item": {
+        "id": "Q12994832",
+        "label": "Komuravelli",
+        "te": "కోమరవల్లి",
+        "desc": "human settlement in Komuravelli mandal, Siddipet district, Telangana, India",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.892944444,
+        17.930805555
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "కోమరవల్లి",
+      "teDone": true
+    },
+    "kondapochamma-temple-markook": {
+      "item": {
+        "id": "Q13005615",
+        "label": "Markook",
+        "te": "మర్కూక్",
+        "desc": "Village in Mulugu Mandal of Siddipet District, Telangana",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.7207,
+        17.7521
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "మర్కూక్",
+      "teDone": true
+    },
+    "koti-lingeswara-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కోటి లింగేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "lakudaram-lake": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "లాకుదరం లేక్",
+      "teDone": true
+    },
+    "nacharam-lakshmi-narasimha-swamy-temple": {
+      "item": {
+        "id": "Q6957137",
+        "label": "Nacharam",
+        "te": "నాచారం",
+        "desc": "neighborhood in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Nacharam",
+        "images": []
+      },
+      "coords": [
+        78.533333333,
+        17.816666666
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "నాచారం",
+      "teDone": true
+    },
+    "nagadevatha-temple": {
+      "item": null,
+      "coords": [
+        78.497413,
+        17.4843202
+      ],
+      "precision": "exact",
+      "source": "nominatim",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "nominatimLabel": "NagaDevatha Temple, Military Dairy Farm Road, Teachers Colony, Ward 135 Venkatapuram, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal–Malkajgiri, Telangana, 500015, India",
+      "photoDone": true,
+      "nameTe": "నాగదేవత టెంపుల్",
+      "teDone": true
+    },
+    "ranganayaka-sagar-reservoir": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "రంగనాయక సాగర్ రెసెర్వొఇర్",
+      "teDone": true
+    },
+    "renuka-ellamma-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "రేణుకా ఎల్లమ్మ టెంపుల్",
+      "teDone": true
+    },
+    "saraswati-kshetramu-ananthasagar": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "సరస్వతి క్షేత్రము",
+      "teDone": true
+    },
+    "shanigaram-reservoir": {
+      "item": {
+        "id": "Q18357562",
+        "label": "Shanigaram Reservoir",
+        "te": "శనిగరం జలాశయం",
+        "desc": "dam in Shanigaram Village, Karimnagar district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Shanigaram_Reservoir",
+        "images": []
+      },
+      "coords": [
+        79.0139,
+        18.1861
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photoDone": true,
+      "nameTe": "శనిగరం జలాశయం",
+      "teDone": true
+    },
+    "swayambhu-shambu-lingeswara-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "స్వయంభు శంబు లింగేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "wargal-vidya-saraswati-temple-complex": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "వర్గల్ విద్య సరస్వతి టెంపుల్ కాంప్లెక్స్",
+      "teDone": true
+    },
+    "arvapally-dargah": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "అర్వపల్లి దర్గాహ్",
+      "teDone": true
+    },
+    "jan-pahad-dargah": {
+      "item": null,
+      "coords": [
+        79.70632,
+        16.72864
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "temple",
+      "wikiTitle": "Jan Pahad Dargah",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Jan_Pahad_Dargah",
+      "blurb": "Jan Pahad Saidulu Dargah is a dargah situated in Palakeedu Mandal in Suryapet district in Telangana, India. People from different religious faiths visit the holy shrine on the occasion of the annual Urs festival.",
+      "pageImage": null,
+      "discoverDone": true,
+      "photoDone": true,
+      "nameTe": "జాన్ పహాడ్ దర్గాహ్",
+      "teDone": true
+    },
+    "peddagattu-jatara-site": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పెద్దగట్టు జాతర సైట్",
+      "teDone": true
+    },
+    "phanigiri-buddhist-site": {
+      "item": {
+        "id": "Q106356219",
+        "label": "Phanigiri",
+        "te": "ఫణిగిరి",
+        "desc": "Buddhist archaeological site in Telangana",
+        "enwiki": "https://en.wikipedia.org/wiki/Phanigiri",
+        "images": [
+          "3rd century BCE to 4th century CE Buddhist monastery and artwork, Phanigiri Telangana India - 45.jpg"
+        ]
+      },
+      "coords": [
+        79.470416666,
+        17.428111111
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/phanigiri-buddhist-site.jpg",
+        "source": "commons-p18",
+        "credit": "Ms Sarah Welch, CC0",
+        "page": null,
+        "license": "CC0",
+        "file": "3rd century BCE to 4th century CE Buddhist monastery and artwork, Phanigiri Telangana India - 45.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "ఫణిగిరి",
+      "teDone": true
+    },
+    "pillalamarri-temples": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "పిల్లలమఱ్ఱి టెంపుల్స్",
+      "teDone": true
+    },
+    "undrugonda-lakshmi-narasimha-swamy-temple": {
+      "item": {
+        "id": "Q28404267",
+        "label": "Undrugonda",
+        "te": null,
+        "desc": "human settlement in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Undrugonda",
+        "images": []
+      },
+      "coords": [
+        79.6236,
+        17.1415
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "ఉండ్రుగొండ లక్ష్మి నరసింహ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "yoga-narasimha-swamy-temple-arvapally": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "యోగ నరసింహ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "anantha-padmanabha-swamy-temple": {
+      "item": {
+        "id": "Q134325674",
+        "label": "Bharat Petroleum Fuel Filling Station Tunkimetla (Sri Anantha Padmanabha Fuels)",
+        "te": null,
+        "desc": "bharat petroleum fuel filling station located at Tunkimetla, Vikarabad, India",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        77.730203,
+        17.148454
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "అనంత పద్మనాభ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "ananthagiri-hills-and-forest": {
+      "item": {
+        "id": "Q4751479",
+        "label": "Ananthagiri Hills",
+        "te": "అనంతగిరి కొండలు",
+        "desc": "Vikarabad, Ranga Reddy district, Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Ananthagiri_Hills,_Vikarabad_district",
+        "images": [
+          "Ananthagiri Hills.JPG"
+        ]
+      },
+      "coords": [
+        77.863,
+        17.312
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "hill",
+      "photo": {
+        "src": "assets/photos/ananthagiri-hills-and-forest.jpg",
+        "source": "commons-p18",
+        "credit": "Praveen120, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": "Ananthagiri Hills.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "అనంతగిరి కొండలు",
+      "teDone": true
+    },
+    "bhoolokeshwar-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "భూలోకేశ్వర్ టెంపుల్",
+      "teDone": true
+    },
+    "kotpally-reservoir": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "lake",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "కోటిపల్లి రెసెర్వొఇర్",
+      "teDone": true
+    },
+    "bugga-rameshwaram-temple-ananthagiri": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "బుగ్గ రామేశ్వరం టెంపుల్",
+      "teDone": true
+    },
+    "pangal-fort-pangal-killa": {
+      "item": {
+        "id": "Q11939981",
+        "label": "Pangal",
+        "te": null,
+        "desc": "building in India",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.13333333,
+        16.25
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photoDone": true,
+      "nameTe": "పానగల్ ఫోర్ట్ (పానగల్ కీళ్ల)",
+      "teDone": true
+    },
+    "ranganayaka-swamy-temple-srirangapur": {
+      "item": {
+        "id": "Q97355724",
+        "label": "Srirangapur",
+        "te": null,
+        "desc": "village in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Srirangapur",
+        "images": []
+      },
+      "coords": [
+        78.050564,
+        16.191597
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "రంగనాయక స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "venkateswara-swamy-temple-wanaparthy": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "వెంకటేశ్వర స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "wanaparthy-palace": {
+      "item": null,
+      "coords": [
+        78.0622,
+        16.3623
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "fort",
+      "wikiTitle": "Wanaparthy",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Wanaparthy",
+      "blurb": "Wanaparthy is a town in the Wanaparthy district of Telangana, India. Wanaparthy Samsthanam was founded in 1512 AD, after the Kakatiya kingdom declined. In 1817 AD, the Suguru estate's capital was transferred to Wanaparthy Province in 1817 AD",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wanaparthy_palace.JPG/330px-Wanaparthy_palace.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/wanaparthy-palace.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Kkkishore at en.wikipedia, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "వనపర్తి పాలస్",
+      "teDone": true
+    },
+    "wanaparthy-town-and-markets": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "వనపర్తి టౌన్ అండ్ మర్కెట్స్",
+      "teDone": true
+    },
+    "khilla-ghanpur-fort": {
+      "item": {
+        "id": "Q22936298",
+        "label": "Khilla Ghanpur",
+        "te": "ఖిల్లా ఘన్పూర్",
+        "desc": null,
+        "enwiki": "https://en.wikipedia.org/wiki/Khilla_Ghanpur",
+        "images": []
+      },
+      "coords": [
+        78.056944444,
+        16.562222222
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photoDone": true,
+      "nameTe": "ఖిల్లా ఘన్పూర్",
+      "teDone": true
+    },
+    "sarala-sagar-project": {
+      "item": null,
+      "coords": [
+        77.899,
+        16.412
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "other",
+      "wikiTitle": "Sarala Sagar Project",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sarala_Sagar_Project",
+      "blurb": "Sarala Sagar is located in Wanaparthy District, Telangana, India, 7 km (4.3 mi) away from National Highway 44.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sarala_sagar.jpg/330px-Sarala_sagar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/sarala-sagar-project.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Apbook, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "సరళ సాగర్ ప్రాజెక్ట్",
+      "teDone": true
+    },
+    "khush-mahal": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "other",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "ఖుష్ మహల్",
+      "teDone": true
+    },
+    "pakhal-lake": {
+      "item": {
+        "id": "Q3374015",
+        "label": "Pakhal Lake",
+        "te": "పాకాల సరస్సు",
+        "desc": "lake in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Pakhal_Lake",
+        "images": [
+          "Pakhal Lake Telangana.jpg"
+        ]
+      },
+      "coords": [
+        79.983333333,
+        17.95
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "lake",
+      "photo": {
+        "src": "assets/photos/pakhal-lake.jpg",
+        "source": "commons-p18",
+        "credit": "Alosh Bennett, CC BY 2.0",
+        "page": null,
+        "license": "CC BY 2.0",
+        "file": "Pakhal Lake Telangana.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "పాకాల సరస్సు",
+      "teDone": true
+    },
+    "warangal-fort-and-kakatiya-kala-thoranam": {
+      "item": {
+        "id": "Q17151930",
+        "label": "Kakatiya Kala Thoranam",
+        "te": "కాకతీయ కళా తోరణం",
+        "desc": "building in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+        "images": [
+          "Warangal fort.jpg"
+        ]
+      },
+      "coords": [
+        79.6161,
+        17.9563
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photo": {
+        "src": "assets/photos/warangal-fort-and-kakatiya-kala-thoranam.jpg",
+        "source": "commons-p18",
+        "credit": "Skorthiw at English Wikipedia, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": "Warangal fort.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "కాకతీయ కళా తోరణం",
+      "teDone": true
+    },
+    "bhongir-bhuvanagiri-fort": {
+      "item": {
+        "id": "Q797132",
+        "label": "Bhongir",
+        "te": "భువనగిరి",
+        "desc": "city in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Bhuvanagiri_(Bhongir)",
+        "images": [
+          "A view of Bhongir Fort, AP W IMG 3108.jpg"
+        ]
+      },
+      "coords": [
+        78.89,
+        17.51
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photo": {
+        "src": "assets/photos/bhongir-bhuvanagiri-fort.jpg",
+        "source": "commons-p18",
+        "credit": "J.M.Garg, CC BY-SA 4.0",
+        "page": null,
+        "license": "CC BY-SA 4.0",
+        "file": "A view of Bhongir Fort, AP W IMG 3108.jpg"
+      },
+      "photoDone": true,
+      "nameTe": "భువనగిరి",
+      "teDone": true
+    },
+    "kolanupaka-jain-temple": {
+      "item": {
+        "id": "Q106363526",
+        "label": "Kolanupaka",
+        "te": "కొలనుపాక",
+        "desc": "village and mandal in Telangana with major temple ruins",
+        "enwiki": "https://en.wikipedia.org/wiki/Kolanupaka",
+        "images": []
+      },
+      "coords": [
+        79.036888888,
+        17.691222222
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "కొలనుపాక",
+      "teDone": true
+    },
+    "matsyagiri-lakshmi-narasimha-swamy-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "మత్స్యగిరి లక్ష్మి నరసింహ స్వామి టెంపుల్",
+      "teDone": true
+    },
+    "rachakonda-fort": {
+      "item": {
+        "id": "Q7279103",
+        "label": "Rachakonda",
+        "te": "రాచకొండ",
+        "desc": "village in Narayanapur mandal, Yadadri Bhuvanagiri district of Telangana, India",
+        "enwiki": null,
+        "images": []
+      },
+      "coords": [
+        78.8025,
+        17.18222222
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "fort",
+      "photoDone": true,
+      "nameTe": "రాచకొండ",
+      "teDone": true
+    },
+    "surendrapuri": {
+      "item": null,
+      "coords": [
+        78.94444444,
+        17.565
+      ],
+      "precision": "exact",
+      "source": "wikipedia",
+      "bulkDone": true,
+      "category": "temple",
+      "wikiTitle": "Surendrapuri",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Surendrapuri",
+      "blurb": "Surendrapuri is a religious tourism destination located near Hyderabad, Telangana, India in the Yadadri Bhuvanagiri district. The 17-acre religious complex includes the Kunda Satyanarayana Kaladhamam - India's first mythological museum, Panchamukha Hanumadeeswara Devasthanam (Hindu temple), Navagraha temples, Nagakoti idol, and Surendrapuri's iconic two-sided Panchamukha Hanuman-Shiva statue.",
+      "pageImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kunda_Satyanarayana_Kaladhamam_3.JPG/330px-Kunda_Satyanarayana_Kaladhamam_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "discoverDone": true,
+      "photo": {
+        "src": "assets/photos/surendrapuri.jpg",
+        "source": "wikipedia-thumb",
+        "credit": "Strike Eagle, CC BY-SA 3.0",
+        "page": null,
+        "license": "CC BY-SA 3.0",
+        "file": null
+      },
+      "photoDone": true,
+      "nameTe": "సురేంద్రపురి",
+      "teDone": true
+    },
+    "yadadri-lakshmi-narasimha-swamy-temple-yadagirigutta": {
+      "item": {
+        "id": "Q577793",
+        "label": "Yadagirigutta",
+        "te": "యాదగిరిగుట్ట",
+        "desc": "census town",
+        "enwiki": "https://en.wikipedia.org/wiki/Yadagirigutta",
+        "images": [
+          "Yadagirigutta temple view.JPG"
+        ]
+      },
+      "coords": [
+        78.94611111,
+        17.58638889
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photo": {
+        "src": "assets/photos/yadadri-lakshmi-narasimha-swamy-temple-yadagirigutta.jpg",
+        "source": "commons-p18",
+        "credit": "Randhir, Public domain",
+        "page": null,
+        "license": "Public domain",
+        "file": "Yadagirigutta temple view.JPG"
+      },
+      "photoDone": true,
+      "nameTe": "యాదగిరిగుట్ట",
+      "teDone": true
+    },
+    "kolanupaka-someshwara-temple": {
+      "item": {
+        "id": "Q106363526",
+        "label": "Kolanupaka",
+        "te": "కొలనుపాక",
+        "desc": "village and mandal in Telangana with major temple ruins",
+        "enwiki": "https://en.wikipedia.org/wiki/Kolanupaka",
+        "images": []
+      },
+      "coords": [
+        79.036888888,
+        17.691222222
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "temple",
+      "photoDone": true,
+      "nameTe": "కొలనుపాక",
+      "teDone": true
+    },
+    "pochampally-handloom-village": {
+      "item": {
+        "id": "Q3415080",
+        "label": "Pochampally",
+        "te": "పోచంపల్లి (భూదాన్)",
+        "desc": "census Town in Telangana, India",
+        "enwiki": "https://en.wikipedia.org/wiki/Bhoodan_Pochampally",
+        "images": []
+      },
+      "coords": [
+        78.6433,
+        17.3861
+      ],
+      "precision": "exact",
+      "source": "wikidata",
+      "bulkDone": true,
+      "category": "craft",
+      "photoDone": true,
+      "nameTe": "పోచంపల్లి (భూదాన్)",
+      "teDone": true
+    },
+    "swarnagiri-venkateswara-temple": {
+      "item": null,
+      "coords": null,
+      "precision": "approx",
+      "source": "district",
+      "bulkDone": true,
+      "category": "temple",
+      "discoverDone": true,
+      "nominatimDone": true,
+      "photoDone": true,
+      "nameTe": "స్వర్ణగిరి వెంకటేశ్వర టెంపుల్",
+      "teDone": true
+    }
+  }
+}

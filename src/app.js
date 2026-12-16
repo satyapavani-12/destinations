@@ -1,6 +1,7 @@
 // App bootstrap: load data, build the map + UI, and wire routing.
 import { createMap, CATEGORY_COLORS } from "./map.js";
 import { createUI } from "./ui.js";
+import { t } from "./i18n.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -149,15 +150,21 @@ async function boot() {
     }
   }
 
-  if (loaderText) loaderText.textContent = `Loading ${data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0)} places…`;
+  if (loaderText) loaderText.textContent = `Loading ${data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0)} destinations…`;
 
-  const stateBtn = $("state-toggle");
-  if (stateBtn) {
-    stateBtn.dataset.state = state;
-    stateBtn.textContent = stateLabel;
-    stateBtn.setAttribute("aria-label", `Switch to ${state === "ap" ? "Telangana" : "Andhra Pradesh"}`);
-    stateBtn.addEventListener("click", () => {
-      const next = state === "ap" ? "ts" : "ap";
+  const stateSelect = $("state-select");
+
+  if (stateSelect) {
+    const apOption = stateSelect.querySelector('option[value="ap"]');
+    const tsOption = stateSelect.querySelector('option[value="ts"]');
+    // Telangana header renders in Telugu; Andhra Pradesh follows the UI language.
+    // On initial load the UI language is English ("en"), set by applyLanguage below.
+    const displayLang = state === "ts" ? "te" : "en";
+    if (apOption) apOption.textContent = t(displayLang, "stateAp");
+    if (tsOption) tsOption.textContent = t(displayLang, "stateTs");
+    stateSelect.value = state;
+    stateSelect.addEventListener("change", () => {
+      const next = stateSelect.value;
       const url = new URL(window.location);
       url.searchParams.set("state", next);
       window.location.href = url.toString();
@@ -174,6 +181,36 @@ async function boot() {
       onLanguageChange: (lang) => {
         ui.applyLanguage(lang);
         mapApi?.setLanguage(lang);
+        // Re-apply state-specific brand & dropdown: applyLanguage re-renders
+        // data-i18n nodes, so re-assert the Telugu Telangana header & options.
+        const brandTitle = document.querySelector(".brand-title");
+        const brandSub = document.querySelector(".brand-sub");
+        if (brandTitle) {
+          brandTitle.textContent =
+            state === "ts" ? t("te", "stateTs") : t(lang, "stateAp");
+        }
+        if (brandSub) {
+          const total =
+            data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0);
+          const subLang = state === "ts" ? "te" : lang;
+          brandSub.textContent = `${total} ${t(subLang, "places")} · 3D atlas`;
+        }
+        const stateSelect = $("state-select");
+        if (stateSelect) {
+          // Selection box options stay in English on both states.
+          const apOption = stateSelect.querySelector('option[value="ap"]');
+          const tsOption = stateSelect.querySelector('option[value="ts"]');
+          if (apOption) apOption.textContent = t("en", "stateAp");
+          if (tsOption) tsOption.textContent = t("en", "stateTs");
+        }
+        const stateLabelEl = document.querySelector(".state-label");
+        if (stateLabelEl) {
+          stateLabelEl.textContent = t("en", "stateLabel");
+        }
+        const brandMark = document.getElementById("brand-mark");
+        if (brandMark) {
+          brandMark.textContent = state === "ts" ? "తెల" : "ఆం";
+        }
       },
     },
   });
@@ -286,15 +323,12 @@ async function boot() {
   function searchChanged(needle) {
     window.clearTimeout(searchTimer);
     const all = ui.getAllPlaces();
-    const byCat = activeCat
-      ? all.filter((p) => p.category === activeCat)
-      : all;
     if (!needle) {
-      mapApi.setPlaceFilter(activeCat ? byCat.map((p) => p.id) : null);
+      mapApi.setPlaceFilter(null);
       return;
     }
     searchTimer = window.setTimeout(() => {
-      const matches = byCat.filter((place) =>
+      const matches = all.filter((place) =>
         [place.name, place.nameTe ?? "", place.district.name, place.district.nameTe ?? ""]
           .join(" ")
           .toLowerCase()
@@ -347,40 +381,6 @@ async function boot() {
     button.addEventListener("click", () => setMode(button.dataset.mode));
   }
 
-  // ------------------------------------------------------------- category filters
-  const catButtons = [...document.querySelectorAll("#category-filter button")];
-  const catFilterEl = document.getElementById("category-filter");
-  let activeCat = "";
-
-  function setCategory(cat) {
-    activeCat = cat;
-    for (const b of catButtons) {
-      const pressed = b.dataset.cat === cat;
-      b.setAttribute("aria-pressed", pressed ? "true" : "false");
-      b.classList.toggle("active", pressed);
-    }
-    const all = ui.getAllPlaces();
-    const ids = cat ? all.filter((p) => p.category === cat).map((p) => p.id) : null;
-    mapApi.setPlaceFilter(ids);
-    localStorage.setItem("ap.cat", cat);
-  }
-
-  for (const b of catButtons) {
-    b.addEventListener("click", () => setCategory(b.dataset.cat));
-  }
-
-  const savedCat = localStorage.getItem("ap.cat");
-  if (savedCat) {
-    const btn = catButtons.find((b) => b.dataset.cat === savedCat);
-    if (btn) {
-      btn.setAttribute("aria-pressed", "true");
-      btn.classList.add("active");
-      activeCat = savedCat;
-      setCategory(savedCat);
-    }
-  }
-  catFilterEl.hidden = false;
-
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
       if (currentPlaceId) clearPlace();
@@ -425,10 +425,29 @@ async function boot() {
   // apply state-specific brand text (after i18n so it isn't overridden)
   const brandTitle = document.querySelector(".brand-title");
   const brandSub = document.querySelector(".brand-sub");
-  if (brandTitle) brandTitle.textContent = stateLabel;
+  const stateLabelEl = document.querySelector(".state-label");
+  const brandMark = document.getElementById("brand-mark");
+  const stateLang = state === "ts" ? "te" : "en";
+  if (brandTitle) {
+    brandTitle.textContent = stateLang === "te" ? t("te", "stateTs") : t(stateLang, "stateAp");
+  }
   if (brandSub) {
     const total = data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0);
-    brandSub.textContent = `${total} places · 3D atlas`;
+    brandSub.textContent = `${total} ${t(stateLang, "places")} · 3D atlas`;
+  }
+  if (stateLabelEl) {
+    // Selection box label stays in English on both states.
+    stateLabelEl.textContent = t("en", "stateLabel");
+  }
+  // Selection box options stay in English on both states.
+  if (stateSelect) {
+    const apOption = stateSelect.querySelector('option[value="ap"]');
+    const tsOption = stateSelect.querySelector('option[value="ts"]');
+    if (apOption) apOption.textContent = t("en", "stateAp");
+    if (tsOption) tsOption.textContent = t("en", "stateTs");
+  }
+  if (brandMark) {
+    brandMark.textContent = state === "ts" ? "తెల" : "ఆం";
   }
 
   setMode(localStorage.getItem("ap.mode") ?? "satellite");
