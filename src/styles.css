@@ -1153,3 +1153,70 @@ body[data-lang="te"] .card-title {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Sponsor card — Bay of Bengal area, shown only at high level (low zoom) */
+.sponsor-card {
+  position: fixed;
+  top: 35%;
+  left: 60%;
+  width: 210px;
+  height: 78px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--panel-strong);
+  backdrop-filter: blur(12px) saturate(100%);
+  color: var(--text);
+  font-family: var(--font-ui);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  box-shadow: var(--shadow);
+  z-index: 40;
+  cursor: pointer;
+  transition: transform 200ms ease, opacity 200ms ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sponsor-card[hidden] {
+  display: none !important;
+}
+
+.sponsor-card.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.sponsor-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--sand-bright);
+}
+
+.sponsor-badge {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sand-bright);
+  font-weight: 700;
+}
+
+.sponsor-name {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.sponsor-text {
+  font-size: 10px;
+  color: var(--text-dim);
+}
+
+.sponsor-arrow {
+  font-size: 10px;
+  color: var(--sand);
+  font-weight: 700;
+}

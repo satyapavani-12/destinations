@@ -256,6 +256,19 @@ async function boot() {
         setTimeout(() => {
           ui.setHintVisible(true);
         }, 4200);
+
+        // Sponsor card — show only at high level (zoom <= 7) over Bay of Bengal
+        const sponsorCard = document.getElementById("sponsor-card");
+        function updateSponsorVisibility() {
+          const z = mapApi.map.getZoom();
+          if (z <= 7) {
+            sponsorCard.classList.add("visible");
+          } else {
+            sponsorCard.classList.remove("visible");
+          }
+        }
+        updateSponsorVisibility();
+        mapApi.map.on("zoom", updateSponsorVisibility);
       });
       mapApi.map.on("error", (event) => {
         // tile hiccups are normal; only log real errors
