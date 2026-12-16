@@ -1053,6 +1053,15 @@ body[data-lang="te"] .card-title {
     padding: 3px 14px 14px;
   }
 
+  /* fix double card rendering on mobile — simplify borders & backdrop */
+  .card {
+    backdrop-filter: blur(12px) saturate(100%);
+  }
+
+  .card-media {
+    background: var(--panel-strong);
+  }
+
   .rail {
     top: calc(var(--topbar-h) + 4px);
     left: 0;

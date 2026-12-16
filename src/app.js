@@ -200,12 +200,12 @@ async function boot() {
         const brandSub = document.querySelector(".brand-sub");
         if (brandTitle) {
           brandTitle.textContent =
-            state === "ts" ? t("te", "stateTs") : t(lang, "stateAp");
+            lang === "te" ? t("te", "stateTs") : t(lang, "stateAp");
         }
         if (brandSub) {
           const total =
             data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0);
-          const subLang = state === "ts" ? "te" : lang;
+          const subLang = lang;
           brandSub.textContent = `${total} ${t(subLang, "places")} · 3D atlas`;
         }
         const stateSelect = $("state-select");
@@ -454,13 +454,13 @@ async function boot() {
   const brandSub = document.querySelector(".brand-sub");
   const stateLabelEl = document.querySelector(".state-label");
   const brandMark = document.getElementById("brand-mark");
-  const stateLang = state === "ts" ? "te" : "en";
+  const brandLang = ui.getLang();
   if (brandTitle) {
-    brandTitle.textContent = stateLang === "te" ? t("te", "stateTs") : t(stateLang, "stateAp");
+    brandTitle.textContent = brandLang === "te" ? t("te", "stateTs") : t(brandLang, "stateAp");
   }
   if (brandSub) {
     const total = data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0);
-    brandSub.textContent = `${total} ${t(stateLang, "places")} · 3D atlas`;
+    brandSub.textContent = `${total} ${t(brandLang, "places")} · 3D atlas`;
   }
   if (stateLabelEl) {
     // Selection box label stays in English on both states.
