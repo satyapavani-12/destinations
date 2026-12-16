@@ -252,6 +252,27 @@ a {
   color: var(--text);
 }
 
+/* in-progress badge — top right */
+.in-progress-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffb3b3;
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+.in-progress-badge[hidden] {
+  display: none !important;
+}
+
 .segmented {
   display: flex;
   padding: 3px;
@@ -974,23 +995,23 @@ body[data-lang="te"] .card-title {
   }
 
   .rail-toggle {
-    display: grid;
+    display: none;
   }
 
   .rail {
-    top: auto;
+    top: calc(var(--topbar-h) + 4px);
     left: 10px;
-    right: 10px;
-    bottom: 10px;
-    width: auto;
-    max-height: 46vh;
-    transform: translateY(calc(100% + 16px));
-    opacity: 0;
-    pointer-events: none;
+    right: auto;
+    bottom: auto;
+    width: 250px;
+    max-height: calc(100vh - var(--topbar-h) - 20px);
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
   }
 
   .rail.is-open {
-    transform: translateY(0);
+    transform: none;
     opacity: 1;
     pointer-events: auto;
   }
