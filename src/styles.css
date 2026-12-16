@@ -1048,33 +1048,23 @@ body[data-lang="te"] .card-title {
     gap: 12px;
   }
 
-  /* tighter card on mobile */
-  .card-body {
-    flex: 1;
-    padding: 3px 12px 10px;
-    position: relative;
-    background: rgba(6, 9, 13, 0.85);
-    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  }
-
-  /* fix double card rendering on mobile — simplify borders & backdrop */
+  /* Mobile: big background image with text on top */
   .card {
     backdrop-filter: blur(12px) saturate(100%);
-    flex-direction: row;
+    flex-direction: column;
     align-items: flex-start;
-    min-height: 80px;
+    height: auto;
+    max-height: 60vh;
+    min-height: 140px;
   }
 
-  /* Mobile: square image on left, text beside it */
   .card-media {
-    width: 72px;
-    min-width: 72px;
-    max-width: 72px;
-    height: 72px;
-    aspect-ratio: 1 / 1;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
     flex-shrink: 0;
-    background: var(--panel-strong);
-    border-radius: var(--radius-sm);
+    border-radius: var(--radius-lg);
     overflow: hidden;
   }
 
@@ -1084,21 +1074,33 @@ body[data-lang="te"] .card-title {
     object-fit: cover;
   }
 
+  .card-body {
+    flex: 1;
+    position: relative;
+    z-index: 2;
+    padding: 12px 14px 14px;
+    background: rgba(6, 9, 13, 0.85);
+    border-radius: var(--radius-lg);
+  }
+
   /* make place name clearly readable on mobile */
   .card-title {
     font-size: 19px;
     line-height: 1.15;
+    color: var(--text);
   }
 
   .card-title-te {
     font-size: 13px;
     margin: 2px 0 0;
+    color: var(--text-dim);
   }
 
   .card-blurb {
     font-size: 12px;
     line-height: 1.4;
     margin: 8px 0 0;
+    color: var(--text-dim);
   }
 
   .rail {
@@ -1156,8 +1158,8 @@ body[data-lang="te"] .card-title {
 /* Sponsor card — Bay of Bengal area, shown only at high level (low zoom) */
 .sponsor-card {
   position: fixed;
-  top: 35%;
-  left: 60%;
+  bottom: 80px;
+  right: 20px;
   width: 210px;
   height: 78px;
   border: 1px solid var(--line-strong);
