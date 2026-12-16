@@ -1,0 +1,1722 @@
+{
+  "generatedAt": "2026-12-16T08:45:44.542Z",
+  "source": "telangana.txt",
+  "state": "telangana",
+  "meta": {
+    "districtCount": 33,
+    "total": 235,
+    "declaredTotal": 235,
+    "visitedSeed": null,
+    "scoreTotal": null,
+    "warnings": []
+  },
+  "districts": [
+    {
+      "id": "adilabad",
+      "index": 1,
+      "name": "Adilabad",
+      "declaredCount": 5,
+      "count": 5,
+      "places": [
+        {
+          "id": "gayatri-waterfalls",
+          "index": 1,
+          "name": "Gayatri Waterfalls",
+          "districtId": "adilabad"
+        },
+        {
+          "id": "jainath-temple",
+          "index": 2,
+          "name": "Jainath Temple",
+          "districtId": "adilabad"
+        },
+        {
+          "id": "kuntala-waterfalls",
+          "index": 3,
+          "name": "Kuntala Waterfalls",
+          "districtId": "adilabad"
+        },
+        {
+          "id": "nagoba-temple-and-jatara-keslapur",
+          "index": 4,
+          "name": "Nagoba Temple and Jatara, Keslapur",
+          "districtId": "adilabad"
+        },
+        {
+          "id": "pochera-waterfalls",
+          "index": 5,
+          "name": "Pochera Waterfalls",
+          "districtId": "adilabad"
+        }
+      ]
+    },
+    {
+      "id": "bhadradri-kothagudem",
+      "index": 2,
+      "name": "Bhadradri Kothagudem",
+      "declaredCount": 6,
+      "count": 6,
+      "places": [
+        {
+          "id": "kinnerasani-wildlife-sanctuary-and-dam",
+          "index": 1,
+          "name": "Kinnerasani Wildlife Sanctuary and Dam",
+          "districtId": "bhadradri-kothagudem"
+        },
+        {
+          "id": "parnashala",
+          "index": 2,
+          "name": "Parnashala",
+          "districtId": "bhadradri-kothagudem"
+        },
+        {
+          "id": "sri-sita-ramachandra-swamy-temple-bhadrachalam",
+          "index": 3,
+          "name": "Sri Sita Ramachandra Swamy Temple, Bhadrachalam",
+          "districtId": "bhadradri-kothagudem"
+        },
+        {
+          "id": "dummugudem-lift-irrigation",
+          "index": 4,
+          "name": "Dummugudem Lift Irrigation",
+          "districtId": "bhadradri-kothagudem"
+        },
+        {
+          "id": "nava-bharat-temple",
+          "index": 5,
+          "name": "Nava Bharat Temple",
+          "districtId": "bhadradri-kothagudem"
+        },
+        {
+          "id": "pedhamma-temple",
+          "index": 6,
+          "name": "Pedhamma Temple",
+          "districtId": "bhadradri-kothagudem"
+        }
+      ]
+    },
+    {
+      "id": "hanumakonda",
+      "index": 3,
+      "name": "Hanumakonda",
+      "declaredCount": 9,
+      "count": 9,
+      "places": [
+        {
+          "id": "bhadrakali-lake",
+          "index": 1,
+          "name": "Bhadrakali Lake",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "bhadrakali-temple",
+          "index": 2,
+          "name": "Bhadrakali Temple",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "kakatiya-musical-garden",
+          "index": 3,
+          "name": "Kakatiya Musical Garden",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "kakatiya-rock-garden",
+          "index": 4,
+          "name": "Kakatiya Rock Garden",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "mettugutta-temple",
+          "index": 5,
+          "name": "Mettugutta Temple",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "padmakshi-temple",
+          "index": 6,
+          "name": "Padmakshi Temple",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "regional-science-centre",
+          "index": 7,
+          "name": "Regional Science Centre",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "thousand-pillar-temple",
+          "index": 8,
+          "name": "Thousand Pillar Temple",
+          "districtId": "hanumakonda"
+        },
+        {
+          "id": "warangal-planetarium",
+          "index": 9,
+          "name": "Warangal Planetarium",
+          "districtId": "hanumakonda"
+        }
+      ]
+    },
+    {
+      "id": "hyderabad",
+      "index": 4,
+      "name": "Hyderabad",
+      "declaredCount": 24,
+      "count": 24,
+      "places": [
+        {
+          "id": "badshahi-ashurkhana",
+          "index": 1,
+          "name": "Badshahi Ashurkhana",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "charminar",
+          "index": 2,
+          "name": "Charminar",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "chowmahalla-palace",
+          "index": 3,
+          "name": "Chowmahalla Palace",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "city-central-library",
+          "index": 4,
+          "name": "City Central Library",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "city-college",
+          "index": 5,
+          "name": "City College",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "dr-b-r-ambedkar-statue",
+          "index": 6,
+          "name": "Dr. B. R. Ambedkar Statue",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "falaknuma-palace",
+          "index": 7,
+          "name": "Falaknuma Palace",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "golconda-fort",
+          "index": 8,
+          "name": "Golconda Fort",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "hussain-sagar-lake-and-buddha-statue",
+          "index": 9,
+          "name": "Hussain Sagar Lake and Buddha Statue",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "lumbini-park",
+          "index": 10,
+          "name": "Lumbini Park",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "mahboob-chowk-clock-tower",
+          "index": 11,
+          "name": "Mahboob Chowk Clock Tower",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "mecca-masjid",
+          "index": 12,
+          "name": "Mecca Masjid",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "naya-qila",
+          "index": 13,
+          "name": "Naya Qila",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "ntr-gardens",
+          "index": 14,
+          "name": "NTR Gardens",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "qutb-shahi-tombs",
+          "index": 15,
+          "name": "Qutb Shahi Tombs",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "salar-jung-museum",
+          "index": 16,
+          "name": "Salar Jung Museum",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "sanjeevaiah-park",
+          "index": 17,
+          "name": "Sanjeevaiah Park",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "shaikpet-sarai",
+          "index": 18,
+          "name": "Shaikpet Sarai",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "taramati-baradari",
+          "index": 19,
+          "name": "Taramati Baradari",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "telangana-high-court",
+          "index": 20,
+          "name": "Telangana High Court",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "telangana-state-secretariat",
+          "index": 21,
+          "name": "Telangana State Secretariat",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "birla-mandir",
+          "index": 22,
+          "name": "Birla Mandir",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "nehru-zoological-park",
+          "index": 23,
+          "name": "Nehru Zoological Park",
+          "districtId": "hyderabad"
+        },
+        {
+          "id": "paigah-tombs",
+          "index": 24,
+          "name": "Paigah Tombs",
+          "districtId": "hyderabad"
+        }
+      ]
+    },
+    {
+      "id": "jagtial",
+      "index": 5,
+      "name": "Jagtial",
+      "declaredCount": 3,
+      "count": 3,
+      "places": [
+        {
+          "id": "dharmapuri-lakshmi-narasimha-swamy-temple",
+          "index": 1,
+          "name": "Dharmapuri Lakshmi Narasimha Swamy Temple",
+          "districtId": "jagtial"
+        },
+        {
+          "id": "kondagattu-anjaneya-swamy-temple",
+          "index": 2,
+          "name": "Kondagattu Anjaneya Swamy Temple",
+          "districtId": "jagtial"
+        },
+        {
+          "id": "kotilingala-archaeological-site",
+          "index": 3,
+          "name": "Kotilingala Archaeological Site",
+          "districtId": "jagtial"
+        }
+      ]
+    },
+    {
+      "id": "jangaon",
+      "index": 6,
+      "name": "Jangaon",
+      "declaredCount": 4,
+      "count": 4,
+      "places": [
+        {
+          "id": "jeedikal-sri-ramachandra-swamy-temple",
+          "index": 1,
+          "name": "Jeedikal Sri Ramachandra Swamy Temple",
+          "districtId": "jangaon"
+        },
+        {
+          "id": "palakurthi-someshwara-temple",
+          "index": 2,
+          "name": "Palakurthi Someshwara Temple",
+          "districtId": "jangaon"
+        },
+        {
+          "id": "pembarthi-metal-crafts-village",
+          "index": 3,
+          "name": "Pembarthi Metal Crafts Village",
+          "districtId": "jangaon"
+        },
+        {
+          "id": "bammera-pothana-memorial",
+          "index": 4,
+          "name": "Bammera Pothana Memorial",
+          "districtId": "jangaon"
+        }
+      ]
+    },
+    {
+      "id": "jayashankar-bhupalpally",
+      "index": 7,
+      "name": "Jayashankar Bhupalpally",
+      "declaredCount": 6,
+      "count": 6,
+      "places": [
+        {
+          "id": "kaleshwara-mukteshwara-swamy-temple",
+          "index": 1,
+          "name": "Kaleshwara Mukteshwara Swamy Temple",
+          "districtId": "jayashankar-bhupalpally"
+        },
+        {
+          "id": "kaleshwaram-godavari-pranahita-confluence",
+          "index": 2,
+          "name": "Kaleshwaram Godavari-Pranahita Confluence",
+          "districtId": "jayashankar-bhupalpally"
+        },
+        {
+          "id": "kaleshwaram-lift-irrigation-project",
+          "index": 3,
+          "name": "Kaleshwaram Lift Irrigation Project",
+          "districtId": "jayashankar-bhupalpally"
+        },
+        {
+          "id": "nainpaka-temple",
+          "index": 4,
+          "name": "Nainpaka Temple",
+          "districtId": "jayashankar-bhupalpally"
+        },
+        {
+          "id": "pandavula-gutta-rock-art-site",
+          "index": 5,
+          "name": "Pandavula Gutta Rock Art Site",
+          "districtId": "jayashankar-bhupalpally"
+        },
+        {
+          "id": "kotagullu-ghanpur-temples",
+          "index": 6,
+          "name": "Kotagullu (Ghanpur Temples)",
+          "districtId": "jayashankar-bhupalpally"
+        }
+      ]
+    },
+    {
+      "id": "jogulamba-gadwal",
+      "index": 8,
+      "name": "Jogulamba Gadwal",
+      "declaredCount": 6,
+      "count": 6,
+      "places": [
+        {
+          "id": "alampur-jogulamba-temple-complex",
+          "index": 1,
+          "name": "Alampur Jogulamba Temple Complex",
+          "districtId": "jogulamba-gadwal"
+        },
+        {
+          "id": "beechupally-hanuman-temple",
+          "index": 2,
+          "name": "Beechupally Hanuman Temple",
+          "districtId": "jogulamba-gadwal"
+        },
+        {
+          "id": "jurala-dam",
+          "index": 3,
+          "name": "Jurala Dam",
+          "districtId": "jogulamba-gadwal"
+        },
+        {
+          "id": "gadwal-fort",
+          "index": 4,
+          "name": "Gadwal Fort",
+          "districtId": "jogulamba-gadwal"
+        },
+        {
+          "id": "rajoli-dam",
+          "index": 5,
+          "name": "Rajoli Dam",
+          "districtId": "jogulamba-gadwal"
+        },
+        {
+          "id": "thummilla-lift-irrigation-project",
+          "index": 6,
+          "name": "Thummilla Lift Irrigation Project",
+          "districtId": "jogulamba-gadwal"
+        }
+      ]
+    },
+    {
+      "id": "kamareddy",
+      "index": 9,
+      "name": "Kamareddy",
+      "declaredCount": 19,
+      "count": 19,
+      "places": [
+        {
+          "id": "domakonda-fort",
+          "index": 1,
+          "name": "Domakonda Fort",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "nizam-sagar-dam",
+          "index": 2,
+          "name": "Nizam Sagar Dam",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "pocharam-reservoir-and-dam",
+          "index": 3,
+          "name": "Pocharam Reservoir and Dam",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "ayyappa-swamy-temple-bichkunda",
+          "index": 4,
+          "name": "Ayyappa Swamy Temple, Bichkunda",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "bugga-ramalingeswara-temple-maddikunta",
+          "index": 5,
+          "name": "Bugga Ramalingeswara Temple, Maddikunta",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "jaksani-naganna-bavi-stepwell-lingampet",
+          "index": 6,
+          "name": "Jaksani Naganna Bavi Stepwell, Lingampet",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "kalabhairava-swamy-temple-isannapally",
+          "index": 7,
+          "name": "Kalabhairava Swamy Temple, Isannapally",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "koulas-fort",
+          "index": 8,
+          "name": "Koulas Fort",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "koulas-nala-project",
+          "index": 9,
+          "name": "Koulas Nala Project",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "kowlas-yellamma-temple-jukkal",
+          "index": 10,
+          "name": "Kowlas Yellamma Temple, Jukkal",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "lakshmi-narasimha-swamy-temple-chukkapur",
+          "index": 11,
+          "name": "Lakshmi Narasimha Swamy Temple, Chukkapur",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "mirzapur-hanuman-temple",
+          "index": 12,
+          "name": "Mirzapur Hanuman Temple",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "raja-rajeshwara-swamy-temple-banda-rameshwarpalle",
+          "index": 13,
+          "name": "Raja Rajeshwara Swamy Temple, Banda Rameshwarpalle",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "sai-baba-temple-nemli",
+          "index": 14,
+          "name": "Sai Baba Temple, Nemli",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "santhana-venugopala-swamy-temple-chinoor",
+          "index": 15,
+          "name": "Santhana Venugopala Swamy Temple, Chinoor",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "siddharameshwara-swamy-temple-bhiknoor",
+          "index": 16,
+          "name": "Siddharameshwara Swamy Temple, Bhiknoor",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "somalingeswara-swamy-temple-durki",
+          "index": 17,
+          "name": "Somalingeswara Swamy Temple, Durki",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "tirumala-venkateswara-swamy-temple-thimmapur",
+          "index": 18,
+          "name": "Tirumala Venkateswara Swamy Temple, Thimmapur",
+          "districtId": "kamareddy"
+        },
+        {
+          "id": "trilinga-rameshwara-temple-tandur",
+          "index": 19,
+          "name": "Trilinga Rameshwara Temple, Tandur",
+          "districtId": "kamareddy"
+        }
+      ]
+    },
+    {
+      "id": "karimnagar",
+      "index": 10,
+      "name": "Karimnagar",
+      "declaredCount": 5,
+      "count": 5,
+      "places": [
+        {
+          "id": "elgandal-fort",
+          "index": 1,
+          "name": "Elgandal Fort",
+          "districtId": "karimnagar"
+        },
+        {
+          "id": "lower-manair-dam",
+          "index": 2,
+          "name": "Lower Manair Dam",
+          "districtId": "karimnagar"
+        },
+        {
+          "id": "rajiv-gandhi-deer-park",
+          "index": 3,
+          "name": "Rajiv Gandhi Deer Park",
+          "districtId": "karimnagar"
+        },
+        {
+          "id": "ujwala-park",
+          "index": 4,
+          "name": "Ujwala Park",
+          "districtId": "karimnagar"
+        },
+        {
+          "id": "karimnagar-flagpole",
+          "index": 5,
+          "name": "Karimnagar Flagpole",
+          "districtId": "karimnagar"
+        }
+      ]
+    },
+    {
+      "id": "khammam",
+      "index": 11,
+      "name": "Khammam",
+      "declaredCount": 7,
+      "count": 7,
+      "places": [
+        {
+          "id": "jamalapuram-venkateswara-temple",
+          "index": 1,
+          "name": "Jamalapuram Venkateswara Temple",
+          "districtId": "khammam"
+        },
+        {
+          "id": "kusumanchi-shiva-temple",
+          "index": 2,
+          "name": "Kusumanchi Shiva Temple",
+          "districtId": "khammam"
+        },
+        {
+          "id": "lakaram-lake",
+          "index": 3,
+          "name": "Lakaram Lake",
+          "districtId": "khammam"
+        },
+        {
+          "id": "nelakondapalli-buddhist-site",
+          "index": 4,
+          "name": "Nelakondapalli Buddhist Site",
+          "districtId": "khammam"
+        },
+        {
+          "id": "palair-lake",
+          "index": 5,
+          "name": "Palair Lake",
+          "districtId": "khammam"
+        },
+        {
+          "id": "wyra-lake",
+          "index": 6,
+          "name": "Wyra Lake",
+          "districtId": "khammam"
+        },
+        {
+          "id": "puligundala-eco-tourism-project",
+          "index": 7,
+          "name": "Puligundala Eco-Tourism Project",
+          "districtId": "khammam"
+        }
+      ]
+    },
+    {
+      "id": "kumuram-bheem-asifabad",
+      "index": 12,
+      "name": "Kumuram Bheem Asifabad",
+      "declaredCount": 13,
+      "count": 13,
+      "places": [
+        {
+          "id": "gangapur-balaji-temple",
+          "index": 1,
+          "name": "Gangapur Balaji Temple",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "jodeghat",
+          "index": 2,
+          "name": "Jodeghat",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "kadamba-forest-reserve",
+          "index": 3,
+          "name": "Kadamba Forest Reserve",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "kerameri-ghats",
+          "index": 4,
+          "name": "Kerameri Ghats",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "komaram-bheem-irrigation-project",
+          "index": 5,
+          "name": "Komaram Bheem Irrigation Project",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "mitta-saptagundala-waterfalls",
+          "index": 6,
+          "name": "Mitta (Saptagundala) Waterfalls",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "palarapu-guttalu-vulture-reserve",
+          "index": 7,
+          "name": "Palarapu Guttalu Vulture Reserve",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "shiva-mallanna-temple-easgaon",
+          "index": 8,
+          "name": "Shiva Mallanna Temple, Easgaon",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "shivakeshava-temple-wankidi",
+          "index": 9,
+          "name": "Shivakeshava Temple, Wankidi",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "sirpur-forest-reserve",
+          "index": 10,
+          "name": "Sirpur Forest Reserve",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "tonkini-hanuman-temple-sirpur-t",
+          "index": 11,
+          "name": "Tonkini Hanuman Temple, Sirpur (T)",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "trishul-pahad-kagaznagar",
+          "index": 12,
+          "name": "Trishul Pahad, Kagaznagar",
+          "districtId": "kumuram-bheem-asifabad"
+        },
+        {
+          "id": "vattivagu-project",
+          "index": 13,
+          "name": "Vattivagu Project",
+          "districtId": "kumuram-bheem-asifabad"
+        }
+      ]
+    },
+    {
+      "id": "mahabubabad",
+      "index": 13,
+      "name": "Mahabubabad",
+      "declaredCount": 2,
+      "count": 2,
+      "places": [
+        {
+          "id": "bheemuni-paadam-waterfalls",
+          "index": 1,
+          "name": "Bheemuni Paadam Waterfalls",
+          "districtId": "mahabubabad"
+        },
+        {
+          "id": "kuravi-veerabhadra-swamy-temple",
+          "index": 2,
+          "name": "Kuravi Veerabhadra Swamy Temple",
+          "districtId": "mahabubabad"
+        }
+      ]
+    },
+    {
+      "id": "mahabubnagar",
+      "index": 14,
+      "name": "Mahabubnagar",
+      "declaredCount": 7,
+      "count": 7,
+      "places": [
+        {
+          "id": "koil-sagar-dam",
+          "index": 1,
+          "name": "Koil Sagar Dam",
+          "districtId": "mahabubnagar"
+        },
+        {
+          "id": "koilkonda-fort",
+          "index": 2,
+          "name": "Koilkonda Fort",
+          "districtId": "mahabubnagar"
+        },
+        {
+          "id": "manyamkonda-sri-venkateswara-temple",
+          "index": 3,
+          "name": "Manyamkonda Sri Venkateswara Temple",
+          "districtId": "mahabubnagar"
+        },
+        {
+          "id": "megalithic-burial-sites",
+          "index": 4,
+          "name": "Megalithic Burial Sites",
+          "districtId": "mahabubnagar"
+        },
+        {
+          "id": "pedda-cheruvu",
+          "index": 5,
+          "name": "Pedda Cheruvu",
+          "districtId": "mahabubnagar"
+        },
+        {
+          "id": "pillalamarri-banyan-tree",
+          "index": 6,
+          "name": "Pillalamarri Banyan Tree",
+          "districtId": "mahabubnagar"
+        },
+        {
+          "id": "mayuri-haritha-vanam-eco-park",
+          "index": 7,
+          "name": "Mayuri Haritha Vanam Eco Park",
+          "districtId": "mahabubnagar"
+        }
+      ]
+    },
+    {
+      "id": "mancherial",
+      "index": 15,
+      "name": "Mancherial",
+      "declaredCount": 4,
+      "count": 4,
+      "places": [
+        {
+          "id": "gandhari-khilla",
+          "index": 1,
+          "name": "Gandhari Khilla",
+          "districtId": "mancherial"
+        },
+        {
+          "id": "gudem-gutta-satyanarayana-swamy-temple",
+          "index": 2,
+          "name": "Gudem Gutta Satyanarayana Swamy Temple",
+          "districtId": "mancherial"
+        },
+        {
+          "id": "shivaram-wildlife-sanctuary-shared-with-peddapalli",
+          "index": 3,
+          "name": "Shivaram Wildlife Sanctuary (shared with Peddapalli)",
+          "districtId": "mancherial"
+        },
+        {
+          "id": "kawal-tiger-reserve-jannaram-gateway",
+          "index": 4,
+          "name": "Kawal Tiger Reserve, Jannaram Gateway",
+          "districtId": "mancherial"
+        }
+      ]
+    },
+    {
+      "id": "medak",
+      "index": 16,
+      "name": "Medak",
+      "declaredCount": 8,
+      "count": 8,
+      "places": [
+        {
+          "id": "edupayala-temple",
+          "index": 1,
+          "name": "Edupayala Temple",
+          "districtId": "medak"
+        },
+        {
+          "id": "komtoor-old-mosque",
+          "index": 2,
+          "name": "Komtoor Old Mosque",
+          "districtId": "medak"
+        },
+        {
+          "id": "kuchadri-venkateswara-swamy-temple",
+          "index": 3,
+          "name": "Kuchadri Venkateswara Swamy Temple",
+          "districtId": "medak"
+        },
+        {
+          "id": "medak-cathedral",
+          "index": 4,
+          "name": "Medak Cathedral",
+          "districtId": "medak"
+        },
+        {
+          "id": "medak-fort",
+          "index": 5,
+          "name": "Medak Fort",
+          "districtId": "medak"
+        },
+        {
+          "id": "pocharam-wildlife-sanctuary-medak-kamareddy",
+          "index": 6,
+          "name": "Pocharam Wildlife Sanctuary (Medak–Kamareddy)",
+          "districtId": "medak"
+        },
+        {
+          "id": "sri-chamundeshwari-devi-temple",
+          "index": 7,
+          "name": "Sri Chamundeshwari Devi Temple",
+          "districtId": "medak"
+        },
+        {
+          "id": "narsapur-urban-forest",
+          "index": 8,
+          "name": "Narsapur Urban Forest",
+          "districtId": "medak"
+        }
+      ]
+    },
+    {
+      "id": "medchal-malkajgiri",
+      "index": 17,
+      "name": "Medchal–Malkajgiri",
+      "declaredCount": 3,
+      "count": 3,
+      "places": [
+        {
+          "id": "keesaragutta-temple",
+          "index": 1,
+          "name": "Keesaragutta Temple",
+          "districtId": "medchal-malkajgiri"
+        },
+        {
+          "id": "shamirpet-deer-park",
+          "index": 2,
+          "name": "Shamirpet Deer Park",
+          "districtId": "medchal-malkajgiri"
+        },
+        {
+          "id": "shamirpet-lake",
+          "index": 3,
+          "name": "Shamirpet Lake",
+          "districtId": "medchal-malkajgiri"
+        }
+      ]
+    },
+    {
+      "id": "mulugu",
+      "index": 18,
+      "name": "Mulugu",
+      "declaredCount": 8,
+      "count": 8,
+      "places": [
+        {
+          "id": "bogatha-waterfall",
+          "index": 1,
+          "name": "Bogatha Waterfall",
+          "districtId": "mulugu"
+        },
+        {
+          "id": "eturnagaram-wildlife-sanctuary",
+          "index": 2,
+          "name": "Eturnagaram Wildlife Sanctuary",
+          "districtId": "mulugu"
+        },
+        {
+          "id": "laknavaram-lake",
+          "index": 3,
+          "name": "Laknavaram Lake",
+          "districtId": "mulugu"
+        },
+        {
+          "id": "mallur-hemachala-lakshmi-narasimha-swamy-temple",
+          "index": 4,
+          "name": "Mallur Hemachala Lakshmi Narasimha Swamy Temple",
+          "districtId": "mulugu"
+        },
+        {
+          "id": "medaram-sammakka-saralamma-jatara-site",
+          "index": 5,
+          "name": "Medaram Sammakka–Saralamma Jatara Site",
+          "districtId": "mulugu"
+        },
+        {
+          "id": "ramappa-rudreshwara-temple",
+          "index": 6,
+          "name": "Ramappa (Rudreshwara) Temple",
+          "districtId": "mulugu"
+        },
+        {
+          "id": "ramappa-lake",
+          "index": 7,
+          "name": "Ramappa Lake",
+          "districtId": "mulugu"
+        },
+        {
+          "id": "tadvai-forest-huts",
+          "index": 8,
+          "name": "Tadvai Forest Huts",
+          "districtId": "mulugu"
+        }
+      ]
+    },
+    {
+      "id": "nagarkurnool",
+      "index": 19,
+      "name": "Nagarkurnool",
+      "declaredCount": 10,
+      "count": 10,
+      "places": [
+        {
+          "id": "jetprole-jatprole-temple-site",
+          "index": 1,
+          "name": "Jetprole (Jatprole) Temple Site",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "somasila-temple-and-krishna-backwaters",
+          "index": 2,
+          "name": "Somasila Temple and Krishna Backwaters",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "uma-maheshwaram-temple",
+          "index": 3,
+          "name": "Uma Maheshwaram Temple",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "amrabad-tiger-reserve",
+          "index": 4,
+          "name": "Amrabad Tiger Reserve",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "farahabad-viewpoint",
+          "index": 5,
+          "name": "Farahabad Viewpoint",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "kollapur-madhava-swamy-temple",
+          "index": 6,
+          "name": "Kollapur Madhava Swamy Temple",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "mallela-theertham-waterfall",
+          "index": 7,
+          "name": "Mallela Theertham Waterfall",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "mannanur",
+          "index": 8,
+          "name": "Mannanur",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "nagarkurnool-tank-bund",
+          "index": 9,
+          "name": "Nagarkurnool Tank Bund",
+          "districtId": "nagarkurnool"
+        },
+        {
+          "id": "saleshwaram",
+          "index": 10,
+          "name": "Saleshwaram",
+          "districtId": "nagarkurnool"
+        }
+      ]
+    },
+    {
+      "id": "nalgonda",
+      "index": 20,
+      "name": "Nalgonda",
+      "declaredCount": 7,
+      "count": 7,
+      "places": [
+        {
+          "id": "devarakonda-fort",
+          "index": 1,
+          "name": "Devarakonda Fort",
+          "districtId": "nalgonda"
+        },
+        {
+          "id": "nagarjuna-sagar-dam-telangana-side",
+          "index": 2,
+          "name": "Nagarjuna Sagar Dam (Telangana side)",
+          "districtId": "nalgonda"
+        },
+        {
+          "id": "nandikonda",
+          "index": 3,
+          "name": "Nandikonda",
+          "districtId": "nalgonda"
+        },
+        {
+          "id": "pachala-someswara-temple-panagal",
+          "index": 4,
+          "name": "Pachala Someswara Temple, Panagal",
+          "districtId": "nalgonda"
+        },
+        {
+          "id": "panagal-district-museum",
+          "index": 5,
+          "name": "Panagal District Museum",
+          "districtId": "nalgonda"
+        },
+        {
+          "id": "chaya-someshwara-temple-panagal",
+          "index": 6,
+          "name": "Chaya Someshwara Temple, Panagal",
+          "districtId": "nalgonda"
+        },
+        {
+          "id": "chervugattu-shivalayam",
+          "index": 7,
+          "name": "Chervugattu Shivalayam",
+          "districtId": "nalgonda"
+        }
+      ]
+    },
+    {
+      "id": "narayanpet",
+      "index": 21,
+      "name": "Narayanpet",
+      "declaredCount": 5,
+      "count": 5,
+      "places": [
+        {
+          "id": "gudeballore-sri-swayambhu-lakshmi-venkateswara-swamy-temple",
+          "index": 1,
+          "name": "Gudeballore Sri Swayambhu Lakshmi Venkateswara Swamy Temple",
+          "districtId": "narayanpet"
+        },
+        {
+          "id": "krishna-village-sri-ksheera-lingeswara-temple",
+          "index": 2,
+          "name": "Krishna Village Sri Ksheera Lingeswara Temple",
+          "districtId": "narayanpet"
+        },
+        {
+          "id": "krishna-bhima-confluence-and-sri-viranjaneya-swamy-temple-tangidi",
+          "index": 3,
+          "name": "Krishna–Bhima Confluence and Sri Viranjaneya Swamy Temple, Tangidi",
+          "districtId": "narayanpet"
+        },
+        {
+          "id": "sri-kshetra-vallabhapuram-pasupula",
+          "index": 4,
+          "name": "Sri Kshetra Vallabhapuram, Pasupula",
+          "districtId": "narayanpet"
+        },
+        {
+          "id": "sri-padamati-anjaneya-swamy-temple-makthal",
+          "index": 5,
+          "name": "Sri Padamati Anjaneya Swamy Temple, Makthal",
+          "districtId": "narayanpet"
+        }
+      ]
+    },
+    {
+      "id": "nirmal",
+      "index": 22,
+      "name": "Nirmal",
+      "declaredCount": 3,
+      "count": 3,
+      "places": [
+        {
+          "id": "gnana-saraswati-temple-basara",
+          "index": 1,
+          "name": "Gnana Saraswati Temple, Basara",
+          "districtId": "nirmal"
+        },
+        {
+          "id": "kadem-reservoir",
+          "index": 2,
+          "name": "Kadem Reservoir",
+          "districtId": "nirmal"
+        },
+        {
+          "id": "nirmal-paintings-and-toy-crafts",
+          "index": 3,
+          "name": "Nirmal Paintings and Toy Crafts",
+          "districtId": "nirmal"
+        }
+      ]
+    },
+    {
+      "id": "nizamabad",
+      "index": 23,
+      "name": "Nizamabad",
+      "declaredCount": 6,
+      "count": 6,
+      "places": [
+        {
+          "id": "ali-sagar",
+          "index": 1,
+          "name": "Ali Sagar",
+          "districtId": "nizamabad"
+        },
+        {
+          "id": "ashok-sagar",
+          "index": 2,
+          "name": "Ashok Sagar",
+          "districtId": "nizamabad"
+        },
+        {
+          "id": "dichpally-ramalayam",
+          "index": 3,
+          "name": "Dichpally Ramalayam",
+          "districtId": "nizamabad"
+        },
+        {
+          "id": "mallaram-forest",
+          "index": 4,
+          "name": "Mallaram Forest",
+          "districtId": "nizamabad"
+        },
+        {
+          "id": "raghunatha-temple",
+          "index": 5,
+          "name": "Raghunatha Temple",
+          "districtId": "nizamabad"
+        },
+        {
+          "id": "siddulagutta-temple-armoor",
+          "index": 6,
+          "name": "Siddulagutta Temple, Armoor",
+          "districtId": "nizamabad"
+        }
+      ]
+    },
+    {
+      "id": "peddapalli",
+      "index": 24,
+      "name": "Peddapalli",
+      "declaredCount": 4,
+      "count": 4,
+      "places": [
+        {
+          "id": "dhulikatta-buddhist-stupa",
+          "index": 1,
+          "name": "Dhulikatta Buddhist Stupa",
+          "districtId": "peddapalli"
+        },
+        {
+          "id": "peddabonkuru-archaeological-site",
+          "index": 2,
+          "name": "Peddabonkuru Archaeological Site",
+          "districtId": "peddapalli"
+        },
+        {
+          "id": "ramagiri-fort",
+          "index": 3,
+          "name": "Ramagiri Fort",
+          "districtId": "peddapalli"
+        },
+        {
+          "id": "sabitham-waterfalls",
+          "index": 4,
+          "name": "Sabitham Waterfalls",
+          "districtId": "peddapalli"
+        }
+      ]
+    },
+    {
+      "id": "rajanna-sircilla",
+      "index": 25,
+      "name": "Rajanna Sircilla",
+      "declaredCount": 3,
+      "count": 3,
+      "places": [
+        {
+          "id": "nampally-gutta-lakshmi-narasimha-swamy-temple",
+          "index": 1,
+          "name": "Nampally Gutta Lakshmi Narasimha Swamy Temple",
+          "districtId": "rajanna-sircilla"
+        },
+        {
+          "id": "singa-samudram-cheruvu",
+          "index": 2,
+          "name": "Singa Samudram Cheruvu",
+          "districtId": "rajanna-sircilla"
+        },
+        {
+          "id": "vemulawada-sri-raja-rajeshwara-swamy-temple",
+          "index": 3,
+          "name": "Vemulawada Sri Raja Rajeshwara Swamy Temple",
+          "districtId": "rajanna-sircilla"
+        }
+      ]
+    },
+    {
+      "id": "ranga-reddy",
+      "index": 26,
+      "name": "Ranga Reddy",
+      "declaredCount": 9,
+      "count": 9,
+      "places": [
+        {
+          "id": "chilkur-balaji-temple",
+          "index": 1,
+          "name": "Chilkur Balaji Temple",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "himayat-sagar-lake",
+          "index": 2,
+          "name": "Himayat Sagar Lake",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "mrugavani-national-park",
+          "index": 3,
+          "name": "Mrugavani National Park",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "osman-sagar-lake",
+          "index": 4,
+          "name": "Osman Sagar Lake",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "statue-of-equality",
+          "index": 5,
+          "name": "Statue of Equality",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "mount-opera",
+          "index": 6,
+          "name": "Mount Opera",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "ocean-park",
+          "index": 7,
+          "name": "Ocean Park",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "ramoji-film-city",
+          "index": 8,
+          "name": "Ramoji Film City",
+          "districtId": "ranga-reddy"
+        },
+        {
+          "id": "sanghi-temple",
+          "index": 9,
+          "name": "Sanghi Temple",
+          "districtId": "ranga-reddy"
+        }
+      ]
+    },
+    {
+      "id": "sangareddy",
+      "index": 27,
+      "name": "Sangareddy",
+      "declaredCount": 5,
+      "count": 5,
+      "places": [
+        {
+          "id": "heritage-jail-museum",
+          "index": 1,
+          "name": "Heritage Jail Museum",
+          "districtId": "sangareddy"
+        },
+        {
+          "id": "kondapur-archaeological-museum",
+          "index": 2,
+          "name": "Kondapur Archaeological Museum",
+          "districtId": "sangareddy"
+        },
+        {
+          "id": "manjeera-reservoir",
+          "index": 3,
+          "name": "Manjeera Reservoir",
+          "districtId": "sangareddy"
+        },
+        {
+          "id": "manjeera-wildlife-sanctuary",
+          "index": 4,
+          "name": "Manjeera Wildlife Sanctuary",
+          "districtId": "sangareddy"
+        },
+        {
+          "id": "singur-dam",
+          "index": 5,
+          "name": "Singur Dam",
+          "districtId": "sangareddy"
+        }
+      ]
+    },
+    {
+      "id": "siddipet",
+      "index": 28,
+      "name": "Siddipet",
+      "declaredCount": 13,
+      "count": 13,
+      "places": [
+        {
+          "id": "komati-cheruvu",
+          "index": 1,
+          "name": "Komati Cheruvu",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "komuravelli-mallikarjuna-swamy-temple",
+          "index": 2,
+          "name": "Komuravelli Mallikarjuna Swamy Temple",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "kondapochamma-temple-markook",
+          "index": 3,
+          "name": "Kondapochamma Temple, Markook",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "koti-lingeswara-swamy-temple",
+          "index": 4,
+          "name": "Koti Lingeswara Swamy Temple",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "lakudaram-lake",
+          "index": 5,
+          "name": "Lakudaram Lake",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "nacharam-lakshmi-narasimha-swamy-temple",
+          "index": 6,
+          "name": "Nacharam Lakshmi Narasimha Swamy Temple",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "nagadevatha-temple",
+          "index": 7,
+          "name": "Nagadevatha Temple",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "ranganayaka-sagar-reservoir",
+          "index": 8,
+          "name": "Ranganayaka Sagar Reservoir",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "renuka-ellamma-temple",
+          "index": 9,
+          "name": "Renuka Ellamma Temple",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "saraswati-kshetramu-ananthasagar",
+          "index": 10,
+          "name": "Saraswati Kshetramu, Ananthasagar",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "shanigaram-reservoir",
+          "index": 11,
+          "name": "Shanigaram Reservoir",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "swayambhu-shambu-lingeswara-swamy-temple",
+          "index": 12,
+          "name": "Swayambhu Shambu Lingeswara Swamy Temple",
+          "districtId": "siddipet"
+        },
+        {
+          "id": "wargal-vidya-saraswati-temple-complex",
+          "index": 13,
+          "name": "Wargal Vidya Saraswati Temple Complex",
+          "districtId": "siddipet"
+        }
+      ]
+    },
+    {
+      "id": "suryapet",
+      "index": 29,
+      "name": "Suryapet",
+      "declaredCount": 7,
+      "count": 7,
+      "places": [
+        {
+          "id": "arvapally-dargah",
+          "index": 1,
+          "name": "Arvapally Dargah",
+          "districtId": "suryapet"
+        },
+        {
+          "id": "jan-pahad-dargah",
+          "index": 2,
+          "name": "Jan Pahad Dargah",
+          "districtId": "suryapet"
+        },
+        {
+          "id": "peddagattu-jatara-site",
+          "index": 3,
+          "name": "Peddagattu Jatara Site",
+          "districtId": "suryapet"
+        },
+        {
+          "id": "phanigiri-buddhist-site",
+          "index": 4,
+          "name": "Phanigiri Buddhist Site",
+          "districtId": "suryapet"
+        },
+        {
+          "id": "pillalamarri-temples",
+          "index": 5,
+          "name": "Pillalamarri Temples",
+          "districtId": "suryapet"
+        },
+        {
+          "id": "undrugonda-lakshmi-narasimha-swamy-temple",
+          "index": 6,
+          "name": "Undrugonda Lakshmi Narasimha Swamy Temple",
+          "districtId": "suryapet"
+        },
+        {
+          "id": "yoga-narasimha-swamy-temple-arvapally",
+          "index": 7,
+          "name": "Yoga Narasimha Swamy Temple, Arvapally",
+          "districtId": "suryapet"
+        }
+      ]
+    },
+    {
+      "id": "vikarabad",
+      "index": 30,
+      "name": "Vikarabad",
+      "declaredCount": 5,
+      "count": 5,
+      "places": [
+        {
+          "id": "anantha-padmanabha-swamy-temple",
+          "index": 1,
+          "name": "Anantha Padmanabha Swamy Temple",
+          "districtId": "vikarabad"
+        },
+        {
+          "id": "ananthagiri-hills-and-forest",
+          "index": 2,
+          "name": "Ananthagiri Hills and Forest",
+          "districtId": "vikarabad"
+        },
+        {
+          "id": "bhoolokeshwar-temple",
+          "index": 3,
+          "name": "Bhoolokeshwar Temple",
+          "districtId": "vikarabad"
+        },
+        {
+          "id": "kotpally-reservoir",
+          "index": 4,
+          "name": "Kotpally Reservoir",
+          "districtId": "vikarabad"
+        },
+        {
+          "id": "bugga-rameshwaram-temple-ananthagiri",
+          "index": 5,
+          "name": "Bugga Rameshwaram Temple, Ananthagiri",
+          "districtId": "vikarabad"
+        }
+      ]
+    },
+    {
+      "id": "wanaparthy",
+      "index": 31,
+      "name": "Wanaparthy",
+      "declaredCount": 7,
+      "count": 7,
+      "places": [
+        {
+          "id": "pangal-fort-pangal-killa",
+          "index": 1,
+          "name": "Pangal Fort (Pangal Killa)",
+          "districtId": "wanaparthy"
+        },
+        {
+          "id": "ranganayaka-swamy-temple-srirangapur",
+          "index": 2,
+          "name": "Ranganayaka Swamy Temple, Srirangapur",
+          "districtId": "wanaparthy"
+        },
+        {
+          "id": "venkateswara-swamy-temple-wanaparthy",
+          "index": 3,
+          "name": "Venkateswara Swamy Temple, Wanaparthy",
+          "districtId": "wanaparthy"
+        },
+        {
+          "id": "wanaparthy-palace",
+          "index": 4,
+          "name": "Wanaparthy Palace",
+          "districtId": "wanaparthy"
+        },
+        {
+          "id": "wanaparthy-town-and-markets",
+          "index": 5,
+          "name": "Wanaparthy Town and Markets",
+          "districtId": "wanaparthy"
+        },
+        {
+          "id": "khilla-ghanpur-fort",
+          "index": 6,
+          "name": "Khilla Ghanpur Fort",
+          "districtId": "wanaparthy"
+        },
+        {
+          "id": "sarala-sagar-project",
+          "index": 7,
+          "name": "Sarala Sagar Project",
+          "districtId": "wanaparthy"
+        }
+      ]
+    },
+    {
+      "id": "warangal",
+      "index": 32,
+      "name": "Warangal",
+      "declaredCount": 3,
+      "count": 3,
+      "places": [
+        {
+          "id": "khush-mahal",
+          "index": 1,
+          "name": "Khush Mahal",
+          "districtId": "warangal"
+        },
+        {
+          "id": "pakhal-lake",
+          "index": 2,
+          "name": "Pakhal Lake",
+          "districtId": "warangal"
+        },
+        {
+          "id": "warangal-fort-and-kakatiya-kala-thoranam",
+          "index": 3,
+          "name": "Warangal Fort and Kakatiya Kala Thoranam",
+          "districtId": "warangal"
+        }
+      ]
+    },
+    {
+      "id": "yadadri-bhuvanagiri",
+      "index": 33,
+      "name": "Yadadri Bhuvanagiri",
+      "declaredCount": 9,
+      "count": 9,
+      "places": [
+        {
+          "id": "bhongir-bhuvanagiri-fort",
+          "index": 1,
+          "name": "Bhongir (Bhuvanagiri) Fort",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "kolanupaka-jain-temple",
+          "index": 2,
+          "name": "Kolanupaka Jain Temple",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "matsyagiri-lakshmi-narasimha-swamy-temple",
+          "index": 3,
+          "name": "Matsyagiri Lakshmi Narasimha Swamy Temple",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "rachakonda-fort",
+          "index": 4,
+          "name": "Rachakonda Fort",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "surendrapuri",
+          "index": 5,
+          "name": "Surendrapuri",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "yadadri-lakshmi-narasimha-swamy-temple-yadagirigutta",
+          "index": 6,
+          "name": "Yadadri Lakshmi Narasimha Swamy Temple, Yadagirigutta",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "kolanupaka-someshwara-temple",
+          "index": 7,
+          "name": "Kolanupaka Someshwara Temple",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "pochampally-handloom-village",
+          "index": 8,
+          "name": "Pochampally Handloom Village",
+          "districtId": "yadadri-bhuvanagiri"
+        },
+        {
+          "id": "swarnagiri-venkateswara-temple",
+          "index": 9,
+          "name": "Swarnagiri Venkateswara Temple",
+          "districtId": "yadadri-bhuvanagiri"
+        }
+      ]
+    }
+  ]
+}

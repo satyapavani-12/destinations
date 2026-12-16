@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Andhra Pradesh 3D Explorer — 228 destinations</title>
+    <meta
+      name="description"
+      content="An interactive 3D map of Andhra Pradesh. Explore 228 destinations across 26 districts in terrain, satellite and street view."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23eab45f'/%3E%3Ctext x='32' y='44' font-size='30' font-family='Noto Sans Telugu, sans-serif' font-weight='700' text-anchor='middle' fill='%23201608'%3E%E0%B0%86%E0%B0%82%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="vendor/maplibre-gl.css" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body data-lang="en">
+    <div id="map" role="application" aria-label="3D map of Andhra Pradesh"></div>
+
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#/" aria-label="Andhra Pradesh 3D Explorer — home">
+        <span class="brand-mark" aria-hidden="true">ఆం</span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand">Andhra Pradesh</span>
+          <span class="brand-sub" data-i18n="brandSub">228 places · 3D atlas</span>
+        </span>
+      </a>
+
+      <div class="search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="search-icon">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20l-3.5-3.5" />
+        </svg>
+        <input
+          id="search"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          data-i18n-placeholder="searchPlaceholder"
+          placeholder="Search 228 places…"
+          aria-label="Search places"
+        />
+        <button id="search-clear" class="search-clear" type="button" hidden aria-label="Clear search">
+          ×
+        </button>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="segmented" id="layer-switch" role="group" data-i18n-aria="viewLabel">
+          <button type="button" data-mode="satellite" data-i18n="satellite">Satellite</button>
+          <button type="button" data-mode="terrain" data-i18n="terrain">Terrain</button>
+          <button type="button" data-mode="streets" data-i18n="streets">Streets</button>
+        </div>
+        <div class="segmented" id="category-filter" role="group" data-i18n-aria="categoryLabel" hidden>
+          <button type="button" data-cat="" data-i18n="categoryAll" class="active">All</button>
+          <button type="button" data-cat="temple" data-i18n="catTemple">Temple</button>
+          <button type="button" data-cat="beach" data-i18n="catBeach">Beach</button>
+          <button type="button" data-cat="waterfall" data-i18n="catWaterfall">Waterfall</button>
+          <button type="button" data-cat="fort" data-i18n="catFort">Fort</button>
+          <button type="button" data-cat="cave" data-i18n="catCave">Cave</button>
+          <button type="button" data-cat="wildlife" data-i18n="catWildlife">Wildlife</button>
+          <button type="button" data-cat="hill" data-i18n="catHill">Hill</button>
+          <button type="button" data-cat="lake" data-i18n="catLake">Lake</button>
+          <button type="button" data-cat="museum" data-i18n="catMuseum">Museum</button>
+          <button type="button" data-cat="craft" data-i18n="catCraft">Craft</button>
+          <button type="button" data-cat="other" data-i18n="catOther">Other</button>
+        </div>
+        <button id="lang-toggle" class="lang-toggle" type="button" lang="te">తెలుగు</button>
+        <button id="state-toggle" class="state-toggle" type="button" data-state="ap" aria-label="Switch state">Andhra Pradesh</button>
+        <button id="rail-toggle" class="rail-toggle" type="button" aria-expanded="true" data-i18n-aria="districts">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <aside class="rail" id="rail" aria-label="Districts">
+      <div class="rail-head">
+        <h2 data-i18n="districts">Districts</h2>
+        <span class="rail-count" id="rail-count"></span>
+      </div>
+      <div class="rail-scroll">
+        <ul class="district-list" id="district-list"></ul>
+      </div>
+      <p class="rail-note" data-i18n="railNote">
+        Pick a district to fly in, then tap a place.
+      </p>
+    </aside>
+
+    <section class="card" id="place-card" hidden aria-live="polite">
+      <button class="card-close" id="card-close" type="button" aria-label="Close">×</button>
+
+      <div class="card-media">
+        <img id="place-photo" alt="" decoding="async" hidden />
+        <div class="card-media-empty" id="card-media-empty" aria-hidden="true">
+          <span class="card-media-glyph" id="card-media-glyph"></span>
+          <span class="card-media-label" data-i18n="noPhoto">Photo not available</span>
+        </div>
+        <div class="card-media-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="card-body">
+        <div class="chips">
+          <span class="chip chip-district" id="place-district"></span>
+          <span class="chip" id="place-category"></span>
+          <span class="chip chip-approx" id="place-approx" data-i18n="approximate" hidden>
+            Approximate location
+          </span>
+        </div>
+        <h2 class="card-title" id="place-name"></h2>
+        <p class="card-title-te" id="place-name-te" lang="te"></p>
+        <p class="card-blurb" id="place-blurb"></p>
+
+        <div class="card-actions">
+          <a class="action" id="place-streetview" target="_blank" rel="noopener" data-i18n="streetView">
+            Street View
+          </a>
+          <a class="action" id="place-directions" target="_blank" rel="noopener" data-i18n="directions">
+            Directions
+          </a>
+          <a class="action action-ghost" id="place-wikipedia" target="_blank" rel="noopener" data-i18n="wikipedia">
+            Wikipedia
+          </a>
+        </div>
+
+        <p class="credit" id="place-credit"></p>
+      </div>
+    </section>
+
+    <div class="hint" id="hint" data-i18n="hint">
+      Drag to tilt · scroll to zoom · click a district
+    </div>
+
+    <footer class="attribution">
+      <span>© OpenStreetMap contributors</span>
+      <span>Imagery © Esri, Maxar</span>
+      <span>Terrain AWS</span>
+      <span>Photos Wikimedia</span>
+      <span class="attribution-note" data-i18n="builtWith">Built with MapLibre</span>
+    </footer>
+
+    <div class="loader" id="loader">
+      <div class="loader-inner">
+        <span class="loader-mark" aria-hidden="true">ఆం</span>
+        <p class="loader-text" id="loader-text" data-i18n="loading">Loading 228 places…</p>
+        <div class="loader-bar"><span></span></div>
+      </div>
+    </div>
+
+    <div class="fallback" id="fallback" hidden>
+      <h2 data-i18n="fallbackTitle">3D view unavailable</h2>
+      <p data-i18n="fallbackBody">
+        This browser or device does not support WebGL, which the 3D map needs. All 228
+        destinations are still listed in the district rail.
+      </p>
+    </div>
+
+    <script src="vendor/maplibre-gl.js"></script>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

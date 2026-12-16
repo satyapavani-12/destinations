@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-16T08:54:18.849Z",
+  "groups": [
+    {
+      "id": "adilabad",
+      "index": 1,
+      "name": "Adilabad",
+      "nameTe": "ఆదిలాబాద్",
+      "count": 5,
+      "polygonId": "adilabad",
+      "parentId": null
+    },
+    {
+      "id": "bhadradri-kothagudem",
+      "index": 2,
+      "name": "Bhadradri Kothagudem",
+      "nameTe": "భద్రాద్రి కొత్తగూడెం",
+      "count": 6,
+      "polygonId": "bhadradri-kothagudem",
+      "parentId": null
+    },
+    {
+      "id": "hanumakonda",
+      "index": 3,
+      "name": "Hanumakonda",
+      "nameTe": "హనుమకొండ",
+      "count": 9,
+      "polygonId": "hanumakonda",
+      "parentId": null
+    },
+    {
+      "id": "hyderabad",
+      "index": 4,
+      "name": "Hyderabad",
+      "nameTe": "హైదరాబాదు",
+      "count": 24,
+      "polygonId": "hyderabad",
+      "parentId": null
+    },
+    {
+      "id": "jagtial",
+      "index": 5,
+      "name": "Jagtial",
+      "nameTe": "జగిత్యాల",
+      "count": 3,
+      "polygonId": "jagtial",
+      "parentId": null
+    },
+    {
+      "id": "jangaon",
+      "index": 6,
+      "name": "Jangaon",
+      "nameTe": "జనగామ",
+      "count": 4,
+      "polygonId": "jangaon",
+      "parentId": null
+    },
+    {
+      "id": "jayashankar-bhupalpally",
+      "index": 7,
+      "name": "Jayashankar Bhupalpally",
+      "nameTe": "జయశంకర్ భూపాలపల్లి",
+      "count": 6,
+      "polygonId": "jayashankar-bhupalpally",
+      "parentId": null
+    },
+    {
+      "id": "jogulamba-gadwal",
+      "index": 8,
+      "name": "Jogulamba Gadwal",
+      "nameTe": "జోగులాంబ గద్వాల",
+      "count": 6,
+      "polygonId": "jogulamba-gadwal",
+      "parentId": null
+    },
+    {
+      "id": "kamareddy",
+      "index": 9,
+      "name": "Kamareddy",
+      "nameTe": "కామారెడ్డి",
+      "count": 19,
+      "polygonId": "kamareddy",
+      "parentId": null
+    },
+    {
+      "id": "karimnagar",
+      "index": 10,
+      "name": "Karimnagar",
+      "nameTe": "కరీంనగర్",
+      "count": 5,
+      "polygonId": "karimnagar",
+      "parentId": null
+    },
+    {
+      "id": "khammam",
+      "index": 11,
+      "name": "Khammam",
+      "nameTe": "ఖమ్మం",
+      "count": 7,
+      "polygonId": "khammam",
+      "parentId": null
+    },
+    {
+      "id": "kumuram-bheem-asifabad",
+      "index": 12,
+      "name": "Kumuram Bheem Asifabad",
+      "nameTe": "కుమురం భీం ఆసిఫాబాద్",
+      "count": 13,
+      "polygonId": "kumuram-bheem-asifabad",
+      "parentId": null
+    },
+    {
+      "id": "mahabubabad",
+      "index": 13,
+      "name": "Mahabubabad",
+      "nameTe": "మహబూబాబాద్",
+      "count": 2,
+      "polygonId": "mahabubabad",
+      "parentId": null
+    },
+    {
+      "id": "mahabubnagar",
+      "index": 14,
+      "name": "Mahabubnagar",
+      "nameTe": "మహబూబ్ నగర్",
+      "count": 7,
+      "polygonId": "mahabubnagar",
+      "parentId": null
+    },
+    {
+      "id": "mancherial",
+      "index": 15,
+      "name": "Mancherial",
+      "nameTe": "మంచిర్యాల",
+      "count": 4,
+      "polygonId": "mancherial",
+      "parentId": null
+    },
+    {
+      "id": "medak",
+      "index": 16,
+      "name": "Medak",
+      "nameTe": "మెదక్",
+      "count": 8,
+      "polygonId": "medak",
+      "parentId": null
+    },
+    {
+      "id": "medchal-malkajgiri",
+      "index": 17,
+      "name": "Medchal–Malkajgiri",
+      "nameTe": "మేడ్చల్-మల్కాజ్‌గిరి",
+      "count": 3,
+      "polygonId": "medchal-malkajgiri",
+      "parentId": null
+    },
+    {
+      "id": "mulugu",
+      "index": 18,
+      "name": "Mulugu",
+      "nameTe": "ములుగు",
+      "count": 8,
+      "polygonId": "mulugu",
+      "parentId": null
+    },
+    {
+      "id": "nagarkurnool",
+      "index": 19,
+      "name": "Nagarkurnool",
+      "nameTe": "నాగర్ కర్నూల్",
+      "count": 10,
+      "polygonId": "nagarkurnool",
+      "parentId": null
+    },
+    {
+      "id": "nalgonda",
+      "index": 20,
+      "name": "Nalgonda",
+      "nameTe": "నల్లగొండ",
+      "count": 7,
+      "polygonId": "nalgonda",
+      "parentId": null
+    },
+    {
+      "id": "narayanpet",
+      "index": 21,
+      "name": "Narayanpet",
+      "nameTe": "నారాయణపేట",
+      "count": 5,
+      "polygonId": "narayanpet",
+      "parentId": null
+    },
+    {
+      "id": "nirmal",
+      "index": 22,
+      "name": "Nirmal",
+      "nameTe": "నిర్మల్",
+      "count": 3,
+      "polygonId": "nirmal",
+      "parentId": null
+    },
+    {
+      "id": "nizamabad",
+      "index": 23,
+      "name": "Nizamabad",
+      "nameTe": "నిజామాబాదు",
+      "count": 6,
+      "polygonId": "nizamabad",
+      "parentId": null
+    },
+    {
+      "id": "peddapalli",
+      "index": 24,
+      "name": "Peddapalli",
+      "nameTe": "పెద్దపల్లి",
+      "count": 4,
+      "polygonId": "peddapalli",
+      "parentId": null
+    },
+    {
+      "id": "rajanna-sircilla",
+      "index": 25,
+      "name": "Rajanna Sircilla",
+      "nameTe": "రాజన్న సిరిసిల్ల",
+      "count": 3,
+      "polygonId": "rajanna-sircilla",
+      "parentId": null
+    },
+    {
+      "id": "ranga-reddy",
+      "index": 26,
+      "name": "Ranga Reddy",
+      "nameTe": "రంగారెడ్డి",
+      "count": 9,
+      "polygonId": "ranga-reddy",
+      "parentId": null
+    },
+    {
+      "id": "sangareddy",
+      "index": 27,
+      "name": "Sangareddy",
+      "nameTe": "సంగారెడ్డి",
+      "count": 5,
+      "polygonId": "sangareddy",
+      "parentId": null
+    },
+    {
+      "id": "siddipet",
+      "index": 28,
+      "name": "Siddipet",
+      "nameTe": "సిద్ధిపేట",
+      "count": 13,
+      "polygonId": "siddipet",
+      "parentId": null
+    },
+    {
+      "id": "suryapet",
+      "index": 29,
+      "name": "Suryapet",
+      "nameTe": "సూర్యాపేట",
+      "count": 7,
+      "polygonId": "suryapet",
+      "parentId": null
+    },
+    {
+      "id": "vikarabad",
+      "index": 30,
+      "name": "Vikarabad",
+      "nameTe": "వికారాబాదు",
+      "count": 5,
+      "polygonId": "vikarabad",
+      "parentId": null
+    },
+    {
+      "id": "wanaparthy",
+      "index": 31,
+      "name": "Wanaparthy",
+      "nameTe": "వనపర్తి",
+      "count": 7,
+      "polygonId": "wanaparthy",
+      "parentId": null
+    },
+    {
+      "id": "warangal",
+      "index": 32,
+      "name": "Warangal",
+      "nameTe": "వరంగల్",
+      "count": 3,
+      "polygonId": "warangal",
+      "parentId": null
+    },
+    {
+      "id": "yadadri-bhuvanagiri",
+      "index": 33,
+      "name": "Yadadri Bhuvanagiri",
+      "nameTe": "యాదాద్రి భువనగిరి",
+      "count": 9,
+      "polygonId": "yadadri-bhuvanagiri",
+      "parentId": null
+    }
+  ]
+}

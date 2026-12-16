@@ -1,0 +1,257 @@
+{
+  "generatedAt": "2026-12-16T08:55:37.852Z",
+  "groups": [
+    {
+      "id": "alluri-sitarama-raju",
+      "index": 1,
+      "name": "Alluri Sitarama Raju",
+      "nameTe": "అల్లూరి సీతారామరాజు",
+      "count": 17,
+      "polygonId": "alluri-sitarama-raju",
+      "parentId": null
+    },
+    {
+      "id": "anakapalle",
+      "index": 2,
+      "name": "Anakapalle",
+      "nameTe": "అనకాపల్లి",
+      "count": 4,
+      "polygonId": "anakapalle",
+      "parentId": null
+    },
+    {
+      "id": "anantapuramu",
+      "index": 3,
+      "name": "Anantapuramu",
+      "nameTe": "అనంతపురం",
+      "count": 2,
+      "polygonId": "anantapuramu",
+      "parentId": null
+    },
+    {
+      "id": "annamayya",
+      "index": 4,
+      "name": "Annamayya",
+      "nameTe": "అన్నమయ్య",
+      "count": 1,
+      "polygonId": "annamayya",
+      "parentId": null
+    },
+    {
+      "id": "bapatla",
+      "index": 5,
+      "name": "Bapatla",
+      "nameTe": "బాపట్ల",
+      "count": 4,
+      "polygonId": "bapatla",
+      "parentId": null
+    },
+    {
+      "id": "chittoor",
+      "index": 6,
+      "name": "Chittoor",
+      "nameTe": "చిత్తూరు",
+      "count": 3,
+      "polygonId": "chittoor",
+      "parentId": null
+    },
+    {
+      "id": "dr-b-r-ambedkar-konaseema",
+      "index": 7,
+      "name": "Dr. B.R. Ambedkar Konaseema",
+      "nameTe": "డాక్టర్ బి.ఆర్. అంబేద్కర్ కోనసీమ",
+      "count": 12,
+      "polygonId": "dr-b-r-ambedkar-konaseema",
+      "parentId": null
+    },
+    {
+      "id": "east-godavari",
+      "index": 8,
+      "name": "East Godavari",
+      "nameTe": "తూర్పు గోదావరి",
+      "count": 10,
+      "polygonId": "east-godavari",
+      "parentId": null
+    },
+    {
+      "id": "eluru",
+      "index": 9,
+      "name": "Eluru",
+      "nameTe": "ఏలూరు",
+      "count": 7,
+      "polygonId": "eluru",
+      "parentId": null
+    },
+    {
+      "id": "guntur",
+      "index": 10,
+      "name": "Guntur",
+      "nameTe": "గుంటూరు",
+      "count": 4,
+      "polygonId": "guntur",
+      "parentId": null
+    },
+    {
+      "id": "kakinada",
+      "index": 11,
+      "name": "Kakinada",
+      "nameTe": "కాకినాడ",
+      "count": 10,
+      "polygonId": "kakinada",
+      "parentId": null
+    },
+    {
+      "id": "krishna",
+      "index": 12,
+      "name": "Krishna",
+      "nameTe": "కృష్ణా",
+      "count": 8,
+      "polygonId": "krishna",
+      "parentId": null
+    },
+    {
+      "id": "kurnool",
+      "index": 13,
+      "name": "Kurnool",
+      "nameTe": "కర్నూలు",
+      "count": 6,
+      "polygonId": "kurnool",
+      "parentId": null
+    },
+    {
+      "id": "markapuram",
+      "index": 14,
+      "name": "Markapuram",
+      "nameTe": "మార్కాపురం",
+      "count": 5,
+      "polygonId": null,
+      "parentId": "prakasam"
+    },
+    {
+      "id": "nandyal",
+      "index": 15,
+      "name": "Nandyal",
+      "nameTe": "నంద్యాల",
+      "count": 25,
+      "polygonId": "nandyal",
+      "parentId": null
+    },
+    {
+      "id": "ntr",
+      "index": 16,
+      "name": "NTR",
+      "nameTe": "ఎన్టీఆర్",
+      "count": 11,
+      "polygonId": "ntr",
+      "parentId": null
+    },
+    {
+      "id": "palnadu",
+      "index": 17,
+      "name": "Palnadu",
+      "nameTe": "పల్నాడు",
+      "count": 6,
+      "polygonId": "palnadu",
+      "parentId": null
+    },
+    {
+      "id": "parvathipuram-manyam",
+      "index": 18,
+      "name": "Parvathipuram Manyam",
+      "nameTe": "పార్వతీపురం మన్యం",
+      "count": 10,
+      "polygonId": "parvathipuram-manyam",
+      "parentId": null
+    },
+    {
+      "id": "polavaram",
+      "index": 19,
+      "name": "Polavaram",
+      "nameTe": "పోలవరం",
+      "count": 4,
+      "polygonId": null,
+      "parentId": "eluru"
+    },
+    {
+      "id": "prakasam",
+      "index": 20,
+      "name": "Prakasam",
+      "nameTe": "ప్రకాశం",
+      "count": 4,
+      "polygonId": "prakasam",
+      "parentId": null
+    },
+    {
+      "id": "spsr-nellore",
+      "index": 21,
+      "name": "SPSR Nellore",
+      "nameTe": "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు",
+      "count": 3,
+      "polygonId": "spsr-nellore",
+      "parentId": null
+    },
+    {
+      "id": "sri-sathya-sai",
+      "index": 22,
+      "name": "Sri Sathya Sai",
+      "nameTe": "శ్రీ సత్యసాయి",
+      "count": 7,
+      "polygonId": "sri-sathya-sai",
+      "parentId": null
+    },
+    {
+      "id": "srikakulam",
+      "index": 23,
+      "name": "Srikakulam",
+      "nameTe": "శ్రీకాకుళం",
+      "count": 6,
+      "polygonId": "srikakulam",
+      "parentId": null
+    },
+    {
+      "id": "tirupati",
+      "index": 24,
+      "name": "Tirupati",
+      "nameTe": "తిరుపతి",
+      "count": 20,
+      "polygonId": "tirupati",
+      "parentId": null
+    },
+    {
+      "id": "visakhapatnam",
+      "index": 25,
+      "name": "Visakhapatnam",
+      "nameTe": "విశాఖపట్నం",
+      "count": 12,
+      "polygonId": "visakhapatnam",
+      "parentId": null
+    },
+    {
+      "id": "vizianagaram",
+      "index": 26,
+      "name": "Vizianagaram",
+      "nameTe": "విజయనగరం",
+      "count": 8,
+      "polygonId": "vizianagaram",
+      "parentId": null
+    },
+    {
+      "id": "west-godavari",
+      "index": 27,
+      "name": "West Godavari",
+      "nameTe": "పశ్చిమ గోదావరి",
+      "count": 7,
+      "polygonId": "west-godavari",
+      "parentId": null
+    },
+    {
+      "id": "ysr-kadapa",
+      "index": 28,
+      "name": "YSR Kadapa",
+      "nameTe": "వైఎస్ఆర్ కడప",
+      "count": 12,
+      "polygonId": "ysr-kadapa",
+      "parentId": null
+    }
+  ]
+}

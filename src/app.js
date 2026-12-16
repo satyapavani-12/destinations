@@ -1,0 +1,446 @@
+// App bootstrap: load data, build the map + UI, and wire routing.
+import { createMap, CATEGORY_COLORS } from "./map.js";
+import { createUI } from "./ui.js";
+
+const $ = (id) => document.getElementById(id);
+
+async function loadJson(path) {
+  const response = await fetch(path, { cache: "no-cache" });
+  if (!response.ok) throw new Error(`${path} → ${response.status}`);
+  return response.json();
+}
+
+function placesToGeoJSON(data) {
+  const features = [];
+  for (const district of data.districts) {
+    for (const place of district.places) {
+      if (!place.coords) continue;
+      features.push({
+        type: "Feature",
+        id: place.id,
+        properties: {
+          id: place.id,
+          name: place.name,
+          nameTe: place.nameTe ?? null,
+          category: place.category,
+          districtId: district.id,
+          district: district.name,
+          color: CATEGORY_COLORS[place.category] ?? CATEGORY_COLORS.other,
+          hasPhoto: Boolean(place.photo),
+        },
+        geometry: { type: "Point", coordinates: place.coords },
+      });
+    }
+  }
+  return { type: "FeatureCollection", features };
+}
+
+// Normalize raw seed data (names only) into the enriched destinations shape
+// so the UI and map layers can consume it without missing-field errors.
+function normalizeSeed(seed) {
+  const total = seed.districts.reduce((n, d) => n + d.places.length, 0);
+  return {
+    generatedAt: seed.generatedAt,
+    source: seed.source,
+    state: seed.state,
+    meta: {
+      districtCount: seed.districts.length,
+      total,
+      declaredTotal: seed.meta?.declaredTotal ?? total,
+      warnings: seed.meta?.warnings ?? [],
+    },
+    districts: seed.districts.map((d) => ({
+      id: d.id,
+      index: d.index,
+      name: d.name,
+      nameTe: null,
+      count: d.count,
+      declaredCount: d.declaredCount,
+      hasPolygon: false,
+      polygonId: null,
+      parentId: null,
+      label: null,
+      places: d.places.map((p) => ({
+        id: p.id,
+        index: p.index,
+        name: p.name,
+        nameTe: null,
+        districtId: p.districtId,
+        coords: null,
+        category: "other",
+        blurb: null,
+        photo: null,
+      })),
+    })),
+  };
+}
+
+async function boot() {
+  const loader = $("loader");
+  const loaderText = $("loader-text");
+
+  // ---- state selection from URL (?state=ap|ts) --------------------------
+  const urlState = new URLSearchParams(window.location.search).get("state");
+  const state = (urlState === "ap" || urlState === "ts") ? urlState : "ap";
+  const stateLabel = state === "ap" ? "Andhra Pradesh" : "Telangana";
+  const stateCode = state === "ap" ? "ap" : "telangana";
+
+  // File naming: AP keeps original names (no suffix); Telangana gets "-telangana".
+  const destFile = state === "ap" ? "data/destinations.json" : `data/destinations-${stateCode}.json`;
+  const seedFile = state === "ap" ? "data/seed.json" : `data/seed-${stateCode}.json`;
+  const districtsFile = state === "ap" ? "data/districts.geojson" : `data/districts-${stateCode}.geojson`;
+  const outlineFile = state === "ap" ? "data/ap-outline.geojson" : `data/${stateCode}-outline.geojson`;
+
+  let data;
+  let districts;
+  let outline;
+  try {
+    // Prefer enriched destinations file; fall back to raw seed (names only).
+    let loaded = false;
+    try {
+      data = await loadJson(destFile);
+      loaded = true;
+    } catch {
+      // destinations file missing → use seed
+    }
+    if (!loaded) {
+      const seed = await loadJson(seedFile);
+      data = normalizeSeed(seed);
+    }
+    districts = await loadJson(districtsFile);
+  } catch (error) {
+    console.error(error);
+    loaderText.textContent = `Could not load ${stateLabel} destination data.`;
+    return;
+  }
+
+  // outline: state polygon for framing; fall back to a bbox rectangle
+  let outlineLoaded = false;
+  try {
+    outline = await loadJson(outlineFile);
+    outlineLoaded = true;
+  } catch {
+    // no outline file → build a bbox rectangle from district label points
+  }
+  if (!outlineLoaded) {
+    const coords = (districts.features || []).flatMap((f) =>
+      f.properties.label ? [f.properties.label] : [],
+    );
+    if (coords.length) {
+      const xs = coords.map((c) => c[0]);
+      const ys = coords.map((c) => c[1]);
+      const pad = 0.3;
+      outline = {
+        type: "Feature",
+        geometry: {
+          type: "Polygon",
+          coordinates: [[
+            [xs[0] - pad, ys[0] - pad],
+            [xs[xs.length - 1] + pad, ys[0] - pad],
+            [xs[xs.length - 1] + pad, ys[ys.length - 1] + pad],
+            [xs[0] - pad, ys[ys.length - 1] + pad],
+            [xs[0] - pad, ys[0] - pad],
+          ]],
+        },
+        properties: { name: stateLabel, id: stateCode },
+      };
+    } else {
+      outline = { type: "Feature", geometry: { type: "Polygon", coordinates: [[]] }, properties: { name: stateLabel, id: stateCode } };
+    }
+  }
+
+  if (loaderText) loaderText.textContent = `Loading ${data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0)} places…`;
+
+  const stateBtn = $("state-toggle");
+  if (stateBtn) {
+    stateBtn.dataset.state = state;
+    stateBtn.textContent = stateLabel;
+    stateBtn.setAttribute("aria-label", `Switch to ${state === "ap" ? "Telangana" : "Andhra Pradesh"}`);
+    stateBtn.addEventListener("click", () => {
+      const next = state === "ap" ? "ts" : "ap";
+      const url = new URL(window.location);
+      url.searchParams.set("state", next);
+      window.location.href = url.toString();
+    });
+  }
+
+  const ui = createUI({
+    data,
+    handlers: {
+      onSelectPlace: (id) => selectPlace(id, { fly: true }),
+      onSelectDistrict: (id) => selectDistrict(id),
+      onSearch: (needle) => searchChanged(needle),
+      onClearPlace: () => clearPlace(),
+      onLanguageChange: (lang) => {
+        ui.applyLanguage(lang);
+        mapApi?.setLanguage(lang);
+      },
+    },
+  });
+
+  // ------------------------------------------------------------ map setup
+  let mapApi = null;
+  const supported = (() => {
+    try {
+      return Boolean(window.maplibregl) && window.maplibregl.supported?.() !== false;
+    } catch {
+      return false;
+    }
+  })();
+
+  if (supported) {
+    try {
+      mapApi = createMap({
+        districts,
+        outline,
+        places: placesToGeoJSON(data),
+        skipIntro: Boolean(window.location.hash),
+        onPlace: (id) => (id ? selectPlace(id, { fly: true }) : clearPlace()),
+        onDistrict: (id) => selectDistrict(id),
+      });
+      mapApi.map.on("load", () => {
+        loader.classList.add("is-done");
+        setTimeout(() => {
+          ui.setHintVisible(true);
+        }, 4200);
+      });
+      mapApi.map.on("error", (event) => {
+        // tile hiccups are normal; only log real errors
+        if (event?.error && !/tiles|sprite|glyph|network/i.test(event.error.message ?? "")) {
+          console.warn(event.error);
+        }
+      });
+    } catch (error) {
+      console.error(error);
+      mapApi = null;
+    }
+  }
+
+  if (!mapApi) {
+    $("fallback").hidden = false;
+    loader.classList.add("is-done");
+    ui.setActiveDistrict(null);
+    return;
+  }
+
+  // ------------------------------------------------------------- routing
+  let currentPlaceId = null;
+  let currentDistrictId = null;
+  let searchTimer = 0;
+
+  function writeHash(value, { push = true } = {}) {
+    const next = value ? `#${value}` : window.location.pathname + window.location.search;
+    if (push) history.pushState(null, "", next);
+    else history.replaceState(null, "", next);
+  }
+
+  function selectPlace(id, { fly = true, fromRoute = false } = {}) {
+    const place = ui.getPlace(id);
+    if (!place) return;
+    currentPlaceId = id;
+    ui.renderCard(id);
+    ui.closeRail();
+    if (fly) mapApi.flyToPlace(place);
+    if (!fromRoute) writeHash(`/place/${id}`);
+    const district = ui.getDistrict(place.districtId);
+    if (district && district.id !== currentDistrictId) {
+      currentDistrictId = district.id;
+      ui.setActiveDistrict(district.id);
+    }
+  }
+
+  function clearPlace() {
+    if (!currentPlaceId) return;
+    currentPlaceId = null;
+    ui.hideCard();
+    writeHash("", { push: false });
+  }
+
+  function selectDistrict(id, { fromRoute = false } = {}) {
+    const district = ui.getDistrict(id);
+    if (!district) return;
+    // Toggle: if clicking the already-active district, clear selection
+    if (currentDistrictId === id) {
+      currentDistrictId = null;
+      currentPlaceId = null;
+      ui.hideCard();
+      ui.setActiveDistrict(null);
+      ui.closeRail();
+      mapApi.resetView();
+      if (!fromRoute) writeHash("");
+      return;
+    }
+    currentDistrictId = id;
+    currentPlaceId = null;
+    ui.hideCard();
+    ui.setActiveDistrict(id);
+    ui.closeRail();
+    const fitPolygon = mapApi.flyToDistrict(id);
+    if (!fitPolygon) {
+      // proposed districts (Markapuram, Polavaram) have no boundary — frame their places
+      mapApi.fitToPlaces(district.places.map((place) => place.coords).filter(Boolean));
+    }
+    if (!fromRoute) writeHash(`/district/${id}`);
+  }
+
+  function searchChanged(needle) {
+    window.clearTimeout(searchTimer);
+    const all = ui.getAllPlaces();
+    const byCat = activeCat
+      ? all.filter((p) => p.category === activeCat)
+      : all;
+    if (!needle) {
+      mapApi.setPlaceFilter(activeCat ? byCat.map((p) => p.id) : null);
+      return;
+    }
+    searchTimer = window.setTimeout(() => {
+      const matches = byCat.filter((place) =>
+        [place.name, place.nameTe ?? "", place.district.name, place.district.nameTe ?? ""]
+          .join(" ")
+          .toLowerCase()
+          .includes(needle),
+      );
+      if (!matches.length) {
+        mapApi.setPlaceFilter([]);
+        return;
+      }
+      mapApi.setPlaceFilter(matches.map((place) => place.id));
+      const coords = matches.map((place) => place.coords).filter(Boolean);
+      if (matches.length > 1) mapApi.fitToPlaces(coords);
+      else if (coords[0]) mapApi.flyToPlace(matches[0]);
+    }, 220);
+  }
+
+  function applyRoute() {
+    const hash = window.location.hash.replace(/^#/, "");
+    const placeMatch = /^\/place\/([\w-]+)$/.exec(hash);
+    const districtMatch = /^\/district\/([\w-]+)$/.exec(hash);
+    if (placeMatch && ui.getPlace(placeMatch[1])) {
+      selectPlace(placeMatch[1], { fly: true, fromRoute: true });
+      return;
+    }
+    if (districtMatch && ui.getDistrict(districtMatch[1])) {
+      selectDistrict(districtMatch[1], { fromRoute: true });
+      return;
+    }
+    if (hash === "" || hash === "/") {
+      currentPlaceId = null;
+      ui.hideCard();
+    }
+  }
+
+  window.addEventListener("hashchange", applyRoute);
+  window.addEventListener("popstate", applyRoute);
+
+  // ------------------------------------------------------------- controls
+  const modeButtons = [...document.querySelectorAll("#layer-switch button")];
+
+  function setMode(next) {
+    for (const button of modeButtons) {
+      button.setAttribute("aria-pressed", button.dataset.mode === next ? "true" : "false");
+    }
+    mapApi.setMode(next);
+    localStorage.setItem("ap.mode", next);
+  }
+
+  for (const button of modeButtons) {
+    button.addEventListener("click", () => setMode(button.dataset.mode));
+  }
+
+  // ------------------------------------------------------------- category filters
+  const catButtons = [...document.querySelectorAll("#category-filter button")];
+  const catFilterEl = document.getElementById("category-filter");
+  let activeCat = "";
+
+  function setCategory(cat) {
+    activeCat = cat;
+    for (const b of catButtons) {
+      const pressed = b.dataset.cat === cat;
+      b.setAttribute("aria-pressed", pressed ? "true" : "false");
+      b.classList.toggle("active", pressed);
+    }
+    const all = ui.getAllPlaces();
+    const ids = cat ? all.filter((p) => p.category === cat).map((p) => p.id) : null;
+    mapApi.setPlaceFilter(ids);
+    localStorage.setItem("ap.cat", cat);
+  }
+
+  for (const b of catButtons) {
+    b.addEventListener("click", () => setCategory(b.dataset.cat));
+  }
+
+  const savedCat = localStorage.getItem("ap.cat");
+  if (savedCat) {
+    const btn = catButtons.find((b) => b.dataset.cat === savedCat);
+    if (btn) {
+      btn.setAttribute("aria-pressed", "true");
+      btn.classList.add("active");
+      activeCat = savedCat;
+      setCategory(savedCat);
+    }
+  }
+  catFilterEl.hidden = false;
+
+  window.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      if (currentPlaceId) clearPlace();
+      else if (currentDistrictId) {
+        currentDistrictId = null;
+        ui.setActiveDistrict(null);
+        mapApi.resetView();
+        writeHash("");
+      }
+    }
+    if (event.key === "/" && document.activeElement !== $("search")) {
+      event.preventDefault();
+      $("search").focus();
+    }
+  });
+
+  $("rail-toggle").addEventListener("click", () => {
+    // ui.js owns the toggle class; keep the hint out of the way
+    ui.setHintVisible(false);
+  });
+
+  document.querySelector(".brand")?.addEventListener("click", (event) => {
+    event.preventDefault();
+    currentPlaceId = null;
+    currentDistrictId = null;
+    ui.hideCard();
+    ui.setActiveDistrict(null);
+    mapApi.resetView();
+    writeHash("");
+  });
+
+  let hintHidden = false;
+  mapApi.map.once("dragstart", () => {
+    if (!hintHidden) {
+      hintHidden = true;
+      ui.setHintVisible(false);
+    }
+  });
+
+  ui.applyLanguage("en");
+
+  // apply state-specific brand text (after i18n so it isn't overridden)
+  const brandTitle = document.querySelector(".brand-title");
+  const brandSub = document.querySelector(".brand-sub");
+  if (brandTitle) brandTitle.textContent = stateLabel;
+  if (brandSub) {
+    const total = data.meta?.total ?? data.districts.reduce((n, d) => n + d.count, 0);
+    brandSub.textContent = `${total} places · 3D atlas`;
+  }
+
+  setMode(localStorage.getItem("ap.mode") ?? "satellite");
+  applyRoute();
+  if (!window.location.hash) {
+    currentDistrictId = null;
+    ui.setActiveDistrict(null);
+  }
+}
+
+boot().catch((error) => {
+  console.error(error);
+  const loader = document.getElementById("loader");
+  loader?.classList.add("is-done");
+});
