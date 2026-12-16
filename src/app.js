@@ -159,9 +159,13 @@ async function boot() {
     const tsOption = stateSelect.querySelector('option[value="ts"]');
     // Telangana header renders in Telugu; Andhra Pradesh follows the UI language.
     // On initial load the UI language is English ("en"), set by applyLanguage below.
+    // On mobile use short labels (AP/TS) to leave room for the language toggle.
+    const isMobile = window.innerWidth <= 860;
     const displayLang = state === "ts" ? "te" : "en";
-    if (apOption) apOption.textContent = t(displayLang, "stateAp");
-    if (tsOption) tsOption.textContent = t(displayLang, "stateTs");
+    const apKey = isMobile ? "stateApShort" : "stateAp";
+    const tsKey = isMobile ? "stateTsShort" : "stateTs";
+    if (apOption) apOption.textContent = t(displayLang, apKey);
+    if (tsOption) tsOption.textContent = t(displayLang, tsKey);
     stateSelect.value = state;
     stateSelect.addEventListener("change", () => {
       const next = stateSelect.value;
@@ -207,10 +211,11 @@ async function boot() {
         const stateSelect = $("state-select");
         if (stateSelect) {
           // Selection box options stay in English on both states.
+          const isMobile = window.innerWidth <= 860;
           const apOption = stateSelect.querySelector('option[value="ap"]');
           const tsOption = stateSelect.querySelector('option[value="ts"]');
-          if (apOption) apOption.textContent = t("en", "stateAp");
-          if (tsOption) tsOption.textContent = t("en", "stateTs");
+          if (apOption) apOption.textContent = t("en", isMobile ? "stateApShort" : "stateAp");
+          if (tsOption) tsOption.textContent = t("en", isMobile ? "stateTsShort" : "stateTs");
         }
         const stateLabelEl = document.querySelector(".state-label");
         if (stateLabelEl) {
@@ -463,10 +468,11 @@ async function boot() {
   }
   // Selection box options stay in English on both states.
   if (stateSelect) {
+    const isMobile = window.innerWidth <= 860;
     const apOption = stateSelect.querySelector('option[value="ap"]');
     const tsOption = stateSelect.querySelector('option[value="ts"]');
-    if (apOption) apOption.textContent = t("en", "stateAp");
-    if (tsOption) tsOption.textContent = t("en", "stateTs");
+    if (apOption) apOption.textContent = t("en", isMobile ? "stateApShort" : "stateAp");
+    if (tsOption) tsOption.textContent = t("en", isMobile ? "stateTsShort" : "stateTs");
   }
   if (brandMark) {
     brandMark.textContent = state === "ts" ? "తెల" : "ఆం";
