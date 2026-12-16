@@ -1025,7 +1025,7 @@ body[data-lang="te"] .card-title {
   }
 
   #districts-toggle[aria-expanded="true"] {
-    transform: translateX(260px);
+    transform: translateX(260px) rotate(180deg);
   }
 
   .lang-toggle {
@@ -1068,7 +1068,7 @@ body[data-lang="te"] .card-title {
   }
 
   .card-media {
-    max-height: 70px;
+    max-height: 50px;
     aspect-ratio: auto;
   }
 

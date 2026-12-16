@@ -315,7 +315,6 @@ async function boot() {
       ui.hideCard();
       mapApi?.setSelectedPlace(null);
       ui.setActiveDistrict(null);
-      ui.closeRail();
       mapApi.resetView();
       if (!fromRoute) writeHash("");
       return;
@@ -324,7 +323,6 @@ async function boot() {
     currentPlaceId = null;
     ui.hideCard();
     ui.setActiveDistrict(id);
-    ui.closeRail();
     const fitPolygon = mapApi.flyToDistrict(id);
     if (!fitPolygon) {
       // proposed districts (Markapuram, Polavaram) have no boundary — frame their places

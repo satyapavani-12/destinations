@@ -337,9 +337,9 @@ function buildStyle({ districts, outline, places }) {
         filter: ["==", ["get", "id"], ""],
         paint: {
           "circle-color": "#f6cd8a",
-          "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 12, 14, 24],
+          "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 6, 14, 13],
           "circle-stroke-color": "#ffffff",
-          "circle-stroke-width": 2.5,
+          "circle-stroke-width": 2,
           "circle-opacity": 1,
         },
       },
