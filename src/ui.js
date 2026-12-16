@@ -347,6 +347,8 @@ export function createUI({ data, handlers }) {
     closeRail: () => {
       els.rail.classList.remove("is-open");
       els.railToggle?.setAttribute("aria-expanded", "false");
+      const districtsToggle = document.getElementById("districts-toggle");
+      if (districtsToggle) districtsToggle.setAttribute("aria-expanded", "false");
     },
     getLang: () => lang,
   };

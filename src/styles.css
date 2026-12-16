@@ -990,13 +990,34 @@ body[data-lang="te"] .card-title {
     max-width: 170px;
   }
 
+  /* Hide search on mobile */
+  .search {
+    display: none !important;
+  }
+
   .segmented {
     display: none;
   }
 
-  .rail-toggle {
-    display: grid;
+  /* Hide desktop rail-toggle on mobile */
+  #rail-toggle {
+    display: none !important;
+  }
+
+  /* Show districts-toggle as left arrow on mobile */
+  #districts-toggle {
+    display: grid !important;
     margin-left: 8px;
+    align-items: center;
+    justify-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    backdrop-filter: blur(14px);
+    color: var(--text-dim);
+    cursor: pointer;
   }
 
   .lang-toggle {

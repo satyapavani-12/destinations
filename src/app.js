@@ -415,6 +415,17 @@ async function boot() {
     ui.setHintVisible(false);
   });
 
+  // Districts slide toggle — mobile only (arrow on left side)
+  const districtsToggle = $("districts-toggle");
+  const railEl = $("rail");
+  if (districtsToggle) {
+    districtsToggle.addEventListener("click", () => {
+      const isOpen = railEl.classList.toggle("is-open");
+      districtsToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      ui.setHintVisible(false);
+    });
+  }
+
   document.querySelector(".brand")?.addEventListener("click", (event) => {
     event.preventDefault();
     currentPlaceId = null;
