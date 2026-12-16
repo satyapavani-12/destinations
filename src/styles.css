@@ -1024,6 +1024,11 @@ body[data-lang="te"] .card-title {
     max-height: 62vh;
   }
 
+  .card-media {
+    max-height: 170px;
+    aspect-ratio: auto;
+  }
+
   .hint {
     bottom: 18px;
     font-size: 10.5px;
