@@ -1063,13 +1063,12 @@ body[data-lang="te"] .card-title {
     width: auto;
   }
 
+  /* Mobile: big image at top of card, text below */
   .card-media {
-    position: absolute;
-    inset: 0;
     width: 100%;
-    height: 100%;
+    height: 110px;
     flex-shrink: 0;
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
     overflow: hidden;
   }
 
@@ -1083,9 +1082,10 @@ body[data-lang="te"] .card-title {
     flex: 1;
     position: relative;
     z-index: 2;
-    padding: 12px 14px 14px;
-    background: rgba(6, 9, 13, 0.35);
-    border-radius: var(--radius-lg);
+    padding: 10px 14px 14px;
+    background: rgba(6, 9, 13, 0.5);
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    margin-top: -15px;
   }
 
   /* make place name clearly readable on mobile */
