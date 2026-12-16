@@ -1084,7 +1084,7 @@ body[data-lang="te"] .card-title {
     position: relative;
     z-index: 2;
     padding: 12px 14px 14px;
-    background: rgba(6, 9, 13, 0.5);
+    background: rgba(6, 9, 13, 0.35);
     border-radius: var(--radius-lg);
   }
 
