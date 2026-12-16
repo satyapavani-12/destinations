@@ -1050,22 +1050,33 @@ body[data-lang="te"] .card-title {
 
   /* tighter card on mobile */
   .card-body {
+    flex: 1;
     padding: 2px 12px 10px;
   }
 
   /* fix double card rendering on mobile — simplify borders & backdrop */
   .card {
     backdrop-filter: blur(12px) saturate(100%);
+    flex-direction: row;
+    align-items: flex-start;
   }
 
+  /* Mobile: tiny square image on left, text beside it */
   .card-media {
-    max-height: 25px;
-    aspect-ratio: auto;
+    width: 36px;
+    min-width: 36px;
+    max-width: 36px;
+    height: 36px;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
     background: var(--panel-strong);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
   }
 
   .card-media img {
-    max-height: 25px;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
   }
 
