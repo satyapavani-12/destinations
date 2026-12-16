@@ -288,6 +288,7 @@ async function boot() {
     ui.renderCard(id);
     ui.closeRail();
     if (fly) mapApi.flyToPlace(place);
+    mapApi?.setSelectedPlace(id);
     if (!fromRoute) writeHash(`/place/${id}`);
     const district = ui.getDistrict(place.districtId);
     if (district && district.id !== currentDistrictId) {
@@ -300,6 +301,7 @@ async function boot() {
     if (!currentPlaceId) return;
     currentPlaceId = null;
     ui.hideCard();
+    mapApi?.setSelectedPlace(null);
     writeHash("", { push: false });
   }
 
@@ -311,6 +313,7 @@ async function boot() {
       currentDistrictId = null;
       currentPlaceId = null;
       ui.hideCard();
+      mapApi?.setSelectedPlace(null);
       ui.setActiveDistrict(null);
       ui.closeRail();
       mapApi.resetView();

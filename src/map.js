@@ -331,6 +331,19 @@ function buildStyle({ districts, outline, places }) {
         },
       },
       {
+        id: "places-selected",
+        type: "circle",
+        source: "places",
+        filter: ["==", ["get", "id"], ""],
+        paint: {
+          "circle-color": "#f6cd8a",
+          "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 12, 14, 24],
+          "circle-stroke-color": "#ffffff",
+          "circle-stroke-width": 2.5,
+          "circle-opacity": 1,
+        },
+      },
+      {
         id: "places-label",
         type: "symbol",
         source: "places",
@@ -728,6 +741,17 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     });
   }
 
+  function setSelectedPlace(id) {
+    whenReady(() => {
+      map.setFilter(
+        "places-selected",
+        id
+          ? ["all", ["!", ["has", "point_count"]], ["==", ["get", "id"], id]]
+          : ["==", ["get", "id"], ""],
+      );
+    });
+  }
+
   return {
     map,
     setMode,
@@ -737,6 +761,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     focusPlaceWithoutMoving,
     resetView,
     setPlaceFilter,
+    setSelectedPlace,
     fitToPlaces,
     getLanguage: () => lang,
   };
