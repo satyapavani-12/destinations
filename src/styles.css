@@ -1083,7 +1083,7 @@ body[data-lang="te"] .card-title {
     position: relative;
     z-index: 2;
     padding: 10px 14px 14px;
-    background: rgba(6, 9, 13, 0.5);
+    background: transparent;
     border-radius: 0 0 var(--radius-lg) var(--radius-lg);
     margin-top: -15px;
   }
@@ -1093,12 +1093,14 @@ body[data-lang="te"] .card-title {
     font-size: 19px;
     line-height: 1.15;
     color: var(--text);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
   }
 
   .card-title-te {
     font-size: 13px;
     margin: 2px 0 0;
     color: var(--text-dim);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
   }
 
   .card-blurb {
@@ -1106,6 +1108,7 @@ body[data-lang="te"] .card-title {
     line-height: 1.4;
     margin: 8px 0 0;
     color: var(--text-dim);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
   }
 
   .rail {
