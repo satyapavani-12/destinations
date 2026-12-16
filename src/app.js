@@ -261,10 +261,10 @@ async function boot() {
         const sponsorCard = document.getElementById("sponsor-card");
         function updateSponsorVisibility() {
           const z = mapApi.map.getZoom();
-          if (z <= 7) {
-            sponsorCard.classList.add("visible");
+          if (z > 7) {
+            sponsorCard.classList.add("hidden");
           } else {
-            sponsorCard.classList.remove("visible");
+            sponsorCard.classList.remove("hidden");
           }
         }
         updateSponsorVisibility();
