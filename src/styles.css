@@ -1004,12 +1004,12 @@ body[data-lang="te"] .card-title {
     display: none !important;
   }
 
-  /* Show districts-toggle as left arrow on mobile */
+  /* Show districts-toggle as left arrow below header on mobile */
   #districts-toggle {
     display: grid !important;
-    margin-left: 8px;
-    align-items: center;
-    justify-items: center;
+    position: fixed;
+    top: calc(var(--topbar-h) + 10px);
+    left: 10px;
     width: 36px;
     height: 36px;
     border-radius: 999px;
@@ -1018,6 +1018,14 @@ body[data-lang="te"] .card-title {
     backdrop-filter: blur(14px);
     color: var(--text-dim);
     cursor: pointer;
+    z-index: 40;
+    align-items: center;
+    justify-items: center;
+    transition: transform 260ms ease;
+  }
+
+  #districts-toggle[aria-expanded="true"] {
+    transform: translateX(260px);
   }
 
   .lang-toggle {
