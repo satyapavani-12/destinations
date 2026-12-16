@@ -1050,7 +1050,7 @@ body[data-lang="te"] .card-title {
 
   /* tighter card on mobile */
   .card-body {
-    padding: 3px 14px 14px;
+    padding: 2px 12px 10px;
   }
 
   /* fix double card rendering on mobile — simplify borders & backdrop */
@@ -1059,7 +1059,25 @@ body[data-lang="te"] .card-title {
   }
 
   .card-media {
+    max-height: 35px;
     background: var(--panel-strong);
+  }
+
+  /* make place name clearly readable on mobile */
+  .card-title {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  .card-title-te {
+    font-size: 12px;
+    margin: 2px 0 0;
+  }
+
+  .card-blurb {
+    font-size: 12px;
+    line-height: 1.4;
+    margin: 8px 0 0;
   }
 
   .rail {
