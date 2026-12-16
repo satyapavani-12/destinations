@@ -171,6 +171,7 @@ async function boot() {
       const next = stateSelect.value;
       const url = new URL(window.location);
       url.searchParams.set("state", next);
+      url.hash = ""; // clear any place/district hash when switching state
       window.location.href = url.toString();
     });
   }
