@@ -1056,6 +1056,7 @@ body[data-lang="te"] .card-title {
     height: auto;
     max-height: 60vh;
     min-height: 140px;
+    position: relative;
   }
 
   .card-media {
@@ -1079,7 +1080,7 @@ body[data-lang="te"] .card-title {
     position: relative;
     z-index: 2;
     padding: 12px 14px 14px;
-    background: rgba(6, 9, 13, 0.85);
+    background: rgba(6, 9, 13, 0.45);
     border-radius: var(--radius-lg);
   }
 
