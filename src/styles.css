@@ -806,6 +806,55 @@ a {
   color: var(--sand-bright);
 }
 
+/* Follow on X button */
+.follow-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(234, 180, 95, 0.45);
+  background: var(--sand-soft);
+  color: var(--sand-bright);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background 140ms ease, color 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.follow-btn:hover {
+  color: #201608;
+  border-color: var(--sand-bright);
+  background: linear-gradient(140deg, var(--sand-bright), var(--sand));
+  transform: translateY(-1px);
+}
+
+.x-icon {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.attribution .follow-btn {
+  padding: 4px 9px;
+  font-size: 9.5px;
+  color: var(--sand-bright);
+}
+
+.attribution .follow-btn:hover {
+  color: #201608;
+}
+
+.rail-follow {
+  display: none;
+}
+
 /* Site information links inside the mobile district rail */
 .rail-links {
   display: none;
@@ -1197,6 +1246,16 @@ body[data-lang="te"] .card-title {
 
   .rail-links a:hover {
     color: var(--sand-bright);
+  }
+
+  .rail-links {
+    padding-bottom: 8px;
+  }
+
+  .rail-follow {
+    display: inline-flex;
+    align-self: flex-start;
+    margin: 0 18px 14px;
   }
 }
 

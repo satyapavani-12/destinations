@@ -63,6 +63,21 @@ body.page {
   background: var(--sand-soft);
 }
 
+.site-nav a.follow-btn {
+  padding: 7px 13px;
+  color: var(--sand-bright);
+  border-color: rgba(234, 180, 95, 0.45);
+  background: var(--sand-soft);
+  font-weight: 600;
+}
+
+.site-nav a.follow-btn:hover {
+  color: #201608;
+  border-color: var(--sand-bright);
+  background: linear-gradient(140deg, var(--sand-bright), var(--sand));
+  transform: translateY(-1px);
+}
+
 .page-shell {
   max-width: 960px;
   margin: 0 auto;
