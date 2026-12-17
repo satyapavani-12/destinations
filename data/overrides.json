@@ -1,7 +1,10 @@
 {
   "_doc": "Manual fixes merged at assemble time by tools/enrich.mjs. Keys are place ids (see data/destinations.json). Supported fields: coords [lon, lat], precision ('exact'|'approx'), name, nameTe, category, blurb, photo (path under assets/), photoCredit, noPhoto (drop a wrong photo), wikiTitle.",
   "_example": {
-    "coords": [83.2185, 18.3355],
+    "coords": [
+      83.2185,
+      18.3355
+    ],
     "precision": "exact",
     "nameTe": "ఉదాహరణ",
     "photo": "assets/photos/example.jpg"
@@ -13,7 +16,10 @@
   "pushkar-ghat-and-godavari-riverfront": {
     "nameTe": "పుష్కర్ ఘాట్ & గోదావరి రివెర్ఫ్రం",
     "photo": "assets/photos/pushkar-ghat-and-godavari-riverfront.jpg",
-    "coords": [81.7678569, 17.0070175],
+    "coords": [
+      81.7678569,
+      17.0070175
+    ],
     "precision": "exact",
     "blurb": "A sacred ghat on the banks of the Godavari River in Rajahmundry, used for ritual bathing and religious ceremonies, also known for its scenic views of the river bridges."
   },
@@ -30,50 +36,77 @@
     "blurb": "An ancient Shiva temple in Pithapuram, Kakinada district, dedicated to Lord Shiva as Kukkuteswara (rooster form) with a crystal (Spatika) Shiva lingam, also housing the Puruhutika Devi Shakti Peetha."
   },
   "guntupalli-buddhist-caves": {
-    "coords": [81.1306, 17.0189],
+    "coords": [
+      81.1306,
+      17.0189
+    ],
     "precision": "exact",
     "blurb": "Ancient Buddhist rock-cut caves and stupas located near Kamavarapukota in Eluru district, Andhra Pradesh, dating back to the 3rd century BCE."
   },
   "kolleru-lake": {
-    "coords": [81.217, 16.650],
+    "coords": [
+      81.217,
+      16.65
+    ],
     "precision": "exact",
     "photo": "assets/photos/kolleru-lake.jpg",
     "blurb": "One of the largest freshwater lakes in India located in Andhra Pradesh, fed by the Godavari and Krishna river deltas, known for its rich biodiversity and as an important bird sanctuary."
   },
   "rallabandi-subbarao-museum": {
     "photo": "assets/photos/rallabandi-subbarao-museum.jpg",
-    "coords": [81.7671861, 17.0030575],
+    "coords": [
+      81.7671861,
+      17.0030575
+    ],
     "precision": "exact",
     "blurb": "An archaeological museum in Rajahmundry, East Godavari district, housing ancient sculptures, inscriptions, palm leaf manuscripts, coins and other artifacts."
   },
   "pandavula-metta-buddhist-site": {
-    "coords": [82.1211, 17.0831],
+    "coords": [
+      82.1211,
+      17.0831
+    ],
     "precision": "exact",
     "blurb": "An ancient Buddhist rock-cut cave site located near Korukonda in East Godavari district, Andhra Pradesh, dating back to the 1st century BCE."
   },
   "panduranga-swamy-temple": {
-    "coords": [81.1586, 16.1958],
+    "coords": [
+      81.1586,
+      16.1958
+    ],
     "precision": "exact",
     "blurb": "An ancient Hindu temple dedicated to Lord Vishnu as Panduranga (Vithoba) located in Chilakalapudi, Machilipatnam, Krishna district, Andhra Pradesh."
   },
   "amaravati": {
-    "coords": [80.358, 16.573],
+    "coords": [
+      80.358,
+      16.573
+    ],
     "precision": "exact",
     "photo": "assets/photos/amaravati.jpg",
     "blurb": "The capital city of Andhra Pradesh located on the banks of the Krishna River in Palnadu district, known for its Buddhist heritage including the Amaravati Stupa."
   },
   "ramayapatnam-beach": {
-    "coords": [80.0496936, 15.0474195],
+    "coords": [
+      80.0496936,
+      15.0474195
+    ],
     "precision": "exact",
     "blurb": "A scenic beach on the coast of Bay of Bengal in Prakasam district, Andhra Pradesh, known for its golden sands and the historic Ramayapatnam Lighthouse nearby."
   },
   "madhavaram-handloom-village": {
-    "coords": [78.9804, 14.4126],
+    "coords": [
+      78.9804,
+      14.4126
+    ],
     "precision": "exact",
     "blurb": "A village in YSR Kadapa district famous for handloom sarees, particularly Madhavaram silk sarees, a traditional handloom craft of Andhra Pradesh."
   },
   "suryalanka-beach": {
-    "coords": [80.5180, 15.8620],
+    "coords": [
+      80.518,
+      15.862
+    ],
     "precision": "exact",
     "blurb": "A scenic beach located near Bapatla in Bapatla district, Andhra Pradesh, known for its golden sands and calm waters of the Bay of Bengal."
   },
@@ -83,12 +116,18 @@
   },
   "etikoppaka-toys": {
     "photo": "assets/photos/etikoppaka-toys.jpg",
-    "coords": [82.7431, 17.4842],
+    "coords": [
+      82.7431,
+      17.4842
+    ],
     "precision": "exact",
     "blurb": "Traditional wooden lacquerware toys made in Etikoppaka village, Anakapalli district, Andhra Pradesh, known for their vibrant colors and natural dyes derived from seeds, resin, bark and leaves."
   },
   "godavari-arch-bridge": {
-    "coords": [81.7530, 17.0120],
+    "coords": [
+      81.753,
+      17.012
+    ],
     "precision": "exact",
     "photo": "assets/photos/godavari-arch-bridge.jpg",
     "blurb": "A bowstring-girder bridge spanning the Godavari River in Rajahmundry, East Godavari district, Andhra Pradesh, known as Asia's second longest road-cum-rail bridge."
@@ -134,37 +173,53 @@
     "precision": "exact"
   },
   "jindhagada": {
-    "coords": [82.722942, 18.228235],
+    "coords": [
+      82.722942,
+      18.228235
+    ],
     "precision": "exact",
     "photo": "assets/photos/jindhagada.jpg",
-    "blurb": "The highest peak in the Eastern Ghats at 1,690 meters, located in Araku Valley, also known as Arma Konda or Sitamma Konda.",
-    "precision": "exact"
+    "blurb": "The highest peak in the Eastern Ghats at 1,690 meters, located in Araku Valley, also known as Arma Konda or Sitamma Konda."
   },
   "ghantashala": {
-    "coords": [80.9443, 16.1693],
+    "coords": [
+      80.9443,
+      16.1693
+    ],
     "precision": "exact",
     "blurb": "An ancient Buddhist site in Ghantasala village, Krishna district, Andhra Pradesh, known for its excavated brick Buddhist stupa and carved limestone slabs."
   },
   "kukkuteswara-swamy-temple": {
-    "coords": [82.2433, 17.1068],
+    "coords": [
+      82.2433,
+      17.1068
+    ],
     "precision": "exact",
     "blurb": "An ancient Shiva temple in Pithapuram, Kakinada district, dedicated to Lord Shiva as Kukkuteswara (rooster form) with a crystal (Spatika) Shiva lingam and a single-stone Nandi, also housing the Puruhutika Devi Shakti Peetha."
   },
   "puruhutika-devi-shakti-peetham": {
-    "coords": [82.2550, 17.1150],
+    "coords": [
+      82.255,
+      17.115
+    ],
     "precision": "exact",
     "blurb": "One of the 18 Maha Shakti Peethas located within the Kukkuteswara Swamy Temple complex in Pithapuram, Kakinada district, dedicated to Goddess Puruhutika Devi, consort of Lord Shiva."
   },
   "nagarjuna-sagar-dam": {
-    "coords": [79.79511, 16.40044],
+    "coords": [
+      79.79511,
+      16.40044
+    ],
     "precision": "exact",
     "blurb": "One of the largest masonry dams in the world across the Krishna River in Palnadu district, Andhra Pradesh, creating a large reservoir for irrigation and hydroelectric power."
   },
   "havelock-bridge": {
-    "coords": [81.7558, 17.0074],
+    "coords": [
+      81.7558,
+      17.0074
+    ],
     "precision": "exact",
-    "blurb": "Also known as the Old Godavari Bridge, a historic stone railway bridge across the Godavari River in Rajahmundry, built in 1897 and now decommissioned.",
-    "precision": "exact"
+    "blurb": "Also known as the Old Godavari Bridge, a historic stone railway bridge across the Godavari River in Rajahmundry, built in 1897 and now decommissioned."
   },
   "sunkarametta": {
     "photo": "assets/photos/sunkarametta.jpg",
@@ -177,197 +232,247 @@
     "precision": "exact"
   },
   "girigram-darshini": {
-    "coords": [82.9238966, 18.3214076],
+    "coords": [
+      82.9238966,
+      18.3214076
+    ],
     "precision": "exact",
-    "blurb": "An eco-tourism project near Araku Valley showcasing tribal culture and lifestyle of the Konda Dora and Bagatha tribes, located in Pedalabudu village.",
-    "precision": "exact"
-  },
-  "jindhagada": {
-    "coords": [82.722942, 18.228235],
-    "precision": "exact",
-    "photo": "assets/photos/jindhagada.jpg",
-    "blurb": "The highest peak in the Eastern Ghats at 1,690 meters, located in Araku Valley, also known as Arma Konda or Sitamma Konda.",
-    "precision": "exact"
+    "blurb": "An eco-tourism project near Araku Valley showcasing tribal culture and lifestyle of the Konda Dora and Bagatha tribes, located in Pedalabudu village."
   },
   "matsyagundam": {
-    "coords": [82.624379, 18.1654198],
+    "coords": [
+      82.624379,
+      18.1654198
+    ],
     "precision": "exact",
-    "blurb": "A perennial hill stream near Paderu known as the fish pool, home to a centuries-old Shiva temple where fish are believed to be protected by Lord Shiva.",
-    "precision": "exact"
+    "blurb": "A perennial hill stream near Paderu known as the fish pool, home to a centuries-old Shiva temple where fish are believed to be protected by Lord Shiva."
   },
   "tyda-nature-camp": {
-    "coords": [83.0393652, 18.2136106],
+    "coords": [
+      83.0393652,
+      18.2136106
+    ],
     "precision": "exact",
-    "blurb": "An eco-tourism destination between Vizag and Araku in the Eastern Ghats, offering bird watching, trekking, rock climbing, and bow & arrow shooting.",
-    "precision": "exact"
+    "blurb": "An eco-tourism destination between Vizag and Araku in the Eastern Ghats, offering bird watching, trekking, rock climbing, and bow & arrow shooting."
   },
   "appanapalli-bala-balaji-temple": {
-    "coords": [81.92318, 16.5306051],
+    "coords": [
+      81.92318,
+      16.5306051
+    ],
     "precision": "exact",
-    "blurb": "A Hindu temple dedicated to Lord Venkateswara as Bala Balaji located in Appanapalli, Dr. B.R. Ambedkar Konaseema district, Andhra Pradesh, known as the 'Second Tirupati' of Konaseema.",
-    "precision": "exact"
+    "blurb": "A Hindu temple dedicated to Lord Venkateswara as Bala Balaji located in Appanapalli, Dr. B.R. Ambedkar Konaseema district, Andhra Pradesh, known as the 'Second Tirupati' of Konaseema."
   },
   "markandeya-swamy-temple": {
-    "coords": [81.7665, 17.0025],
+    "coords": [
+      81.7665,
+      17.0025
+    ],
     "precision": "exact",
-    "blurb": "An ancient Shiva temple in Rajahmundry, East Godavari district, originally a mosque, rebuilt in 1818 as a Hindu temple dedicated to Lord Shiva as Markandeyeswara.",
-    "precision": "exact"
+    "blurb": "An ancient Shiva temple in Rajahmundry, East Godavari district, originally a mosque, rebuilt in 1818 as a Hindu temple dedicated to Lord Shiva as Markandeyeswara."
   },
   "cole-centennial-church": {
-    "coords": [78.44634, 15.61024],
+    "coords": [
+      78.44634,
+      15.61024
+    ],
     "precision": "exact",
-    "blurb": "An old church in Kurnool district, Andhra Pradesh, reflecting the colonial era Christian heritage of the region.",
-    "precision": "exact"
+    "blurb": "An old church in Kurnool district, Andhra Pradesh, reflecting the colonial era Christian heritage of the region."
   },
   "ketavaram-caves": {
-    "coords": [78.44238, 15.61387],
+    "coords": [
+      78.44238,
+      15.61387
+    ],
     "precision": "exact",
-    "blurb": "Prehistoric rock paintings and caves located in Kurnool district, Andhra Pradesh, showing ancient human habitation and rock art.",
-    "precision": "exact"
+    "blurb": "Prehistoric rock paintings and caves located in Kurnool district, Andhra Pradesh, showing ancient human habitation and rock art."
   },
   "kondareddy-buruju": {
-    "coords": [78.44691, 15.60371],
+    "name": "Konda Reddy Fort",
+    "nameTe": "కొండారెడ్డి బురుజు",
+    "coords": [
+      78.0488642,
+      15.83377
+    ],
     "precision": "exact",
-    "blurb": "A historic watchtower fort in Kurnool district, Andhra Pradesh, built during the Vijayanagara period, offering views of the surrounding region.",
-    "precision": "exact"
+    "photo": "assets/photos/konda-reddy-fort.jpg",
+    "blurb": "Konda Reddy Fort, also known as Kondareddy Buruju, is a historic Vijayanagara-era watchtower fort in Kurnool, Andhra Pradesh, offering panoramic views of the city."
   },
   "mahaveer-swamy-temple": {
-    "coords": [78.45104, 15.61637],
+    "coords": [
+      78.45104,
+      15.61637
+    ],
     "precision": "exact",
-    "blurb": "A Jain temple dedicated to Lord Mahaveer Swamy located in Kurnool district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "A Jain temple dedicated to Lord Mahaveer Swamy located in Kurnool district, Andhra Pradesh."
   },
   "garuda-nandi": {
-    "coords": [78.43705, 15.37396],
+    "coords": [
+      78.43705,
+      15.37396
+    ],
     "precision": "exact",
-    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Garuda Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Garuda Nandi, located in Nandyal district, Andhra Pradesh."
   },
   "ista-kameswari-temple": {
-    "coords": [78.43309, 15.37759],
+    "coords": [
+      78.43309,
+      15.37759
+    ],
     "precision": "exact",
-    "blurb": "An ancient temple dedicated to Goddess Ista Kameswari located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "An ancient temple dedicated to Goddess Ista Kameswari located in Nandyal district, Andhra Pradesh."
   },
   "krishna-nandi": {
-    "coords": [78.43762, 15.36743],
+    "coords": [
+      78.43762,
+      15.36743
+    ],
     "precision": "exact",
-    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Krishna Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Krishna Nandi, located in Nandyal district, Andhra Pradesh."
   },
   "naga-nandi": {
-    "coords": [78.44175, 15.38009],
+    "coords": [
+      78.44175,
+      15.38009
+    ],
     "precision": "exact",
-    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Naga Nandi (Snake Nandi), located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Naga Nandi (Snake Nandi), located in Nandyal district, Andhra Pradesh."
   },
   "paladhara-panchadhara": {
-    "coords": [78.42828, 15.37241],
+    "coords": [
+      78.42828,
+      15.37241
+    ],
     "precision": "exact",
-    "blurb": "A sacred site near Srisailam in Nandyal district where two streams - Paladhara and Panchadhara - flow, associated with Sage Agastya's penance.",
-    "precision": "exact"
+    "blurb": "A sacred site near Srisailam in Nandyal district where two streams - Paladhara and Panchadhara - flow, associated with Sage Agastya's penance."
   },
   "prathama-nandi": {
-    "coords": [78.44556, 15.36855],
+    "coords": [
+      78.44556,
+      15.36855
+    ],
     "precision": "exact",
-    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Prathama Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Prathama Nandi, located in Nandyal district, Andhra Pradesh."
   },
   "patalaganga-ropeway": {
-    "coords": [78.43413, 15.38483],
+    "coords": [
+      78.43413,
+      15.38483
+    ],
     "precision": "exact",
-    "blurb": "A ropeway at Patalaganga, a sacred site near Srisailam in Nandyal district where pilgrims bathe in the holy waters before visiting the temple.",
-    "precision": "exact"
+    "blurb": "A ropeway at Patalaganga, a sacred site near Srisailam in Nandyal district where pilgrims bathe in the holy waters before visiting the temple."
   },
   "sakshi-ganapathi-temple": {
-    "coords": [78.43132, 15.36293],
+    "coords": [
+      78.43132,
+      15.36293
+    ],
     "precision": "exact",
-    "blurb": "An ancient Ganesha temple near Srisailam in Nandyal district, believed to be the witness (Sakshi) to Lord Shiva's marriage with Goddess Parvati.",
-    "precision": "exact"
+    "blurb": "An ancient Ganesha temple near Srisailam in Nandyal district, believed to be the witness (Sakshi) to Lord Shiva's marriage with Goddess Parvati."
   },
   "shiva-nandi": {
-    "coords": [78.44983, 15.37863],
+    "coords": [
+      78.44983,
+      15.37863
+    ],
     "precision": "exact",
-    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Shiva Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Shiva Nandi, located in Nandyal district, Andhra Pradesh."
   },
   "soma-nandi": {
-    "coords": [78.42338, 15.3796],
+    "coords": [
+      78.42338,
+      15.3796
+    ],
     "precision": "exact",
-    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Soma Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Soma Nandi, located in Nandyal district, Andhra Pradesh."
   },
   "vinayaka-nandi": {
-    "coords": [78.44381, 15.3595],
+    "coords": [
+      78.44381,
+      15.3595
+    ],
     "precision": "exact",
-    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Vinayaka Nandi (Ganesha), located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Vinayaka Nandi (Ganesha), located in Nandyal district, Andhra Pradesh."
   },
   "punnami-ghat": {
-    "coords": [80.27765, 16.73476],
+    "coords": [
+      80.27765,
+      16.73476
+    ],
     "precision": "exact",
-    "blurb": "A sacred ghat on the banks of the Krishna River in NTR district (Vijayawada), where devotees take holy dips during Purnami (full moon) days.",
-    "precision": "exact"
-  },
-  "nagarjuna-sagar-dam": {
-    "coords": [79.79511, 16.40044],
-    "precision": "exact",
-    "blurb": "One of the largest masonry dams in the world across the Krishna River in Palnadu district, Andhra Pradesh, creating a large reservoir for irrigation and hydroelectric power.",
-    "precision": "exact"
+    "blurb": "A sacred ghat on the banks of the Krishna River in NTR district (Vijayawada), where devotees take holy dips during Purnami (full moon) days."
   },
   "kaasi-visweswara-temple": {
-    "coords": [83.60127, 18.86199],
+    "coords": [
+      83.60127,
+      18.86199
+    ],
     "precision": "exact",
-    "blurb": "An ancient Shiva temple in Parvathipuram Manyam district, Andhra Pradesh, dedicated to Lord Shiva as Kaasi Visweswara.",
-    "precision": "exact"
+    "blurb": "An ancient Shiva temple in Parvathipuram Manyam district, Andhra Pradesh, dedicated to Lord Shiva as Kaasi Visweswara."
   },
   "moganali-waterfalls": {
-    "coords": [83.59731, 18.86562],
+    "coords": [
+      83.59731,
+      18.86562
+    ],
     "precision": "exact",
-    "blurb": "A scenic waterfall located in Parvathipuram Manyam district, Andhra Pradesh, amidst lush green forests.",
-    "precision": "exact"
+    "blurb": "A scenic waterfall located in Parvathipuram Manyam district, Andhra Pradesh, amidst lush green forests."
   },
   "thotapalli-venkateswara-temple": {
-    "coords": [83.60184, 18.85546],
+    "coords": [
+      83.60184,
+      18.85546
+    ],
     "precision": "exact",
-    "blurb": "An ancient Lord Venkateswara temple located in Thotapalli, Parvathipuram Manyam district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "An ancient Lord Venkateswara temple located in Thotapalli, Parvathipuram Manyam district, Andhra Pradesh."
   },
   "japali-theertham": {
-    "coords": [79.79448, 13.79571],
+    "coords": [
+      79.79448,
+      13.79571
+    ],
     "precision": "exact",
-    "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank.",
-    "precision": "exact"
+    "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank."
   },
   "seshachalam-biosphere-reserve": {
-    "coords": [79.79052, 13.79934],
+    "coords": [
+      79.79052,
+      13.79934
+    ],
     "precision": "exact",
-    "blurb": "A biosphere reserve in the Eastern Ghats of Andhra Pradesh, covering parts of Chittoor and Kadapa districts, known for its rich biodiversity and the endangered Slender Loris.",
-    "precision": "exact"
+    "blurb": "A biosphere reserve in the Eastern Ghats of Andhra Pradesh, covering parts of Chittoor and Kadapa districts, known for its rich biodiversity and the endangered Slender Loris."
   },
   "sri-kriva-manikya-swamy-temple": {
-    "coords": [79.79505, 13.78918],
+    "coords": [
+      79.79505,
+      13.78918
+    ],
     "precision": "exact",
-    "blurb": "A Hindu temple dedicated to Lord Shiva located in Tirupati district, Andhra Pradesh.",
-    "precision": "exact"
+    "blurb": "A Hindu temple dedicated to Lord Shiva located in Tirupati district, Andhra Pradesh."
   },
   "bheemili-beach": {
-    "coords": [83.31581, 17.84417],
+    "coords": [
+      83.31581,
+      17.84417
+    ],
     "precision": "exact",
-    "blurb": "A scenic beach near Visakhapatnam in Andhra Pradesh, known for its golden sand and historical Dutch cemetery nearby.",
-    "precision": "exact"
+    "blurb": "A scenic beach near Visakhapatnam in Andhra Pradesh, known for its golden sand and historical Dutch cemetery nearby."
   },
   "pydithalli-ammavaru-temple": {
-    "coords": [83.4081, 18.37872],
+    "coords": [
+      83.4081,
+      18.37872
+    ],
     "precision": "exact",
-    "blurb": "A famous temple dedicated to Goddess Pydithalli Ammavaru in Vizianagaram city, Andhra Pradesh, known for its annual idol procession during Vijayadashami.",
-    "precision": "exact"
+    "blurb": "A famous temple dedicated to Goddess Pydithalli Ammavaru in Vizianagaram city, Andhra Pradesh, known for its annual idol procession during Vijayadashami."
   },
   "valandhar-revu": {
-    "coords": [81.58773, 16.51136],
+    "coords": [
+      81.58773,
+      16.51136
+    ],
     "precision": "exact",
-    "blurb": "A Godavari river backwater point near Narasapuram in West Godavari district, Andhra Pradesh, popular for its scenic views.",
-    "precision": "exact"
+    "blurb": "A Godavari river backwater point near Narasapuram in West Godavari district, Andhra Pradesh, popular for its scenic views."
   },
   "brahmamgari-matam": {
     "blurb": "A temple dedicated to Brahmamgari, a 17th century saint and prophet from YSR Kadapa district, Andhra Pradesh, known for his prophetic writings (Kalagnanam).",
@@ -382,21 +487,28 @@
     "precision": "exact"
   },
   "papikondalu": {
-    "coords": [80.7671, 15.8817],
+    "coords": [
+      80.7671,
+      15.8817
+    ],
     "precision": "exact",
     "blurb": "A scenic hill range along the Godavari River in East Godavari and Alluri Sitharama Raju districts, Andhra Pradesh, famous for boat cruises through the Papi Hills gorge."
   },
   "kapila-theertham": {
-    "coords": [79.42083, 13.65639],
+    "coords": [
+      79.42083,
+      13.65639
+    ],
     "precision": "exact",
-    "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank.",
-    "precision": "exact"
+    "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank."
   },
   "tiruchanur-padmavathi-temple": {
-    "coords": [79.450111, 13.607806],
+    "coords": [
+      79.450111,
+      13.607806
+    ],
     "precision": "exact",
-    "blurb": "A Hindu temple dedicated to Goddess Padmavathi (Alamelu Manga), consort of Lord Venkateswara, located in Tiruchanur near Tirupati, Andhra Pradesh, about 5 km from Tirupati city.",
-    "precision": "exact"
+    "blurb": "A Hindu temple dedicated to Goddess Padmavathi (Alamelu Manga), consort of Lord Venkateswara, located in Tiruchanur near Tirupati, Andhra Pradesh, about 5 km from Tirupati city."
   },
   "surya-nandi": {
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Surya Nandi, located in Nandyal district, Andhra Pradesh.",

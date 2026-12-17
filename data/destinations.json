@@ -2565,25 +2565,31 @@
         {
           "id": "kondareddy-buruju",
           "index": 4,
-          "name": "Kondareddy Buruju",
+          "name": "Konda Reddy Fort",
           "nameTe": "కొండారెడ్డి బురుజు",
           "districtId": "kurnool",
           "coords": [
-            78.44691,
-            15.60371
+            78.0488642,
+            15.83377
           ],
           "precision": "exact",
-          "coordsSource": "district",
+          "coordsSource": "google-maps",
           "category": "fort",
-          "blurb": "A historic watchtower fort in Kurnool district, Andhra Pradesh, built during the Vijayanagara period, offering views of the surrounding region.",
+          "blurb": "Konda Reddy Fort, also known as Kondareddy Buruju, is a historic Vijayanagara-era watchtower fort in Kurnool, Andhra Pradesh, offering panoramic views of the city.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/konda-reddy-fort.jpg",
+            "credit": "Nehareddy17, CC0",
+            "page": "https://commons.wikimedia.org/wiki/File:Konda_Reddy_Fort_Kurnool.jpg",
+            "license": "CC0",
+            "source": "commons-p18"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
             "wikipedia": null
           },
-          "inPolygon": false
+          "inPolygon": true
         },
         {
           "id": "mahaveer-swamy-temple",
