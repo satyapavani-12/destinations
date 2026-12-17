@@ -119,18 +119,24 @@
           "id": "chaparai-water-cascade",
           "index": 4,
           "name": "Chaparai Water Cascade",
-          "nameTe": "చాపరాయి",
+          "nameTe": "చాపరాయి వాటర్ కేస్కేడ్",
           "districtId": "alluri-sitarama-raju",
           "coords": [
-            81.878693249,
-            17.837825988
+            82.7976579,
+            18.2923327
           ],
           "precision": "exact",
-          "coordsSource": "wikidata",
+          "coordsSource": "google-maps",
           "category": "waterfall",
-          "blurb": "Chaparai is a village in Gurtedu mandal, Polavaram district in the state of Andhra Pradesh in India.",
+          "blurb": "Chaparai Water Cascade is a scenic waterfall near Araku Valley in Alluri Sitarama Raju district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/chaparai-water-cascade.jpg",
+            "credit": "Venkataramesh.Kommoju, CC BY-NC-ND 2.0",
+            "page": "https://www.flickr.com/photos/47244420@N04/15272396586",
+            "license": "CC BY-NC-ND 2.0",
+            "source": "openverse"
+          },
           "wikidata": "Q15700128",
           "wikiTitle": "Chaparai",
           "links": {

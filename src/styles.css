@@ -1048,7 +1048,7 @@ body[data-lang="te"] .card-title {
     gap: 12px;
   }
 
-  /* Mobile: big background image with text on top */
+  /* Mobile: full-card background image with text overlaid on top */
   .card {
     backdrop-filter: blur(12px) saturate(100%);
     flex-direction: column;
@@ -1061,15 +1061,19 @@ body[data-lang="te"] .card-title {
     right: 10px;
     bottom: 10px;
     width: auto;
+    overflow: hidden;
   }
 
-  /* Mobile: big image at top of card, text below */
   .card-media {
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: 110px;
-    flex-shrink: 0;
-    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    height: 100%;
+    max-height: none;
+    aspect-ratio: auto;
+    border-radius: var(--radius-lg);
     overflow: hidden;
+    z-index: 0;
   }
 
   .card-media img {
@@ -1078,14 +1082,19 @@ body[data-lang="te"] .card-title {
     object-fit: cover;
   }
 
+  /* No extra dark gradient on mobile — keep the image fully visible */
+  .card-media-scrim {
+    display: none;
+  }
+
   .card-body {
     flex: 1;
     position: relative;
     z-index: 2;
+    width: 100%;
     padding: 10px 14px 14px;
     background: transparent;
     border-radius: 0 0 var(--radius-lg) var(--radius-lg);
-    margin-top: -15px;
   }
 
   /* make place name clearly readable on mobile */
@@ -1137,11 +1146,6 @@ body[data-lang="te"] .card-title {
     bottom: 10px;
     width: auto;
     max-height: 62vh;
-  }
-
-  .card-media {
-    max-height: 50px;
-    aspect-ratio: auto;
   }
 
   .hint {
