@@ -75,7 +75,9 @@ function buildStyle({ districts, outline, places }) {
         type: "raster",
         tiles: [SATELLITE],
         tileSize: 256,
-        maxzoom: 19,
+        // Esri has no imagery at z19 in many rural areas (returns a
+        // "Map data not yet available" placeholder); overzoom z18 instead.
+        maxzoom: 18,
         attribution: "Imagery © Esri, Maxar, Earthstar Geographics",
       },
       dem: {
