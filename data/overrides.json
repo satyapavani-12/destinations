@@ -1,7 +1,10 @@
 {
   "_doc": "Manual fixes merged at assemble time by tools/enrich.mjs. Keys are place ids (see data/destinations.json). Supported fields: coords [lon, lat], precision ('exact'|'approx'), name, nameTe, category, blurb, photo (path under assets/), photoCredit, noPhoto (drop a wrong photo), wikiTitle.",
   "_example": {
-    "coords": [83.2185, 18.3355],
+    "coords": [
+      83.2185,
+      18.3355
+    ],
     "precision": "exact",
     "nameTe": "ఉదాహరణ",
     "photo": "assets/photos/example.jpg"
@@ -13,7 +16,10 @@
   "pushkar-ghat-and-godavari-riverfront": {
     "nameTe": "పుష్కర్ ఘాట్ & గోదావరి రివెర్ఫ్రం",
     "photo": "assets/photos/pushkar-ghat-and-godavari-riverfront.jpg",
-    "coords": [81.7678569, 17.0070175],
+    "coords": [
+      81.7678569,
+      17.0070175
+    ],
     "precision": "exact",
     "blurb": "A sacred ghat on the banks of the Godavari River in Rajahmundry, used for ritual bathing and religious ceremonies, also known for its scenic views of the river bridges."
   },
@@ -30,50 +36,81 @@
     "blurb": "An ancient Shiva temple in Pithapuram, Kakinada district, dedicated to Lord Shiva as Kukkuteswara (rooster form) with a crystal (Spatika) Shiva lingam, also housing the Puruhutika Devi Shakti Peetha."
   },
   "guntupalli-buddhist-caves": {
-    "coords": [81.1306, 17.0189],
+    "coords": [
+      81.1306,
+      17.0189
+    ],
     "precision": "exact",
     "blurb": "Ancient Buddhist rock-cut caves and stupas located near Kamavarapukota in Eluru district, Andhra Pradesh, dating back to the 3rd century BCE."
   },
   "kolleru-lake": {
-    "coords": [81.217, 16.650],
+    "coords": [
+      81.217,
+      16.65
+    ],
     "precision": "exact",
     "photo": "assets/photos/kolleru-lake.jpg",
     "blurb": "One of the largest freshwater lakes in India located in Andhra Pradesh, fed by the Godavari and Krishna river deltas, known for its rich biodiversity and as an important bird sanctuary."
   },
   "rallabandi-subbarao-museum": {
     "photo": "assets/photos/rallabandi-subbarao-museum.jpg",
-    "coords": [81.7671861, 17.0030575],
+    "coords": [
+      81.7671861,
+      17.0030575
+    ],
     "precision": "exact",
     "blurb": "An archaeological museum in Rajahmundry, East Godavari district, housing ancient sculptures, inscriptions, palm leaf manuscripts, coins and other artifacts."
   },
   "pandavula-metta-buddhist-site": {
-    "coords": [82.1211, 17.0831],
+    "coords": [
+      82.1211,
+      17.0831
+    ],
     "precision": "exact",
     "blurb": "An ancient Buddhist rock-cut cave site located near Korukonda in East Godavari district, Andhra Pradesh, dating back to the 1st century BCE."
   },
   "panduranga-swamy-temple": {
-    "coords": [81.1586, 16.1958],
+    "coords": [
+      81.1586,
+      16.1958
+    ],
     "precision": "exact",
-    "blurb": "An ancient Hindu temple dedicated to Lord Vishnu as Panduranga (Vithoba) located in Chilakalapudi, Machilipatnam, Krishna district, Andhra Pradesh."
+    "blurb": "An ancient Hindu temple dedicated to Lord Vishnu as Panduranga (Vithoba) located in Chilakalapudi, Machilipatnam, Krishna district, Andhra Pradesh.",
+    "photo": "assets/photos/panduranga-swamy-temple.jpg",
+    "photoCredit": "tripadvisor.fr"
   },
   "amaravati": {
-    "coords": [80.358, 16.573],
+    "coords": [
+      80.358,
+      16.573
+    ],
     "precision": "exact",
     "photo": "assets/photos/amaravati.jpg",
     "blurb": "The capital city of Andhra Pradesh located on the banks of the Krishna River in Palnadu district, known for its Buddhist heritage including the Amaravati Stupa."
   },
   "ramayapatnam-beach": {
-    "coords": [80.0496936, 15.0474195],
+    "coords": [
+      80.0496936,
+      15.0474195
+    ],
     "precision": "exact",
     "blurb": "A scenic beach on the coast of Bay of Bengal in Prakasam district, Andhra Pradesh, known for its golden sands and the historic Ramayapatnam Lighthouse nearby."
   },
   "madhavaram-handloom-village": {
-    "coords": [78.9804, 14.4126],
+    "coords": [
+      78.9804,
+      14.4126
+    ],
     "precision": "exact",
-    "blurb": "A village in YSR Kadapa district famous for handloom sarees, particularly Madhavaram silk sarees, a traditional handloom craft of Andhra Pradesh."
+    "blurb": "A village in YSR Kadapa district famous for handloom sarees, particularly Madhavaram silk sarees, a traditional handloom craft of Andhra Pradesh.",
+    "photo": "assets/photos/madhavaram-handloom-village.jpg",
+    "photoCredit": "youtube.com"
   },
   "suryalanka-beach": {
-    "coords": [80.5180, 15.8620],
+    "coords": [
+      80.518,
+      15.862
+    ],
     "precision": "exact",
     "blurb": "A scenic beach located near Bapatla in Bapatla district, Andhra Pradesh, known for its golden sands and calm waters of the Bay of Bengal."
   },
@@ -83,12 +120,18 @@
   },
   "etikoppaka-toys": {
     "photo": "assets/photos/etikoppaka-toys.jpg",
-    "coords": [82.7431, 17.4842],
+    "coords": [
+      82.7431,
+      17.4842
+    ],
     "precision": "exact",
     "blurb": "Traditional wooden lacquerware toys made in Etikoppaka village, Anakapalli district, Andhra Pradesh, known for their vibrant colors and natural dyes derived from seeds, resin, bark and leaves."
   },
   "godavari-arch-bridge": {
-    "coords": [81.7530, 17.0120],
+    "coords": [
+      81.753,
+      17.012
+    ],
     "precision": "exact",
     "photo": "assets/photos/godavari-arch-bridge.jpg",
     "blurb": "A bowstring-girder bridge spanning the Godavari River in Rajahmundry, East Godavari district, Andhra Pradesh, known as Asia's second longest road-cum-rail bridge."
@@ -134,37 +177,61 @@
     "precision": "exact"
   },
   "jindhagada": {
-    "coords": [82.722942, 18.228235],
+    "coords": [
+      82.722942,
+      18.228235
+    ],
     "precision": "exact",
     "photo": "assets/photos/jindhagada.jpg",
-    "blurb": "The highest peak in the Eastern Ghats at 1,690 meters, located in Araku Valley, also known as Arma Konda or Sitamma Konda.",
-    "precision": "exact"
+    "blurb": "The highest peak in the Eastern Ghats at 1,690 meters, located in Araku Valley, also known as Arma Konda or Sitamma Konda."
   },
   "ghantashala": {
-    "coords": [80.9443, 16.1693],
+    "coords": [
+      80.9443,
+      16.1693
+    ],
     "precision": "exact",
-    "blurb": "An ancient Buddhist site in Ghantasala village, Krishna district, Andhra Pradesh, known for its excavated brick Buddhist stupa and carved limestone slabs."
+    "blurb": "An ancient Buddhist site in Ghantasala village, Krishna district, Andhra Pradesh, known for its excavated brick Buddhist stupa and carved limestone slabs.",
+    "photo": "assets/photos/ghantashala.jpg",
+    "photoCredit": "meisterdrucke.uk"
   },
   "kukkuteswara-swamy-temple": {
-    "coords": [82.2433, 17.1068],
+    "coords": [
+      82.2433,
+      17.1068
+    ],
     "precision": "exact",
-    "blurb": "An ancient Shiva temple in Pithapuram, Kakinada district, dedicated to Lord Shiva as Kukkuteswara (rooster form) with a crystal (Spatika) Shiva lingam and a single-stone Nandi, also housing the Puruhutika Devi Shakti Peetha."
+    "blurb": "An ancient Shiva temple in Pithapuram, Kakinada district, dedicated to Lord Shiva as Kukkuteswara (rooster form) with a crystal (Spatika) Shiva lingam and a single-stone Nandi, also housing the Puruhutika Devi Shakti Peetha.",
+    "photo": "assets/photos/kukkuteswara-swamy-temple.webp",
+    "photoCredit": "wanderboat.ai"
   },
   "puruhutika-devi-shakti-peetham": {
-    "coords": [82.2550, 17.1150],
+    "coords": [
+      82.255,
+      17.115
+    ],
     "precision": "exact",
-    "blurb": "One of the 18 Maha Shakti Peethas located within the Kukkuteswara Swamy Temple complex in Pithapuram, Kakinada district, dedicated to Goddess Puruhutika Devi, consort of Lord Shiva."
+    "blurb": "One of the 18 Maha Shakti Peethas located within the Kukkuteswara Swamy Temple complex in Pithapuram, Kakinada district, dedicated to Goddess Puruhutika Devi, consort of Lord Shiva.",
+    "photo": "assets/photos/puruhutika-devi-shakti-peetham.jpg",
+    "photoCredit": "youtube.com"
   },
   "nagarjuna-sagar-dam": {
-    "coords": [79.79511, 16.40044],
+    "coords": [
+      79.79511,
+      16.40044
+    ],
     "precision": "exact",
     "blurb": "One of the largest masonry dams in the world across the Krishna River in Palnadu district, Andhra Pradesh, creating a large reservoir for irrigation and hydroelectric power."
   },
   "havelock-bridge": {
-    "coords": [81.7558, 17.0074],
+    "coords": [
+      81.7558,
+      17.0074
+    ],
     "precision": "exact",
     "blurb": "Also known as the Old Godavari Bridge, a historic stone railway bridge across the Godavari River in Rajahmundry, built in 1897 and now decommissioned.",
-    "precision": "exact"
+    "photo": "assets/photos/havelock-bridge.jpg",
+    "photoCredit": "tripadvisor.be"
   },
   "sunkarametta": {
     "photo": "assets/photos/sunkarametta.jpg",
@@ -177,58 +244,82 @@
     "precision": "exact"
   },
   "girigram-darshini": {
-    "coords": [82.9238966, 18.3214076],
+    "coords": [
+      82.9238966,
+      18.3214076
+    ],
     "precision": "exact",
     "blurb": "An eco-tourism project near Araku Valley showcasing tribal culture and lifestyle of the Konda Dora and Bagatha tribes, located in Pedalabudu village.",
-    "precision": "exact"
-  },
-  "jindhagada": {
-    "coords": [82.722942, 18.228235],
-    "precision": "exact",
-    "photo": "assets/photos/jindhagada.jpg",
-    "blurb": "The highest peak in the Eastern Ghats at 1,690 meters, located in Araku Valley, also known as Arma Konda or Sitamma Konda.",
-    "precision": "exact"
+    "photo": "assets/photos/girigram-darshini.jpg",
+    "photoCredit": "arakutourismart.com"
   },
   "matsyagundam": {
-    "coords": [82.624379, 18.1654198],
+    "coords": [
+      82.624379,
+      18.1654198
+    ],
     "precision": "exact",
     "blurb": "A perennial hill stream near Paderu known as the fish pool, home to a centuries-old Shiva temple where fish are believed to be protected by Lord Shiva.",
-    "precision": "exact"
+    "photo": "assets/photos/matsyagundam.jpg",
+    "photoCredit": "tripxl.com"
   },
   "tyda-nature-camp": {
-    "coords": [83.0393652, 18.2136106],
+    "coords": [
+      83.0393652,
+      18.2136106
+    ],
     "precision": "exact",
     "blurb": "An eco-tourism destination between Vizag and Araku in the Eastern Ghats, offering bird watching, trekking, rock climbing, and bow & arrow shooting.",
-    "precision": "exact"
+    "photo": "assets/photos/tyda-nature-camp.jpg",
+    "photoCredit": "seawatersports.com"
   },
   "appanapalli-bala-balaji-temple": {
-    "coords": [81.92318, 16.5306051],
+    "coords": [
+      81.92318,
+      16.5306051
+    ],
     "precision": "exact",
     "blurb": "A Hindu temple dedicated to Lord Venkateswara as Bala Balaji located in Appanapalli, Dr. B.R. Ambedkar Konaseema district, Andhra Pradesh, known as the 'Second Tirupati' of Konaseema.",
-    "precision": "exact"
+    "photo": "assets/photos/appanapalli-bala-balaji-temple.jpg",
+    "photoCredit": "facebook.com"
   },
   "markandeya-swamy-temple": {
-    "coords": [81.7665, 17.0025],
+    "coords": [
+      81.7665,
+      17.0025
+    ],
     "precision": "exact",
     "blurb": "An ancient Shiva temple in Rajahmundry, East Godavari district, originally a mosque, rebuilt in 1818 as a Hindu temple dedicated to Lord Shiva as Markandeyeswara.",
-    "precision": "exact"
+    "photo": "assets/photos/markandeya-swamy-temple.jpg",
+    "photoCredit": "tripadvisor.com.br"
   },
   "cole-centennial-church": {
-    "coords": [78.44634, 15.61024],
+    "coords": [
+      78.44634,
+      15.61024
+    ],
     "precision": "exact",
     "blurb": "An old church in Kurnool district, Andhra Pradesh, reflecting the colonial era Christian heritage of the region.",
-    "precision": "exact"
+    "photo": "assets/photos/cole-centennial-church.webp",
+    "photoCredit": "dreamstime.com"
   },
   "ketavaram-caves": {
-    "coords": [78.44238, 15.61387],
+    "coords": [
+      78.44238,
+      15.61387
+    ],
     "precision": "exact",
     "blurb": "Prehistoric rock paintings and caves located in Kurnool district, Andhra Pradesh, showing ancient human habitation and rock art.",
-    "precision": "exact"
+    "photo": "assets/photos/ketavaram-caves.webp",
+    "photoCredit": "travellerkaka.com"
   },
   "kondareddy-buruju": {
     "name": "Konda Reddy Fort",
     "nameTe": "కొండారెడ్డి బురుజు",
-    "coords": [78.0488642, 15.83377],
+    "coords": [
+      78.0488642,
+      15.83377
+    ],
     "precision": "exact",
     "photo": "assets/photos/konda-reddy-fort.jpg",
     "photoCredit": "Nehareddy17, CC0",
@@ -236,203 +327,1023 @@
   },
   "adoni-fort": {
     "nameTe": "ఆదోని కోట",
-    "coords": [77.2772899, 15.6473309],
+    "coords": [
+      77.2772899,
+      15.6473309
+    ],
     "precision": "exact",
     "blurb": "Adoni Fort is a historic hilltop fort in Adoni, Kurnool district, Andhra Pradesh. Built in the 16th century, it features massive stone walls and gates and was an important stronghold in the region."
   },
   "mahaveer-swamy-temple": {
-    "coords": [78.45104, 15.61637],
+    "coords": [
+      78.45104,
+      15.61637
+    ],
     "precision": "exact",
     "blurb": "A Jain temple dedicated to Lord Mahaveer Swamy located in Kurnool district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/mahaveer-swamy-temple.jpg",
+    "photoCredit": "myadhyatm.com"
   },
   "garuda-nandi": {
-    "coords": [78.43705, 15.37396],
+    "coords": [
+      78.43705,
+      15.37396
+    ],
     "precision": "exact",
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Garuda Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/garuda-nandi.jpg",
+    "photoCredit": "youtube.com"
   },
   "ista-kameswari-temple": {
-    "coords": [78.43309, 15.37759],
+    "coords": [
+      78.43309,
+      15.37759
+    ],
     "precision": "exact",
     "blurb": "An ancient temple dedicated to Goddess Ista Kameswari located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/ista-kameswari-temple.jpg",
+    "photoCredit": "tripadvisor.in"
   },
   "krishna-nandi": {
-    "coords": [78.43762, 15.36743],
+    "coords": [
+      78.43762,
+      15.36743
+    ],
     "precision": "exact",
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Krishna Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/krishna-nandi.jpg",
+    "photoCredit": "youtube.com"
   },
   "naga-nandi": {
-    "coords": [78.44175, 15.38009],
+    "coords": [
+      78.44175,
+      15.38009
+    ],
     "precision": "exact",
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Naga Nandi (Snake Nandi), located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/naga-nandi.jpg",
+    "photoCredit": "youtube.com"
   },
   "paladhara-panchadhara": {
-    "coords": [78.42828, 15.37241],
+    "coords": [
+      78.42828,
+      15.37241
+    ],
     "precision": "exact",
     "blurb": "A sacred site near Srisailam in Nandyal district where two streams - Paladhara and Panchadhara - flow, associated with Sage Agastya's penance.",
-    "precision": "exact"
+    "photo": "assets/photos/paladhara-panchadhara.jpg",
+    "photoCredit": "youtube.com"
   },
   "prathama-nandi": {
-    "coords": [78.44556, 15.36855],
+    "coords": [
+      78.44556,
+      15.36855
+    ],
     "precision": "exact",
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Prathama Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/prathama-nandi.jpg",
+    "photoCredit": "youtube.com"
   },
   "patalaganga-ropeway": {
-    "coords": [78.43413, 15.38483],
+    "coords": [
+      78.43413,
+      15.38483
+    ],
     "precision": "exact",
     "blurb": "A ropeway at Patalaganga, a sacred site near Srisailam in Nandyal district where pilgrims bathe in the holy waters before visiting the temple.",
-    "precision": "exact"
+    "photo": "assets/photos/patalaganga-ropeway.jpg",
+    "photoCredit": "youtube.com"
   },
   "sakshi-ganapathi-temple": {
-    "coords": [78.43132, 15.36293],
+    "coords": [
+      78.43132,
+      15.36293
+    ],
     "precision": "exact",
     "blurb": "An ancient Ganesha temple near Srisailam in Nandyal district, believed to be the witness (Sakshi) to Lord Shiva's marriage with Goddess Parvati.",
-    "precision": "exact"
+    "photo": "assets/photos/sakshi-ganapathi-temple.webp",
+    "photoCredit": "yatrigo.com"
   },
   "shiva-nandi": {
-    "coords": [78.44983, 15.37863],
+    "coords": [
+      78.44983,
+      15.37863
+    ],
     "precision": "exact",
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Shiva Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/shiva-nandi.jpg",
+    "photoCredit": "youtube.com"
   },
   "soma-nandi": {
-    "coords": [78.42338, 15.3796],
+    "coords": [
+      78.42338,
+      15.3796
+    ],
     "precision": "exact",
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Soma Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/soma-nandi.jpg",
+    "photoCredit": "hindugallery.com"
   },
   "vinayaka-nandi": {
-    "coords": [78.44381, 15.3595],
+    "coords": [
+      78.44381,
+      15.3595
+    ],
     "precision": "exact",
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Vinayaka Nandi (Ganesha), located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/vinayaka-nandi.jpg",
+    "photoCredit": "hindugallery.com"
   },
   "punnami-ghat": {
-    "coords": [80.27765, 16.73476],
+    "coords": [
+      80.27765,
+      16.73476
+    ],
     "precision": "exact",
     "blurb": "A sacred ghat on the banks of the Krishna River in NTR district (Vijayawada), where devotees take holy dips during Purnami (full moon) days.",
-    "precision": "exact"
-  },
-  "nagarjuna-sagar-dam": {
-    "coords": [79.79511, 16.40044],
-    "precision": "exact",
-    "blurb": "One of the largest masonry dams in the world across the Krishna River in Palnadu district, Andhra Pradesh, creating a large reservoir for irrigation and hydroelectric power.",
-    "precision": "exact"
+    "photo": "assets/photos/punnami-ghat.webp",
+    "photoCredit": "thehansindia.com"
   },
   "kaasi-visweswara-temple": {
-    "coords": [83.60127, 18.86199],
+    "coords": [
+      83.60127,
+      18.86199
+    ],
     "precision": "exact",
     "blurb": "An ancient Shiva temple in Parvathipuram Manyam district, Andhra Pradesh, dedicated to Lord Shiva as Kaasi Visweswara.",
-    "precision": "exact"
+    "photo": "assets/photos/kaasi-visweswara-temple.jpg",
+    "photoCredit": "youtube.com"
   },
   "moganali-waterfalls": {
-    "coords": [83.59731, 18.86562],
+    "coords": [
+      83.59731,
+      18.86562
+    ],
     "precision": "exact",
     "blurb": "A scenic waterfall located in Parvathipuram Manyam district, Andhra Pradesh, amidst lush green forests.",
-    "precision": "exact"
+    "photo": "assets/photos/moganali-waterfalls.jpg",
+    "photoCredit": "youtube.com"
   },
   "thotapalli-venkateswara-temple": {
-    "coords": [83.60184, 18.85546],
+    "coords": [
+      83.60184,
+      18.85546
+    ],
     "precision": "exact",
     "blurb": "An ancient Lord Venkateswara temple located in Thotapalli, Parvathipuram Manyam district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/thotapalli-venkateswara-temple.jpg",
+    "photoCredit": "instagram.com"
   },
   "japali-theertham": {
-    "coords": [79.79448, 13.79571],
+    "coords": [
+      79.79448,
+      13.79571
+    ],
     "precision": "exact",
     "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank.",
-    "precision": "exact"
+    "photo": "assets/photos/japali-theertham.webp",
+    "photoCredit": "tirupatihelps.com"
   },
   "seshachalam-biosphere-reserve": {
-    "coords": [79.79052, 13.79934],
+    "coords": [
+      79.79052,
+      13.79934
+    ],
     "precision": "exact",
     "blurb": "A biosphere reserve in the Eastern Ghats of Andhra Pradesh, covering parts of Chittoor and Kadapa districts, known for its rich biodiversity and the endangered Slender Loris.",
-    "precision": "exact"
+    "photo": "assets/photos/seshachalam-biosphere-reserve.webp",
+    "photoCredit": "vajiramandravi.com"
   },
   "sri-kriva-manikya-swamy-temple": {
-    "coords": [79.79505, 13.78918],
+    "coords": [
+      79.79505,
+      13.78918
+    ],
     "precision": "exact",
     "blurb": "A Hindu temple dedicated to Lord Shiva located in Tirupati district, Andhra Pradesh.",
-    "precision": "exact"
+    "photo": "assets/photos/sri-kriva-manikya-swamy-temple.png",
+    "photoCredit": "tirupatitirumalainfo.com"
   },
   "bheemili-beach": {
-    "coords": [83.31581, 17.84417],
+    "coords": [
+      83.31581,
+      17.84417
+    ],
     "precision": "exact",
-    "blurb": "A scenic beach near Visakhapatnam in Andhra Pradesh, known for its golden sand and historical Dutch cemetery nearby.",
-    "precision": "exact"
+    "blurb": "A scenic beach near Visakhapatnam in Andhra Pradesh, known for its golden sand and historical Dutch cemetery nearby."
   },
   "pydithalli-ammavaru-temple": {
-    "coords": [83.4081, 18.37872],
+    "coords": [
+      83.4081,
+      18.37872
+    ],
     "precision": "exact",
     "blurb": "A famous temple dedicated to Goddess Pydithalli Ammavaru in Vizianagaram city, Andhra Pradesh, known for its annual idol procession during Vijayadashami.",
-    "precision": "exact"
+    "photo": "assets/photos/pydithalli-ammavaru-temple.webp",
+    "photoCredit": "telugu.news18.com"
   },
   "valandhar-revu": {
-    "coords": [81.58773, 16.51136],
+    "coords": [
+      81.58773,
+      16.51136
+    ],
     "precision": "exact",
     "blurb": "A Godavari river backwater point near Narasapuram in West Godavari district, Andhra Pradesh, popular for its scenic views.",
-    "precision": "exact"
+    "photo": "assets/photos/valandhar-revu.jpg",
+    "photoCredit": "youtube.com"
   },
   "brahmamgari-matam": {
     "blurb": "A temple dedicated to Brahmamgari, a 17th century saint and prophet from YSR Kadapa district, Andhra Pradesh, known for his prophetic writings (Kalagnanam).",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/brahmamgari-matam.jpg",
+    "photoCredit": "youtube.com"
   },
   "devuni-kadapa": {
     "blurb": "A historic temple town in YSR Kadapa district, Andhra Pradesh, famous for the Sri Lakshmi Venkateswara Swamy Temple, considered the threshold (Devuni Kadapa) to Tirumala.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/devuni-kadapa.jpg",
+    "photoCredit": "famousindiantouristplaces.blogspot.com"
   },
   "gandi": {
     "blurb": "A village in YSR Kadapa district, Andhra Pradesh, known for its historical and cultural significance in the Rayalaseema region.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/gandi.jpg",
+    "photoCredit": "timesofindia.indiatimes.com"
   },
   "papikondalu": {
-    "coords": [80.7671, 15.8817],
+    "coords": [
+      80.7671,
+      15.8817
+    ],
     "precision": "exact",
-    "blurb": "A scenic hill range along the Godavari River in East Godavari and Alluri Sitharama Raju districts, Andhra Pradesh, famous for boat cruises through the Papi Hills gorge."
+    "blurb": "A scenic hill range along the Godavari River in East Godavari and Alluri Sitharama Raju districts, Andhra Pradesh, famous for boat cruises through the Papi Hills gorge.",
+    "photo": "assets/photos/papikondalu.webp",
+    "photoCredit": "andhrajyothy.com"
   },
   "kapila-theertham": {
-    "coords": [79.42083, 13.65639],
+    "coords": [
+      79.42083,
+      13.65639
+    ],
     "precision": "exact",
-    "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank.",
-    "precision": "exact"
+    "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank."
   },
   "tiruchanur-padmavathi-temple": {
-    "coords": [79.450111, 13.607806],
+    "coords": [
+      79.450111,
+      13.607806
+    ],
     "precision": "exact",
-    "blurb": "A Hindu temple dedicated to Goddess Padmavathi (Alamelu Manga), consort of Lord Venkateswara, located in Tiruchanur near Tirupati, Andhra Pradesh, about 5 km from Tirupati city.",
-    "precision": "exact"
+    "blurb": "A Hindu temple dedicated to Goddess Padmavathi (Alamelu Manga), consort of Lord Venkateswara, located in Tiruchanur near Tirupati, Andhra Pradesh, about 5 km from Tirupati city."
   },
   "surya-nandi": {
     "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Surya Nandi, located in Nandyal district, Andhra Pradesh.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/surya-nandi.jpg",
+    "photoCredit": "youtube.com"
   },
   "itda-park": {
     "blurb": "An ITDA Park located in Parvathipuram Manyam district, Andhra Pradesh, serving as a recreational park developed by the Integrated Tribal Development Agency.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/itda-park.jpg",
+    "photoCredit": "youtube.com"
   },
   "nimmalakunta": {
     "blurb": "A village in Sri Sathya Sai district, Andhra Pradesh, known for its rural charm and cultural significance in the Rayalaseema region.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/nimmalakunta.jpg",
+    "photoCredit": "nimmalakuntaleatherpuppetrycraft.com"
   },
   "timmamma-marrimanu": {
     "blurb": "One of the oldest and largest banyan trees in the world, located in Sri Sathya Sai district, Andhra Pradesh, covering several acres with its expansive canopy.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/timmamma-marrimanu.jpg",
+    "photoCredit": "thehansindia.com"
   },
   "sadasiva-kona-waterfalls": {
     "blurb": "A sacred waterfall and temple dedicated to Lord Shiva located in Chittoor district, Andhra Pradesh, about 45 km from Tirupati.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/sadasiva-kona-waterfalls.jpg",
+    "photoCredit": "youtube.com"
   },
   "ramatheertham": {
     "blurb": "An ancient Rama temple located in Vizianagaram district, Andhra Pradesh, known for its historical and religious significance.",
-    "precision": "exact"
+    "precision": "exact",
+    "photo": "assets/photos/ramatheertham.webp",
+    "photoCredit": "ourtemples.info"
   },
   "mavullamma-temple": {
     "blurb": "A Hindu temple dedicated to Goddess Mavullamma (Goddess Shakti) located in Bhimavaram, West Godavari district, Andhra Pradesh.",
+    "precision": "exact",
+    "photo": "assets/photos/mavullamma-temple.jpg",
+    "photoCredit": "andhrajyothy.com"
+  },
+  "kangundi": {
+    "photo": "assets/photos/kangundi.jpg",
+    "photoCredit": "telugu.news18.com"
+  },
+  "pattiseema": {
+    "photo": "assets/photos/pattiseema.jpg",
+    "photoCredit": "telugu.abplive.com"
+  },
+  "talupulamma-lova-temple": {
+    "photo": "assets/photos/talupulamma-lova-temple.jpg",
+    "photoCredit": "telugu.samayam.com"
+  },
+  "bandar-fort": {
+    "photo": "assets/photos/bandar-fort.webp",
+    "photoCredit": "thehansindia.com"
+  },
+  "dutch-cemetery": {
+    "photo": "assets/photos/dutch-cemetery.jpg",
+    "photoCredit": "alamy.com"
+  },
+  "pedana": {
+    "photo": "assets/photos/pedana.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "cumbum-tank": {
+    "photo": "assets/photos/cumbum-tank.jpg",
+    "photoCredit": "thehindu.com"
+  },
+  "markapuram": {
+    "photo": "assets/photos/markapuram.jpg",
+    "photoCredit": "andhrajyothy.com"
+  },
+  "veligonda-project": {
+    "photo": "assets/photos/veligonda-project.jpg",
+    "photoCredit": "telugu.samayam.com"
+  },
+  "billa-surgam-caves": {
+    "photo": "assets/photos/billa-surgam-caves.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "nandavaram-chowdeswari-devi-temple": {
+    "photo": "assets/photos/nandavaram-chowdeswari-devi-temple.jpg",
+    "photoCredit": "temples.bio"
+  },
+  "bapu-museum": {
+    "photo": "assets/photos/bapu-museum.webp",
+    "photoCredit": "eindiatourism.in"
+  },
+  "mogalarajapuram-caves": {
+    "photo": "assets/photos/mogalarajapuram-caves.jpg",
+    "photoCredit": "indiavideo.org"
+  },
+  "adali-view-point": {
+    "photo": "assets/photos/adali-view-point.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "sambara-polamamba-temple": {
+    "photo": "assets/photos/sambara-polamamba-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "thonam-waterfalls": {
+    "photo": "assets/photos/thonam-waterfalls.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "gudisa-hill-station": {
+    "photo": "assets/photos/gudisa-hill-station.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "gundamala-backwaters": {
+    "photo": "assets/photos/gundamala-backwaters.jpg",
+    "photoCredit": "roughguides.com"
+  },
+  "sri-ranganathaswamy-temple": {
+    "photo": "assets/photos/sri-ranganathaswamy-temple.jpg",
+    "photoCredit": "tripadvisor.com.br"
+  },
+  "budithi-brassware": {
+    "photo": "assets/photos/budithi-brassware.jpg",
+    "photoCredit": "dsource.in"
+  },
+  "mamandur-forest-treks": {
+    "photo": "assets/photos/mamandur-forest-treks.webp",
+    "photoCredit": "deccanchronicle.com"
+  },
+  "narsapur-crochet-cluster": {
+    "photo": "assets/photos/narsapur-crochet-cluster.webp",
+    "photoCredit": "dir.indiamart.com"
+  },
+  "narsapur-lighthouse": {
+    "photo": "assets/photos/narsapur-lighthouse.jpg",
+    "photoCredit": "sea-seek.com"
+  },
+  "gayatri-waterfalls": {
+    "photo": "assets/photos/gayatri-waterfalls.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "jainath-temple": {
+    "photo": "assets/photos/jainath-temple.png",
+    "photoCredit": "adequatetravel.com"
+  },
+  "kuntala-waterfalls": {
+    "photo": "assets/photos/kuntala-waterfalls.jpg",
+    "photoCredit": "in.pinterest.com"
+  },
+  "nagoba-temple-and-jatara-keslapur": {
+    "photo": "assets/photos/nagoba-temple-and-jatara-keslapur.jpg",
+    "photoCredit": "telanganatoday.com"
+  },
+  "pochera-waterfalls": {
+    "photo": "assets/photos/pochera-waterfalls.jpg",
+    "photoCredit": "nirmalcity.com"
+  },
+  "parnashala": {
+    "photo": "assets/photos/parnashala.webp",
+    "photoCredit": "bhadrachalamtourism.org"
+  },
+  "nava-bharat-temple": {
+    "photo": "assets/photos/nava-bharat-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "pedhamma-temple": {
+    "photo": "assets/photos/pedhamma-temple.webp",
+    "photoCredit": "bhadrachalamtourism.org"
+  },
+  "bhadrakali-lake": {
+    "photo": "assets/photos/bhadrakali-lake.jpg",
+    "photoCredit": "thehansindia.com"
+  },
+  "kakatiya-musical-garden": {
+    "photo": "assets/photos/kakatiya-musical-garden.jpg",
+    "photoCredit": "tripadvisor.in"
+  },
+  "mettugutta-temple": {
+    "photo": "assets/photos/mettugutta-temple.jpg",
+    "photoCredit": "andhrajyothy.com"
+  },
+  "kotilingala-archaeological-site": {
+    "photo": "assets/photos/kotilingala-archaeological-site.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "jeedikal-sri-ramachandra-swamy-temple": {
+    "photo": "assets/photos/jeedikal-sri-ramachandra-swamy-temple.jpg",
+    "photoCredit": "deccanchronicle.com"
+  },
+  "pembarthi-metal-crafts-village": {
+    "photo": "assets/photos/pembarthi-metal-crafts-village.webp",
+    "photoCredit": "travellerkaka.com"
+  },
+  "bammera-pothana-memorial": {
+    "photo": "assets/photos/bammera-pothana-memorial.jpg",
+    "photoCredit": "telugu.abplive.com"
+  },
+  "kaleshwara-mukteshwara-swamy-temple": {
+    "photo": "assets/photos/kaleshwara-mukteshwara-swamy-temple.webp",
+    "photoCredit": "myindianproducts.com"
+  },
+  "kaleshwaram-godavari-pranahita-confluence": {
+    "photo": "assets/photos/kaleshwaram-godavari-pranahita-confluence.webp",
+    "photoCredit": "deccanchronicle.com"
+  },
+  "nainpaka-temple": {
+    "photo": "assets/photos/nainpaka-temple.webp",
+    "photoCredit": "xploreall.com"
+  },
+  "pandavula-gutta-rock-art-site": {
+    "photo": "assets/photos/pandavula-gutta-rock-art-site.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "jurala-dam": {
+    "photo": "assets/photos/jurala-dam.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "rajoli-dam": {
+    "photo": "assets/photos/rajoli-dam.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "thummilla-lift-irrigation-project": {
+    "photo": "assets/photos/thummilla-lift-irrigation-project.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "domakonda-fort": {
+    "photo": "assets/photos/domakonda-fort.jpg",
+    "photoCredit": "tripadvisor.com"
+  },
+  "pocharam-reservoir-and-dam": {
+    "photo": "assets/photos/pocharam-reservoir-and-dam.jpg",
+    "photoCredit": "shutterstock.com"
+  },
+  "ayyappa-swamy-temple-bichkunda": {
+    "photo": "assets/photos/ayyappa-swamy-temple-bichkunda.webp",
+    "photoCredit": "holaciti.com"
+  },
+  "bugga-ramalingeswara-temple-maddikunta": {
+    "photo": "assets/photos/bugga-ramalingeswara-temple-maddikunta.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "jaksani-naganna-bavi-stepwell-lingampet": {
+    "photo": "assets/photos/jaksani-naganna-bavi-stepwell-lingampet.jpg",
+    "photoCredit": "cityvillagenews.com"
+  },
+  "kalabhairava-swamy-temple-isannapally": {
+    "photo": "assets/photos/kalabhairava-swamy-temple-isannapally.webp",
+    "photoCredit": "xploreall.com"
+  },
+  "koulas-fort": {
+    "photo": "assets/photos/koulas-fort.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "koulas-nala-project": {
+    "photo": "assets/photos/koulas-nala-project.jpg",
+    "photoCredit": "thehansindia.com"
+  },
+  "kowlas-yellamma-temple-jukkal": {
+    "photo": "assets/photos/kowlas-yellamma-temple-jukkal.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "lakshmi-narasimha-swamy-temple-chukkapur": {
+    "photo": "assets/photos/lakshmi-narasimha-swamy-temple-chukkapur.jpg",
+    "photoCredit": "srinarasimhakutumbam.org"
+  },
+  "mirzapur-hanuman-temple": {
+    "photo": "assets/photos/mirzapur-hanuman-temple.webp",
+    "photoCredit": "xploreall.com"
+  },
+  "raja-rajeshwara-swamy-temple-banda-rameshwarpalle": {
+    "photo": "assets/photos/raja-rajeshwara-swamy-temple-banda-rameshwarpalle.jpg",
+    "photoCredit": "famoustelanganatemples.blogspot.com"
+  },
+  "sai-baba-temple-nemli": {
+    "photo": "assets/photos/sai-baba-temple-nemli.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "santhana-venugopala-swamy-temple-chinoor": {
+    "photo": "assets/photos/santhana-venugopala-swamy-temple-chinoor.webp",
+    "photoCredit": "xploreall.com"
+  },
+  "siddharameshwara-swamy-temple-bhiknoor": {
+    "photo": "assets/photos/siddharameshwara-swamy-temple-bhiknoor.jpg",
+    "photoCredit": "hindupad.com"
+  },
+  "somalingeswara-swamy-temple-durki": {
+    "photo": "assets/photos/somalingeswara-swamy-temple-durki.webp",
+    "photoCredit": "holaciti.com"
+  },
+  "tirumala-venkateswara-swamy-temple-thimmapur": {
+    "photo": "assets/photos/tirumala-venkateswara-swamy-temple-thimmapur.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "trilinga-rameshwara-temple-tandur": {
+    "photo": "assets/photos/trilinga-rameshwara-temple-tandur.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "rajiv-gandhi-deer-park": {
+    "photo": "assets/photos/rajiv-gandhi-deer-park.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "ujwala-park": {
+    "photo": "assets/photos/ujwala-park.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "jamalapuram-venkateswara-temple": {
+    "photo": "assets/photos/jamalapuram-venkateswara-temple.webp",
+    "photoCredit": "tourtravelworld.com"
+  },
+  "kusumanchi-shiva-temple": {
+    "photo": "assets/photos/kusumanchi-shiva-temple.jpg",
+    "photoCredit": "sakshi.com"
+  },
+  "lakaram-lake": {
+    "photo": "assets/photos/lakaram-lake.jpg",
+    "photoCredit": "telanganatoday.com"
+  },
+  "palair-lake": {
+    "photo": "assets/photos/palair-lake.jpg",
+    "photoCredit": "tripadvisor.com"
+  },
+  "wyra-lake": {
+    "photo": "assets/photos/wyra-lake.jpg",
+    "photoCredit": "ntvtelugu.com"
+  },
+  "puligundala-eco-tourism-project": {
+    "photo": "assets/photos/puligundala-eco-tourism-project.jpg",
+    "photoCredit": "eenadu.net"
+  },
+  "gangapur-balaji-temple": {
+    "photo": "assets/photos/gangapur-balaji-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "jodeghat": {
+    "photo": "assets/photos/jodeghat.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "kadamba-forest-reserve": {
+    "photo": "assets/photos/kadamba-forest-reserve.jpg",
+    "photoCredit": "newindianexpress.com"
+  },
+  "kerameri-ghats": {
+    "photo": "assets/photos/kerameri-ghats.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "komaram-bheem-irrigation-project": {
+    "photo": "assets/photos/komaram-bheem-irrigation-project.webp",
+    "photoCredit": "deccanchronicle.com"
+  },
+  "mitta-saptagundala-waterfalls": {
+    "photo": "assets/photos/mitta-saptagundala-waterfalls.jpg",
+    "photoCredit": "treebo.com"
+  },
+  "palarapu-guttalu-vulture-reserve": {
+    "photo": "assets/photos/palarapu-guttalu-vulture-reserve.jpg",
+    "photoCredit": "hyderabadmail.com"
+  },
+  "shiva-mallanna-temple-easgaon": {
+    "photo": "assets/photos/shiva-mallanna-temple-easgaon.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "shivakeshava-temple-wankidi": {
+    "photo": "assets/photos/shivakeshava-temple-wankidi.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "trishul-pahad-kagaznagar": {
+    "photo": "assets/photos/trishul-pahad-kagaznagar.jpg",
+    "photoCredit": "Google Maps",
+    "coords": [
+      79.473815,
+      19.3619319
+    ],
     "precision": "exact"
+  },
+  "vattivagu-project": {
+    "photo": "assets/photos/vattivagu-project.jpg",
+    "photoCredit": "andhrajyothy.com"
+  },
+  "bheemuni-paadam-waterfalls": {
+    "photo": "assets/photos/bheemuni-paadam-waterfalls.webp",
+    "photoCredit": "travellerkaka.com"
+  },
+  "kuravi-veerabhadra-swamy-temple": {
+    "photo": "assets/photos/kuravi-veerabhadra-swamy-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "koilkonda-fort": {
+    "photo": "assets/photos/koilkonda-fort.jpg",
+    "photoCredit": "trawell.in"
+  },
+  "manyamkonda-sri-venkateswara-temple": {
+    "photo": "assets/photos/manyamkonda-sri-venkateswara-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "megalithic-burial-sites": {
+    "photo": "assets/photos/megalithic-burial-sites.jpg",
+    "photoCredit": "civilsdaily.com"
+  },
+  "pedda-cheruvu": {
+    "photo": "assets/photos/pedda-cheruvu.jpg",
+    "photoCredit": "deccanchronicle.com"
+  },
+  "pillalamarri-banyan-tree": {
+    "photo": "assets/photos/pillalamarri-banyan-tree.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "mayuri-haritha-vanam-eco-park": {
+    "photo": "assets/photos/mayuri-haritha-vanam-eco-park.jpg",
+    "photoCredit": "picxy.com"
+  },
+  "gudem-gutta-satyanarayana-swamy-temple": {
+    "photo": "assets/photos/gudem-gutta-satyanarayana-swamy-temple.jpg",
+    "photoCredit": "bharatbz.com"
+  },
+  "shivaram-wildlife-sanctuary-shared-with-peddapalli": {
+    "photo": "assets/photos/shivaram-wildlife-sanctuary-shared-with-peddapalli.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "kawal-tiger-reserve-jannaram-gateway": {
+    "photo": "assets/photos/kawal-tiger-reserve-jannaram-gateway.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "edupayala-temple": {
+    "photo": "assets/photos/edupayala-temple.jpg",
+    "photoCredit": "hindupad.com"
+  },
+  "komtoor-old-mosque": {
+    "photo": "assets/photos/komtoor-old-mosque.jpg",
+    "photoCredit": "Google Maps",
+    "coords": [
+      78.309912,
+      18.0237888
+    ],
+    "precision": "exact"
+  },
+  "kuchadri-venkateswara-swamy-temple": {
+    "photo": "assets/photos/kuchadri-venkateswara-swamy-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "medak-fort": {
+    "photo": "assets/photos/medak-fort.webp",
+    "photoCredit": "myweekendtrips.com"
+  },
+  "sri-chamundeshwari-devi-temple": {
+    "photo": "assets/photos/sri-chamundeshwari-devi-temple.jpg",
+    "photoCredit": "medak.telangana.gov.in"
+  },
+  "narsapur-urban-forest": {
+    "photo": "assets/photos/narsapur-urban-forest.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "shamirpet-deer-park": {
+    "photo": "assets/photos/shamirpet-deer-park.webp",
+    "photoCredit": "indianholiday.com"
+  },
+  "mallur-hemachala-lakshmi-narasimha-swamy-temple": {
+    "photo": "assets/photos/mallur-hemachala-lakshmi-narasimha-swamy-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "medaram-sammakka-saralamma-jatara-site": {
+    "photo": "assets/photos/medaram-sammakka-saralamma-jatara-site.webp",
+    "photoCredit": "bizzbuzz.news"
+  },
+  "tadvai-forest-huts": {
+    "photo": "assets/photos/tadvai-forest-huts.jpg",
+    "photoCredit": "medaramjathara.com"
+  },
+  "jetprole-jatprole-temple-site": {
+    "photo": "assets/photos/jetprole-jatprole-temple-site.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "somasila-temple-and-krishna-backwaters": {
+    "photo": "assets/photos/somasila-temple-and-krishna-backwaters.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "uma-maheshwaram-temple": {
+    "photo": "assets/photos/uma-maheshwaram-temple.jpg",
+    "photoCredit": "holyshrines.in"
+  },
+  "amrabad-tiger-reserve": {
+    "photo": "assets/photos/amrabad-tiger-reserve.webp",
+    "photoCredit": "andhrajyothy.com"
+  },
+  "farahabad-viewpoint": {
+    "photo": "assets/photos/farahabad-viewpoint.jpg",
+    "photoCredit": "exploretelangana.com"
+  },
+  "mannanur": {
+    "photo": "assets/photos/mannanur.jpg",
+    "photoCredit": "hyderabadmail.com"
+  },
+  "nagarkurnool-tank-bund": {
+    "photo": "assets/photos/nagarkurnool-tank-bund.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "saleshwaram": {
+    "photo": "assets/photos/saleshwaram.jpg",
+    "photoCredit": "telanganatoday.com"
+  },
+  "nandikonda": {
+    "photo": "assets/photos/nandikonda.webp",
+    "photoCredit": "dreamstime.com"
+  },
+  "panagal-district-museum": {
+    "photo": "assets/photos/panagal-district-museum.jpg",
+    "photoCredit": "facebook.com"
+  },
+  "chervugattu-shivalayam": {
+    "photo": "assets/photos/chervugattu-shivalayam.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "gudeballore-sri-swayambhu-lakshmi-venkateswara-swamy-temple": {
+    "photo": "assets/photos/gudeballore-sri-swayambhu-lakshmi-venkateswara-swamy-temple.webp",
+    "photoCredit": "ourtemples.info"
+  },
+  "krishna-village-sri-ksheera-lingeswara-temple": {
+    "photo": "assets/photos/krishna-village-sri-ksheera-lingeswara-temple.jpg",
+    "photoCredit": "famoustemplesofindia.com"
+  },
+  "krishna-bhima-confluence-and-sri-viranjaneya-swamy-temple-tangidi": {
+    "photo": "assets/photos/krishna-bhima-confluence-and-sri-viranjaneya-swamy-temple-tangidi.jpg",
+    "photoCredit": "telugu.samayam.com"
+  },
+  "sri-kshetra-vallabhapuram-pasupula": {
+    "photo": "assets/photos/sri-kshetra-vallabhapuram-pasupula.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "sri-padamati-anjaneya-swamy-temple-makthal": {
+    "photo": "assets/photos/sri-padamati-anjaneya-swamy-temple-makthal.jpg",
+    "photoCredit": "facebook.com"
+  },
+  "kadem-reservoir": {
+    "photo": "assets/photos/kadem-reservoir.jpg",
+    "photoCredit": "ntnews.com"
+  },
+  "ali-sagar": {
+    "photo": "assets/photos/ali-sagar.jpg",
+    "photoCredit": "tripadvisor.in"
+  },
+  "ashok-sagar": {
+    "photo": "assets/photos/ashok-sagar.jpg",
+    "photoCredit": "researchgate.net"
+  },
+  "mallaram-forest": {
+    "photo": "assets/photos/mallaram-forest.webp",
+    "photoCredit": "wanderboat.ai"
+  },
+  "raghunatha-temple": {
+    "photo": "assets/photos/raghunatha-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "siddulagutta-temple-armoor": {
+    "photo": "assets/photos/siddulagutta-temple-armoor.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "dhulikatta-buddhist-stupa": {
+    "photo": "assets/photos/dhulikatta-buddhist-stupa.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "peddabonkuru-archaeological-site": {
+    "photo": "assets/photos/peddabonkuru-archaeological-site.jpg",
+    "photoCredit": "telanganafirst.in",
+    "coords": [
+      79.3691177,
+      18.5662065
+    ],
+    "precision": "exact"
+  },
+  "sabitham-waterfalls": {
+    "photo": "assets/photos/sabitham-waterfalls.jpg",
+    "photoCredit": "ap7am.com"
+  },
+  "nampally-gutta-lakshmi-narasimha-swamy-temple": {
+    "photo": "assets/photos/nampally-gutta-lakshmi-narasimha-swamy-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "singa-samudram-cheruvu": {
+    "photo": "assets/photos/singa-samudram-cheruvu.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "vemulawada-sri-raja-rajeshwara-swamy-temple": {
+    "photo": "assets/photos/vemulawada-sri-raja-rajeshwara-swamy-temple.jpg",
+    "photoCredit": "beyondyatra.com"
+  },
+  "mount-opera": {
+    "photo": "assets/photos/mount-opera.jpg",
+    "photoCredit": "fr.tripadvisor.be"
+  },
+  "ocean-park": {
+    "photo": "assets/photos/ocean-park.webp",
+    "photoCredit": "abhibus.com"
+  },
+  "heritage-jail-museum": {
+    "photo": "assets/photos/heritage-jail-museum.webp",
+    "photoCredit": "whatshot.in"
+  },
+  "kondapur-archaeological-museum": {
+    "photo": "assets/photos/kondapur-archaeological-museum.jpg",
+    "photoCredit": "telugu.news18.com"
+  },
+  "manjeera-reservoir": {
+    "photo": "assets/photos/manjeera-reservoir.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "manjeera-wildlife-sanctuary": {
+    "photo": "assets/photos/manjeera-wildlife-sanctuary.jpg",
+    "photoCredit": "timesofindia.indiatimes.com"
+  },
+  "komati-cheruvu": {
+    "photo": "assets/photos/komati-cheruvu.webp",
+    "photoCredit": "myindianproducts.com"
+  },
+  "komuravelli-mallikarjuna-swamy-temple": {
+    "photo": "assets/photos/komuravelli-mallikarjuna-swamy-temple.jpg",
+    "photoCredit": "instagram.com"
+  },
+  "kondapochamma-temple-markook": {
+    "photo": "assets/photos/kondapochamma-temple-markook.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "koti-lingeswara-swamy-temple": {
+    "photo": "assets/photos/koti-lingeswara-swamy-temple.jpg",
+    "photoCredit": "myadhyatm.com"
+  },
+  "lakudaram-lake": {
+    "photo": "assets/photos/lakudaram-lake.jpg",
+    "photoCredit": "Google Maps",
+    "coords": [
+      78.8686962,
+      17.8970609
+    ],
+    "precision": "exact"
+  },
+  "nacharam-lakshmi-narasimha-swamy-temple": {
+    "photo": "assets/photos/nacharam-lakshmi-narasimha-swamy-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "nagadevatha-temple": {
+    "photo": "assets/photos/nagadevatha-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "ranganayaka-sagar-reservoir": {
+    "photo": "assets/photos/ranganayaka-sagar-reservoir.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "renuka-ellamma-temple": {
+    "photo": "assets/photos/renuka-ellamma-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "saraswati-kshetramu-ananthasagar": {
+    "photo": "assets/photos/saraswati-kshetramu-ananthasagar.webp",
+    "photoCredit": "ourtemples.info"
+  },
+  "shanigaram-reservoir": {
+    "photo": "assets/photos/shanigaram-reservoir.webp",
+    "photoCredit": "thehansindia.com"
+  },
+  "swayambhu-shambu-lingeswara-swamy-temple": {
+    "photo": "assets/photos/swayambhu-shambu-lingeswara-swamy-temple.webp",
+    "photoCredit": "ourtemples.info"
+  },
+  "wargal-vidya-saraswati-temple-complex": {
+    "photo": "assets/photos/wargal-vidya-saraswati-temple-complex.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "arvapally-dargah": {
+    "photo": "assets/photos/arvapally-dargah.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "jan-pahad-dargah": {
+    "photo": "assets/photos/jan-pahad-dargah.jpg",
+    "photoCredit": "sakshipost.com"
+  },
+  "peddagattu-jatara-site": {
+    "photo": "assets/photos/peddagattu-jatara-site.jpg",
+    "photoCredit": "ntnews.com"
+  },
+  "pillalamarri-temples": {
+    "photo": "assets/photos/pillalamarri-temples.jpg",
+    "photoCredit": "telangana360.com"
+  },
+  "undrugonda-lakshmi-narasimha-swamy-temple": {
+    "photo": "assets/photos/undrugonda-lakshmi-narasimha-swamy-temple.jpg",
+    "photoCredit": "facebook.com"
+  },
+  "yoga-narasimha-swamy-temple-arvapally": {
+    "photo": "assets/photos/yoga-narasimha-swamy-temple-arvapally.jpg",
+    "photoCredit": "tripadvisor.com.br"
+  },
+  "anantha-padmanabha-swamy-temple": {
+    "photo": "assets/photos/anantha-padmanabha-swamy-temple.jpg",
+    "photoCredit": "telangana360.com"
+  },
+  "bhoolokeshwar-temple": {
+    "photo": "assets/photos/bhoolokeshwar-temple.jpg",
+    "photoCredit": "Google Maps"
+  },
+  "kotpally-reservoir": {
+    "photo": "assets/photos/kotpally-reservoir.jpg",
+    "photoCredit": "pinterest.com"
+  },
+  "bugga-rameshwaram-temple-ananthagiri": {
+    "photo": "assets/photos/bugga-rameshwaram-temple-ananthagiri.jpg",
+    "photoCredit": "myholidayhappiness.com"
+  },
+  "pangal-fort-pangal-killa": {
+    "photo": "assets/photos/pangal-fort-pangal-killa.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "ranganayaka-swamy-temple-srirangapur": {
+    "photo": "assets/photos/ranganayaka-swamy-temple-srirangapur.jpg",
+    "photoCredit": "commons.wikimedia.org"
+  },
+  "venkateswara-swamy-temple-wanaparthy": {
+    "photo": "assets/photos/venkateswara-swamy-temple-wanaparthy.webp",
+    "photoCredit": "myindianproducts.com"
+  },
+  "wanaparthy-town-and-markets": {
+    "photo": "assets/photos/wanaparthy-town-and-markets.jpg",
+    "photoCredit": "tourism.telangana.gov.in"
+  },
+  "khilla-ghanpur-fort": {
+    "photo": "assets/photos/khilla-ghanpur-fort.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "khush-mahal": {
+    "photo": "assets/photos/khush-mahal.jpg",
+    "photoCredit": "alamy.com"
+  },
+  "kolanupaka-jain-temple": {
+    "photo": "assets/photos/kolanupaka-jain-temple.jpg",
+    "photoCredit": "tripadvisor.in"
+  },
+  "matsyagiri-lakshmi-narasimha-swamy-temple": {
+    "photo": "assets/photos/matsyagiri-lakshmi-narasimha-swamy-temple.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "rachakonda-fort": {
+    "photo": "assets/photos/rachakonda-fort.webp",
+    "photoCredit": "nomadsofindia.com"
+  },
+  "kolanupaka-someshwara-temple": {
+    "photo": "assets/photos/kolanupaka-someshwara-temple.jpg",
+    "photoCredit": "tripadvisor.de"
+  },
+  "pochampally-handloom-village": {
+    "photo": "assets/photos/pochampally-handloom-village.jpg",
+    "photoCredit": "youtube.com"
+  },
+  "swarnagiri-venkateswara-temple": {
+    "photo": "assets/photos/swarnagiri-venkateswara-temple.webp",
+    "photoCredit": "ourtemples.info"
   }
 }

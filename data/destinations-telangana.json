@@ -43,7 +43,13 @@
           "category": "waterfall",
           "blurb": "Gayatri Waterfalls is one of the several waterfalls around Adilabad district, along with Kuntala Waterfall and Pochera Falls. The waterfall is situated in a remote, forested area and is located approximately 5 km from Tarnam Khurd, near Neredigonda in Adilabad district of the Indian state of Telangana.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/gayatri-waterfalls.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=YlAWIlcLc_E",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": "Gayatri Waterfalls",
           "links": {
@@ -66,7 +72,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jainath-temple.png",
+            "credit": "adequatetravel.com",
+            "page": "https://www.adequatetravel.com/placeguide/Telangana/jainath-temple-adilabad-in-telangana-histroy-facts-worship-method-opening-timmimg-how-to-reach",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -89,7 +101,13 @@
           "category": "other",
           "blurb": "Kuntala is a village and mandal in Nirmal district in the Indian state of Telangana. Kuntala mandal headquarters is Kuntala. Kuntala mandal is different from Kuntala Waterfall.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kuntala-waterfalls.jpg",
+            "credit": "in.pinterest.com",
+            "page": "https://in.pinterest.com/pin/kuntala-waterfalls-in-adilabad-telangana-this-is-the-most-visited-iconic-destinations-in-this-place--723390758890161760/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3765318",
           "wikiTitle": "Kuntala Mandal",
           "links": {
@@ -112,7 +130,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nagoba-temple-and-jatara-keslapur.jpg",
+            "credit": "telanganatoday.com",
+            "page": "https://telanganatoday.com/nagoba-jatara-concludes-with-rituals-in-adilabads-keslapur",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -135,7 +159,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pochera-waterfalls.jpg",
+            "credit": "nirmalcity.com",
+            "page": "https://www.nirmalcity.com/pochera_water_falls_ap_telangana_adilabad.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -203,7 +233,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/parnashala.webp",
+            "credit": "bhadrachalamtourism.org",
+            "page": "https://bhadrachalamtourism.org/parnasala-temple/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -284,7 +320,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nava-bharat-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/shorts/3xI6Cs8PXwk",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -307,7 +349,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pedhamma-temple.webp",
+            "credit": "bhadrachalamtourism.org",
+            "page": "https://bhadrachalamtourism.org/bhadrachalam-temple-timings/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -346,7 +394,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bhadrakali-lake.jpg",
+            "credit": "thehansindia.com",
+            "page": "https://www.thehansindia.com/news/cities/warangal/hanumakonda-bhadrakali-bund-inaugurated-708302",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -398,7 +452,13 @@
           "category": "other",
           "blurb": "Kakatiya Musical Garden is a musical garden located near the Bhadrakali temple in Warangal, Telangana.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kakatiya-musical-garden.jpg",
+            "credit": "tripadvisor.in",
+            "page": "https://www.tripadvisor.in/Attraction_Review-g735768-d3269781-Reviews-Kakatiya_Musical_Garden-Warangal_Warangal_Urban_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q48727737",
           "wikiTitle": "Kakatiya Musical Garden",
           "links": {
@@ -450,7 +510,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mettugutta-temple.jpg",
+            "credit": "andhrajyothy.com",
+            "page": "https://www.andhrajyothy.com/2022/telangana/mettugutta-templengtstelangana-579094.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -502,7 +568,13 @@
           "category": "museum",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/regional-science-centre-ts.jpg",
+            "credit": "warangaltourism.in",
+            "page": "https://warangaltourism.in/regional-science-center-warangal",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1369,7 +1441,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kotilingala-archaeological-site.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=GpMj9CKsB20",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1408,7 +1486,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jeedikal-sri-ramachandra-swamy-temple.jpg",
+            "credit": "deccanchronicle.com",
+            "page": "https://www.deccanchronicle.com/southern-states/telangana/mla-reveals-master-plan-for-development-of-jeedikal-ramachandra-swamy-temple-1914134",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1460,7 +1544,13 @@
           "category": "craft",
           "blurb": "Pembarthi Metal Craft is a metal handicraft made in Pembarthi, Jangaon district, Telangana State, India. They are popular for their exquisite brassware, sheet metal art works. A few decades back there were about 150 families depend on the profession, now the artisans decreased to about 20 to 30 due to lack of marketing avenues, now crafts are being marketing globally through www.metalartisan.in website. Pembarthi's crafts includes idols, figurines, and other decorative pieces. For such metal craftwork the village Pembarthi has been chosen by the Ministry of Tourism as the best tourism villages in Telangana for the year 2023.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pembarthi-metal-crafts-village.webp",
+            "credit": "travellerkaka.com",
+            "page": "https://travellerkaka.com/unraveling-the-secrets-of-pembarthi-metal-crafts/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": "Pembarthi Metal Craft",
           "links": {
@@ -1483,7 +1573,13 @@
           "category": "museum",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bammera-pothana-memorial.jpg",
+            "credit": "telugu.abplive.com",
+            "page": "https://telugu.abplive.com/videos/telangana/bammera-pothana-village-tour-and-pothana-memorial-complex-construction-explained-in-telugu-175202",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1522,7 +1618,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kaleshwara-mukteshwara-swamy-temple.webp",
+            "credit": "myindianproducts.com",
+            "page": "https://www.myindianproducts.com/travel/telangana/jayashankar-bhupalpally/kaleshwaram-mukteswara-swamy-temple",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1545,7 +1647,13 @@
           "category": "other",
           "blurb": "Kaleshwaram is a village in Mahadevpur Mandal in Jayashankar Bhupalpally district in the Indian state of Telangana. This name refers more broadly to the state of Telangana & Kaleshwaram Temple.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kaleshwaram-godavari-pranahita-confluence.webp",
+            "credit": "deccanchronicle.com",
+            "page": "https://www.deccanchronicle.com/southern-states/telangana/godavari-pranahita-in-spate-at-kaleshwaram-1898644",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6352173",
           "wikiTitle": "Kaleshwaram",
           "links": {
@@ -1597,7 +1705,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nainpaka-temple.webp",
+            "credit": "xploreall.com",
+            "page": "https://xploreall.com/nainpaka-temple/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1620,7 +1734,13 @@
           "category": "cave",
           "blurb": "Pandavula Gutta is an ancient geological site and cave located near Kothapally village in Regonda mandal of Jayashankar Bhupalpally district in the Indian state of Telangana. It was designated as the only geoheritage site of Telangana. Telangana tourism and Forest department developed the entire area into a significant ecotourism centre. The site is situated 55 k.m from Warangal.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pandavula-gutta-rock-art-site.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=k4_rXj4VjBA",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": "Pandavula Gutta",
           "links": {
@@ -1746,7 +1866,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jurala-dam.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=3ARRkTtJA-4",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1798,7 +1924,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/rajoli-dam.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=poxLfwN-104",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1821,7 +1953,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/thummilla-lift-irrigation-project.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=-tsvLUc_7Ac",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1860,7 +1998,13 @@
           "category": "fort",
           "blurb": "Domakonda is a village in the Kamareddy district of the Indian state of Telangana. It is located in Domakonda mandal.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/domakonda-fort.jpg",
+            "credit": "tripadvisor.com",
+            "page": "https://www.tripadvisor.com/Attraction_Review-g23759577-d23758397-Reviews-Domakonda_Fort-Domakonda_Kamareddy_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q11104747",
           "wikiTitle": "Domakonda",
           "links": {
@@ -1912,7 +2056,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pocharam-reservoir-and-dam.jpg",
+            "credit": "shutterstock.com",
+            "page": "https://www.shutterstock.com/image-photo/beautiful-full-pocharam-dam-telangana-kamareddy-1510574945",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1935,7 +2085,13 @@
           "category": "temple",
           "blurb": "Bichkunda or Bichkonda is a Mandal in Kamareddy district of state of Telangana, India.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ayyappa-swamy-temple-bichkunda.webp",
+            "credit": "holaciti.com",
+            "page": "https://www.holaciti.com/travel-to/Ayyappa-swamy-temple-Bichkunda/Overview",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q12934936",
           "wikiTitle": "Bichkunda",
           "links": {
@@ -1958,7 +2114,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bugga-ramalingeswara-temple-maddikunta.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=-PIdDjVmYMQ",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1981,7 +2143,13 @@
           "category": "other",
           "blurb": "Lingampet is a panchayat village and Mandal in Kamareddy district in the state of Telangana in India Lingampet village was established by Raja Venkata Narasimha Reddy and Queen Lingayamma, after whom it is named. Fort walls, lakes and many wells were constructed during their reign for the protection and development of the village. Papannapeta Samasthanam was extended and developed during the reign of Raja Venkata Narasimha Reddy. Construction of Jaksani Naganna Bavi (stepwell) in Lingampet village was also carried out during his reign.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jaksani-naganna-bavi-stepwell-lingampet.jpg",
+            "credit": "cityvillagenews.com",
+            "page": "https://cityvillagenews.com/naganna-bavi-a-forgotten-stepwell-in-telangana/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6553761",
           "wikiTitle": "Lingampet",
           "links": {
@@ -2004,7 +2172,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kalabhairava-swamy-temple-isannapally.webp",
+            "credit": "xploreall.com",
+            "page": "https://xploreall.com/sree-kalabhairava-swamy-temple-isannapally/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2027,7 +2201,13 @@
           "category": "fort",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/koulas-fort.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=T-6fnxySKTY",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2050,7 +2230,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/koulas-nala-project.jpg",
+            "credit": "thehansindia.com",
+            "page": "https://www.thehansindia.com/telangana/kamareddy-koulas-nala-project-gates-opened-697116",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2073,7 +2259,13 @@
           "category": "temple",
           "blurb": "Jukkal is a Town in the Kamareddy revenue division of Kamareddy district in the Indian state of Telangana.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kowlas-yellamma-temple-jukkal.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=jRtazZs__VM",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3765593",
           "wikiTitle": "Jukkal",
           "links": {
@@ -2096,7 +2288,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/lakshmi-narasimha-swamy-temple-chukkapur.jpg",
+            "credit": "srinarasimhakutumbam.org",
+            "page": "https://srinarasimhakutumbam.org/temples/punya-kshetra/chukkapur/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q97143306",
           "wikiTitle": null,
           "links": {
@@ -2119,7 +2317,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mirzapur-hanuman-temple.webp",
+            "credit": "xploreall.com",
+            "page": "https://xploreall.com/mirzapur-hanuman-temple/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2142,7 +2346,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/raja-rajeshwara-swamy-temple-banda-rameshwarpalle.jpg",
+            "credit": "famoustelanganatemples.blogspot.com",
+            "page": "https://famoustelanganatemples.blogspot.com/2014/08/vemulawada-rajana-sri-raja-rajeshwara.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2165,7 +2375,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sai-baba-temple-nemli.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=N645Zc3OKqU",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2188,7 +2404,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/santhana-venugopala-swamy-temple-chinoor.webp",
+            "credit": "xploreall.com",
+            "page": "https://xploreall.com/santhana-venugopala-swamy-temple-chinoor/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2211,7 +2433,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/siddharameshwara-swamy-temple-bhiknoor.jpg",
+            "credit": "hindupad.com",
+            "page": "https://hindupad.com/bhiknoor-temple/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2234,7 +2462,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/somalingeswara-swamy-temple-durki.webp",
+            "credit": "holaciti.com",
+            "page": "https://holaciti.com/travel-to/Somalingeswara-Temple-Durki/Overview",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2257,7 +2491,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/tirumala-venkateswara-swamy-temple-thimmapur.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/shorts/_Hws4AXQDpk",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2280,7 +2520,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/trilinga-rameshwara-temple-tandur.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=rf_SuadzI5w",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2377,7 +2623,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/rajiv-gandhi-deer-park.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=1B0jAY_KstE",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2400,7 +2652,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ujwala-park.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=9_yHWrZ-H48",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2468,7 +2726,13 @@
           "category": "temple",
           "blurb": "Jamalapuram is a small village located near Errupalem, a town in the Khammam district of Telangana, India. The village has a population of more than 3000 people. Its main landmark is a temple dedicated to Venkateswara.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jamalapuram-venkateswara-temple.webp",
+            "credit": "tourtravelworld.com",
+            "page": "https://www.tourtravelworld.com/india/khammam/lord-venkateswara-swami-temple-jamalapuram.htm",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6127660",
           "wikiTitle": "Jamalapuram",
           "links": {
@@ -2491,7 +2755,13 @@
           "category": "temple",
           "blurb": "Kusumanchi is a village in Khammam district of Telangana in India. It is the headquarters of the Kusumanchi mandal.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kusumanchi-shiva-temple.jpg",
+            "credit": "sakshi.com",
+            "page": "https://www.sakshi.com/telugu-news/ts-special/1000-years-historical-lord-shiva-temple-kusumanchi-khammam-district-1407817",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3420749",
           "wikiTitle": "Kusumanchi",
           "links": {
@@ -2514,7 +2784,13 @@
           "category": "lake",
           "blurb": "Lakaram lake is a lake in the city of Khammam. Located nearly 4 kilometres (2.5 mi) from a bus station, it is one of the main tourist attractions of the city. It has been developed recently under the auspices of Khammam MLA Sri Puvvada Ajay Kumar by the State government of Telangana under Mission Kakatiya.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/lakaram-lake.jpg",
+            "credit": "telanganatoday.com",
+            "page": "https://telanganatoday.com/khammam-lakaram-cable-bridge-likely-to-be-inaugurated-in-december",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": "Lakaram lake",
           "links": {
@@ -2566,7 +2842,13 @@
           "category": "lake",
           "blurb": "Palair or Paleru is a village in Kusumanchi tehsil, Khammam district, in the state of Telangana, India. It is located on the Khammam to Suryapet road, about 30 km (19 mi) from the district headquarters of Khammam, on the banks of the Paleru lake. As of the 2011 Census of India, Palair had a population of 5,143, spread over 1,204 households. Of these, 2,625 were males while females numbered 2,518.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/palair-lake.jpg",
+            "credit": "tripadvisor.com",
+            "page": "https://www.tripadvisor.com/Attraction_Review-g1005753-d3705087-Reviews-Palair_Reservoir-Khammam_Khammam_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q111169485",
           "wikiTitle": "Palair, Khammam",
           "links": {
@@ -2589,7 +2871,13 @@
           "category": "lake",
           "blurb": "Wyra is a municipal council, town and mandal headquarters in Khammam district of Telangana, India. First Municipal chairman of wyra is Mr. Suthakani Jaipal. The nearest city is Khammam. The nearest railway station is Khammam. The nearest airport is Vijayawada airport. There is one movie theatre – Vasavi Theatre. The present MLA of Wyra constituency is Maloth Ramdas Naik. This town is a Municipal council. The town is the main joint for Madhira, Khammam, Sathupalli, Kothagudem and Tallada. Wyra Reservoir is a tourist attraction in Khammam district. The nearest bus station is TSRTC Wyra Bus Station. The assembly constituency contains Konijerla, Karepalli, Julurpadu, Enkoor and Wyra. Wyra was a revenue mandal of Khammam revenue division. There are some private schools. There are many function ",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/wyra-lake.jpg",
+            "credit": "ntvtelugu.com",
+            "page": "https://ntvtelugu.com/telangana-news/heavy-rains-palair-vaira-reservoirs-overflow-2025-842707.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3430056",
           "wikiTitle": "Wyra",
           "links": {
@@ -2612,7 +2900,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/puligundala-eco-tourism-project.jpg",
+            "credit": "eenadu.net",
+            "page": "https://www.eenadu.net/telugu-news/telangana/puligundala-ecotourism-project/1899/126065773",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2651,7 +2945,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/gangapur-balaji-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=5vESK-sv6mU",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q142387346",
           "wikiTitle": null,
           "links": {
@@ -2674,7 +2974,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jodeghat.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=9iLdzBBdpew",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2697,7 +3003,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kadamba-forest-reserve.jpg",
+            "credit": "newindianexpress.com",
+            "page": "https://www.newindianexpress.com/states/telangana/2025/Aug/11/non-tribals-encroached-forest-land-komaram-bheem-asifabad-district-survey",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2720,7 +3032,13 @@
           "category": "other",
           "blurb": "human settlement in Kerameri mandal, Kumaram Bheem Asifabad district, Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kerameri-ghats.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=8zNdVW40Kgw",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3430024",
           "wikiTitle": null,
           "links": {
@@ -2743,7 +3061,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/komaram-bheem-irrigation-project.webp",
+            "credit": "deccanchronicle.com",
+            "page": "https://www.deccanchronicle.com/southern-states/telangana/concerns-raised-over-safety-of-komaram-bheem-irrigation-project-1886583",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2766,7 +3090,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mitta-saptagundala-waterfalls.jpg",
+            "credit": "treebo.com",
+            "page": "https://www.treebo.com/blog/waterfalls-in-telangana/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2789,7 +3119,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/palarapu-guttalu-vulture-reserve.jpg",
+            "credit": "hyderabadmail.com",
+            "page": "https://hyderabadmail.com/long-billed-vultures-reward-palarapu-gutta-komaram-bheem/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2812,7 +3148,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/shiva-mallanna-temple-easgaon.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=MyanqKirpio",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2835,7 +3177,13 @@
           "category": "temple",
           "blurb": "Wankidi is a mandal headquarter in Komaram Bheem district of the Indian state of Telangana. It is located in of Asifabad, Telangana revenue division.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/shivakeshava-temple-wankidi.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=dHQjSmX6tlA",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q24949746",
           "wikiTitle": "Wankidi",
           "links": {
@@ -2908,15 +3256,21 @@
           "nameTe": "త్రిశూల్ పహాడ్",
           "districtId": "kumuram-bheem-asifabad",
           "coords": [
-            79.78543,
-            19.3587
+            79.473815,
+            19.3619319
           ],
-          "precision": "approx",
-          "coordsSource": "district",
+          "precision": "exact",
+          "coordsSource": "google-maps",
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/trishul-pahad-kagaznagar.jpg",
+            "credit": "Google Maps",
+            "page": "https://www.google.com/maps/place/TRISHUL+PAHAD/@19.3619319,79.473815,862m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a2d511cd0fd71d3:0xbd5319e56dafa9e7!8m2!3d19.3619319!4d79.473815!16s%2Fg%2F11py_y1x1q",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2939,7 +3293,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/vattivagu-project.jpg",
+            "credit": "andhrajyothy.com",
+            "page": "https://www.andhrajyothy.com/2021/telangana/adilabad/does-it-matter-on-vattivagumrgstelangana-558128.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2978,7 +3338,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bheemuni-paadam-waterfalls.webp",
+            "credit": "travellerkaka.com",
+            "page": "https://travellerkaka.com/bheemuni-paadam-waterfalls-a-hidden-gem-in-telangana/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3001,7 +3367,13 @@
           "category": "temple",
           "blurb": "Kuravi is a village in Mahabubabad district of the Indian state of Telangana. It is located in Kuravi mandal.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kuravi-veerabhadra-swamy-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=dGLfr9WB1fw",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6445673",
           "wikiTitle": "Kuravi",
           "links": {
@@ -3069,7 +3441,13 @@
           "category": "fort",
           "blurb": "Koilkonda is a Mandal in Mahbubnagar district, Telangana. This town is Mainly Connected to Mahabubnagar - Maddur, MBNR - Nrpt Towns/City.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/koilkonda-fort.jpg",
+            "credit": "trawell.in",
+            "page": "https://www.trawell.in/telangana/mahabubnagar/koilkonda-fort-and-koilsagar-dam",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3416891",
           "wikiTitle": "Koilkonda",
           "links": {
@@ -3092,7 +3470,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/manyamkonda-sri-venkateswara-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=HwLIk2AuFEw",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3115,7 +3499,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/megalithic-burial-sites.jpg",
+            "credit": "civilsdaily.com",
+            "page": "https://www.civilsdaily.com/news/iron-age-megalithic-sites-discovered-in-telangana/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3138,7 +3528,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pedda-cheruvu.jpg",
+            "credit": "deccanchronicle.com",
+            "page": "https://www.deccanchronicle.com/telanganas-historic-irrigation-marvels-sadarmatt-anicut-and-pedda-cheruvu-endure-through-time",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3161,7 +3557,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pillalamarri-banyan-tree.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=nkRPKQl8OEs",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3184,7 +3586,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mayuri-haritha-vanam-eco-park.jpg",
+            "credit": "picxy.com",
+            "page": "https://www.picxy.com/photo/464082",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3252,7 +3660,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/gudem-gutta-satyanarayana-swamy-temple.jpg",
+            "credit": "bharatbz.com",
+            "page": "https://bharatbz.com/telangana/sri-satyanarayana-swamy-temple-gudem-gutta-1301568",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3275,7 +3689,13 @@
           "category": "wildlife",
           "blurb": "Shivaram Wildlife Sanctuary is a wildlife preserve in India located in Mancherial district of Telangana and is located 10 km from Manthani, 40 km from Peddapalli, 80 km from Karimnagar and 30 km from Godavarikhani. This riverine forest mixed with teak and terminalia is spread over 36.29 square kilometres (14.01 sq mi) and is home to marsh crocodiles from the river Godavari. It also harbours Indian leopards, sloth bears, nilgai, blackbucks, chitals, pythons, and langurs. The undulating natural terrain adds to the beauty of the sanctuary. It also has bird species like parrots, peacocks, harpy eagles, vultures, and the pretty macaws",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/shivaram-wildlife-sanctuary-shared-with-peddapalli.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=3sHKGU-nlYY",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q7499351",
           "wikiTitle": "Shivaram Wildlife Sanctuary",
           "links": {
@@ -3298,7 +3718,13 @@
           "category": "wildlife",
           "blurb": "village in Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kawal-tiger-reserve-jannaram-gateway.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=XDm0zr1At-o",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3317091",
           "wikiTitle": null,
           "links": {
@@ -3337,7 +3763,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/edupayala-temple.jpg",
+            "credit": "hindupad.com",
+            "page": "https://hindupad.com/edupayala/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3352,15 +3784,21 @@
           "nameTe": "కొంటూర్ ఓల్డ్ మోస్క్యూ",
           "districtId": "medak",
           "coords": [
-            78.32721,
-            17.94333
+            78.309912,
+            18.0237888
           ],
-          "precision": "approx",
-          "coordsSource": "district",
+          "precision": "exact",
+          "coordsSource": "google-maps",
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/komtoor-old-mosque.jpg",
+            "credit": "Google Maps",
+            "page": "https://www.google.com/maps/place/Jama+Masjid+Komtur/@18.0237888,78.309912,794m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bcc6b275673413b:0xe9c2970f8cbb93e0!8m2!3d18.0237888!4d78.309912!16s%2Fg%2F11hcd14wwz",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3383,7 +3821,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kuchadri-venkateswara-swamy-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=3L5GyBvHo9s",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3435,7 +3879,13 @@
           "category": "fort",
           "blurb": "historic site in Telangana, India pin code",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/medak-fort.webp",
+            "credit": "myweekendtrips.com",
+            "page": "https://myweekendtrips.com/medak-fort-a-historic-marvel-in-the-heart-of-telangana/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6805001",
           "wikiTitle": "Medak Fort",
           "links": {
@@ -3487,7 +3937,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sri-chamundeshwari-devi-temple.jpg",
+            "credit": "medak.telangana.gov.in",
+            "page": "https://medak.telangana.gov.in/gallery/sri-chamundeshwari-devi-temple/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3510,7 +3966,13 @@
           "category": "other",
           "blurb": "village in Narsapur mandalam of Medak district, Telangana",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/narsapur-urban-forest.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=3J5DhWgCSKs",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q13000654",
           "wikiTitle": "Narsapur, Medak district",
           "links": {
@@ -3578,7 +4040,13 @@
           "category": "other",
           "blurb": "village in Shamirpet mandal, Medchal–Malkajgiri district, Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/shamirpet-deer-park.webp",
+            "credit": "indianholiday.com",
+            "page": "https://www.indianholiday.com/wildlife-india/reserve-forests-in-india/shamirpet-deer-park.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q16339099",
           "wikiTitle": "Shamirpet",
           "links": {
@@ -3733,7 +4201,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mallur-hemachala-lakshmi-narasimha-swamy-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=PrINXJoOUvk",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3756,7 +4230,13 @@
           "category": "other",
           "blurb": "village in Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/medaram-sammakka-saralamma-jatara-site.webp",
+            "credit": "bizzbuzz.news",
+            "page": "https://www.bizzbuzz.news/news-capsules/sammakka-saralamma-mini-medaram-jatara-begins-in-mulugu-district-1351920",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6805144",
           "wikiTitle": "Medaram",
           "links": {
@@ -3837,7 +4317,13 @@
           "category": "other",
           "blurb": "village in Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/tadvai-forest-huts.jpg",
+            "credit": "medaramjathara.com",
+            "page": "https://medaramjathara.com/nearby-attractions/tadvai-forest-huts/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q7674690",
           "wikiTitle": "Tadvai",
           "links": {
@@ -3876,7 +4362,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jetprole-jatprole-temple-site.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=SRF-2hJZWHo",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3899,7 +4391,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/somasila-temple-and-krishna-backwaters.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=4IFRW0D9iPs",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3922,7 +4420,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/uma-maheshwaram-temple.jpg",
+            "credit": "holyshrines.in",
+            "page": "https://holyshrines.in/uma-maheshwaram-temple-nagarkurnool/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3945,7 +4449,13 @@
           "category": "wildlife",
           "blurb": "village in Amrabad mandalam in Nagarkurnool district of Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/amrabad-tiger-reserve.webp",
+            "credit": "andhrajyothy.com",
+            "page": "https://www.andhrajyothy.com/2025/telangana/36-tigers-found-in-nagarkurnool-amrabad-tiger-reserve-reports-fd-sunil-hiramat-1426969.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q4748609",
           "wikiTitle": "Amrabad",
           "links": {
@@ -3968,7 +4478,13 @@
           "category": "hill",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/farahabad-viewpoint.jpg",
+            "credit": "exploretelangana.com",
+            "page": "https://www.exploretelangana.com/farahabad-view-point-in-nagarjunsagar-srisailam-tiger-reserve/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4049,7 +4565,13 @@
           "category": "other",
           "blurb": "human settlement in Amrabad, Nagarkurnool district, Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mannanur.jpg",
+            "credit": "hyderabadmail.com",
+            "page": "https://hyderabadmail.com/mannanur-jungle-resort-amrabad-tiger-reserve-eco-tourism-telangana/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q13005535",
           "wikiTitle": null,
           "links": {
@@ -4072,7 +4594,13 @@
           "category": "lake",
           "blurb": "human settlement in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nagarkurnool-tank-bund.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=ned0K3XkFv8",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q31502217",
           "wikiTitle": "Nagarkurnool",
           "links": {
@@ -4095,7 +4623,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/saleshwaram.jpg",
+            "credit": "telanganatoday.com",
+            "page": "https://telanganatoday.com/nagarkurnool-three-day-saleshwaram-jathara-begins-at-nallamalla-forests",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4192,7 +4726,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nandikonda.webp",
+            "credit": "dreamstime.com",
+            "page": "https://www.dreamstime.com/nandikonda-village-footprints-ishvaku-dynasty-old-temple-nalgonda-telanganavery-india-nandikonda-village-footprints-image268192890",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4244,7 +4784,13 @@
           "category": "museum",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/panagal-district-museum.jpg",
+            "credit": "facebook.com",
+            "page": "https://www.facebook.com/telanganamuseums/posts/district-museum-of-panagal-renowned-district-museum-of-nalgondathe-district-arch/1102004869988859/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4296,7 +4842,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/chervugattu-shivalayam.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=ku075WwMJpA",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4335,7 +4887,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/gudeballore-sri-swayambhu-lakshmi-venkateswara-swamy-temple.webp",
+            "credit": "ourtemples.info",
+            "page": "https://ourtemples.info/temple/swayambhu-sri-lakshmi-venkateswara-swamy-devalayam-bypass-road-tngos-colony-2-khammam-telangana-507003/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4358,7 +4916,13 @@
           "category": "temple",
           "blurb": "village in Maganoor Mandal of Mahabubnagar District of Telangana",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/krishna-village-sri-ksheera-lingeswara-temple.jpg",
+            "credit": "famoustemplesofindia.com",
+            "page": "https://famoustemplesofindia.com/ksheera-ramalingeswara-swamy-temple/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q106713303",
           "wikiTitle": null,
           "links": {
@@ -4381,7 +4945,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/krishna-bhima-confluence-and-sri-viranjaneya-swamy-temple-tangidi.jpg",
+            "credit": "telugu.samayam.com",
+            "page": "https://telugu.samayam.com/telangana/mahabubnagar/new-bridge-under-construction-on-krishna-river-in-narayanpet-between-telangana-and-karnataka/articleshow/120969933.cms",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4404,7 +4974,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sri-kshetra-vallabhapuram-pasupula.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=AZVn5ut-3EE",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4427,7 +5003,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sri-padamati-anjaneya-swamy-temple-makthal.jpg",
+            "credit": "facebook.com",
+            "page": "https://www.facebook.com/TempleConnect/posts/padamati-anjaneya-swamy-temple-makhtal-mahaboobnagar-telangana-__the-deity-of-lo/2660450097308190/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4495,7 +5077,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kadem-reservoir.jpg",
+            "credit": "ntnews.com",
+            "page": "https://www.ntnews.com/telangana/the-government-has-decided-to-construct-a-new-spillway-of-the-ancient-kadem-narayana-reddy-project-in-nirmal-district-1264818",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4563,7 +5151,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ali-sagar.jpg",
+            "credit": "tripadvisor.in",
+            "page": "https://www.tripadvisor.in/Attraction_Review-g2295101-d2711779-Reviews-Ali_Sagar_Reservoir-Nizamabad_Nizamabad_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4586,7 +5180,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ashok-sagar.jpg",
+            "credit": "researchgate.net",
+            "page": "https://www.researchgate.net/publication/344771872_STUDY_OF_PHYSICO-CHEMICAL_PARAMETERS_OF_ALISAGAR_AND_ASHOK_SAGAR_LAKES_OF_NIZAMABAD_DISTRICT_TELANGANA",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4638,7 +5238,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mallaram-forest.webp",
+            "credit": "wanderboat.ai",
+            "page": "https://wanderboat.ai/attractions/india/telangana/nizamabad-mallaram-forest/Ca5L-kiGTRqAdhPJf1n-4g",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4661,7 +5267,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/raghunatha-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=v9rXYkWPIbg",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4684,7 +5296,13 @@
           "category": "temple",
           "blurb": "city in Armur mandal of Nizamabad district, Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/siddulagutta-temple-armoor.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=q8637X3SThE",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3429927",
           "wikiTitle": "Armoor",
           "links": {
@@ -4723,7 +5341,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/dhulikatta-buddhist-stupa.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=AdRZSzA2eqk",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q142542369",
           "wikiTitle": null,
           "links": {
@@ -4738,15 +5362,21 @@
           "nameTe": "పెద్దబొంకూరు ఆర్కియాలజికల్ సైట్",
           "districtId": "peddapalli",
           "coords": [
-            79.46168,
-            18.60507
+            79.3691177,
+            18.5662065
           ],
-          "precision": "approx",
-          "coordsSource": "district",
+          "precision": "exact",
+          "coordsSource": "google-maps",
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/peddabonkuru-archaeological-site.jpg",
+            "credit": "telanganafirst.in",
+            "page": "http://www.telanganafirst.in/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4798,7 +5428,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sabitham-waterfalls.jpg",
+            "credit": "ap7am.com",
+            "page": "https://www.ap7am.com/vn/363549/sabitham-waterfalls-peddapalli-perfect-monsoon-destination-in-telangana",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4837,7 +5473,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nampally-gutta-lakshmi-narasimha-swamy-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=ttu4xyDOrm4",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4860,7 +5502,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/singa-samudram-cheruvu.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=0zhAQCswaI4",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4883,7 +5531,13 @@
           "category": "temple",
           "blurb": "census town in Vemulawada 038 mandal of Karimnagar district, Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/vemulawada-sri-raja-rajeshwara-swamy-temple.jpg",
+            "credit": "beyondyatra.com",
+            "page": "https://www.beyondyatra.com/destinations/india/telangana/sircilla/places-to-visit/sri-raja-rajeshwara-swamy-temple",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q59066208",
           "wikiTitle": "Vemulawada, Rajanna Sircilla district",
           "links": {
@@ -5067,7 +5721,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mount-opera.jpg",
+            "credit": "fr.tripadvisor.be",
+            "page": "https://fr.tripadvisor.be/Hotel_Review-g12486856-d735832-Reviews-Mount_Opera_Amusement_Park_and_Resort-Batasingaram_Ranga_Reddy_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5090,7 +5750,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ocean-park.webp",
+            "credit": "abhibus.com",
+            "page": "https://www.abhibus.com/blog/ocean-park-hyderabad/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5187,7 +5853,13 @@
           "category": "museum",
           "blurb": "prison museum in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/heritage-jail-museum.webp",
+            "credit": "whatshot.in",
+            "page": "https://www.whatshot.in/bangalore/spend-day-in-jail-sangareddy-telangana-c-24028",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q48731402",
           "wikiTitle": "Heritage Jail Museum",
           "links": {
@@ -5210,7 +5882,13 @@
           "category": "museum",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kondapur-archaeological-museum.jpg",
+            "credit": "telugu.news18.com",
+            "page": "https://telugu.news18.com/news/telangana/kondapur-archaeological-museum-a-glimpse-into-ancient-indian-heritage-in-sangareddy-n18-slm-mdk-kmv-local18-2639940.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5233,7 +5911,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/manjeera-reservoir.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=lOo-ejl5fIQ",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5256,7 +5940,13 @@
           "category": "wildlife",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/manjeera-wildlife-sanctuary.jpg",
+            "credit": "timesofindia.indiatimes.com",
+            "page": "https://timesofindia.indiatimes.com/city/hyderabad/hidden-gem-manjeera-wildlife-sanctuary-in-sangareddy-might-become-telanganas-first-ramsar-site/articleshow/111502507.cms",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5324,7 +6014,13 @@
           "category": "lake",
           "blurb": "Komati Cheruvu is a lake, often referred to as a mini Tank Bund, located in Siddipet, Telangana, India.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/komati-cheruvu.webp",
+            "credit": "myindianproducts.com",
+            "page": "https://www.myindianproducts.com/travel/telangana/siddipet/komati-cheruvu-mini-tank-bund",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q135041711",
           "wikiTitle": null,
           "links": {
@@ -5347,7 +6043,13 @@
           "category": "temple",
           "blurb": "human settlement in Komuravelli mandal, Siddipet district, Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/komuravelli-mallikarjuna-swamy-temple.jpg",
+            "credit": "instagram.com",
+            "page": "https://www.instagram.com/popular/komuravelli-mallikarjuna-swamy-temple-siddipet/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q12994832",
           "wikiTitle": null,
           "links": {
@@ -5370,7 +6072,13 @@
           "category": "temple",
           "blurb": "Village in Mulugu Mandal of Siddipet District, Telangana",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kondapochamma-temple-markook.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=6E2hEIeCHjk",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q13005615",
           "wikiTitle": null,
           "links": {
@@ -5393,7 +6101,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/koti-lingeswara-swamy-temple.jpg",
+            "credit": "myadhyatm.com",
+            "page": "https://myadhyatm.com/umaganpati-koti-lingeshwara-swami-koti-lingeshwara-temple-siddipettelangana/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5408,15 +6122,21 @@
           "nameTe": "లాకుదరం లేక్",
           "districtId": "siddipet",
           "coords": [
-            78.78385,
-            18.024
+            78.8686962,
+            17.8970609
           ],
-          "precision": "approx",
-          "coordsSource": "district",
+          "precision": "exact",
+          "coordsSource": "google-maps",
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/lakudaram-lake.jpg",
+            "credit": "Google Maps",
+            "page": "https://www.google.com/maps/place/Lakudaram+Lake/@17.89807,78.8673735,795m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bcc9a93eba37d31:0x1b6133bbc6127c65!8m2!3d17.8970609!4d78.8686962!16s%2Fg%2F1pzsj7p18",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5439,7 +6159,13 @@
           "category": "temple",
           "blurb": "neighborhood in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nacharam-lakshmi-narasimha-swamy-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=HlzvwaIT0Lk",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6957137",
           "wikiTitle": "Nacharam",
           "links": {
@@ -5462,7 +6188,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nagadevatha-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=d1Xr1Td_-gw",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5485,7 +6217,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ranganayaka-sagar-reservoir.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=ytqGDQ5TG9E",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5508,7 +6246,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/renuka-ellamma-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=JLOXRcgX-aM",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5531,7 +6275,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/saraswati-kshetramu-ananthasagar.webp",
+            "credit": "ourtemples.info",
+            "page": "https://ourtemples.info/temple/sri-saraswathy-kshetramu-ananthasagar-siddipet-telangana-502267/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5554,7 +6304,13 @@
           "category": "lake",
           "blurb": "dam in Shanigaram Village, Karimnagar district, Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/shanigaram-reservoir.webp",
+            "credit": "thehansindia.com",
+            "page": "https://www.thehansindia.com/telangana/two-drowned-in-shanigaram-reservoir-in-siddipet-626588",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q18357562",
           "wikiTitle": "Shanigaram Reservoir",
           "links": {
@@ -5577,7 +6333,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/swayambhu-shambu-lingeswara-swamy-temple.webp",
+            "credit": "ourtemples.info",
+            "page": "https://ourtemples.info/temple/shiva-temple-sri-annapurna-sahita-swayambhu-shambulingeswara-swamy-temple-wargal-telangana-502279/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5600,7 +6362,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/wargal-vidya-saraswati-temple-complex.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=7J-kolr-67Y",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5639,7 +6407,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/arvapally-dargah.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=ftyre4VV5XU",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5662,7 +6436,13 @@
           "category": "temple",
           "blurb": "Jan Pahad Saidulu Dargah is a dargah situated in Palakeedu Mandal in Suryapet district in Telangana, India. People from different religious faiths visit the holy shrine on the occasion of the annual Urs festival.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/jan-pahad-dargah.jpg",
+            "credit": "sakshipost.com",
+            "page": "https://www.sakshipost.com/news/telangana/urs-e-shareef-festival-janpahad-saidulu-dargah-suryapet-150409",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": "Jan Pahad Dargah",
           "links": {
@@ -5685,7 +6465,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/peddagattu-jatara-site.jpg",
+            "credit": "ntnews.com",
+            "page": "https://www.ntnews.com/telangana/peddagattu-jatara-celebrations-begins-in-suryapet-1887540",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5737,7 +6523,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pillalamarri-temples.jpg",
+            "credit": "telangana360.com",
+            "page": "https://www.telangana360.com/2016/12/pillalamarri-temple-of-suryapet.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5760,7 +6552,13 @@
           "category": "temple",
           "blurb": "human settlement in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/undrugonda-lakshmi-narasimha-swamy-temple.jpg",
+            "credit": "facebook.com",
+            "page": "https://www.facebook.com/UNDRUGONDA/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q28404267",
           "wikiTitle": "Undrugonda",
           "links": {
@@ -5783,7 +6581,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/yoga-narasimha-swamy-temple-arvapally.jpg",
+            "credit": "tripadvisor.com.br",
+            "page": "https://www.tripadvisor.com.br/Attraction_Review-g2396914-d10541704-Reviews-Mattapalli_Yoga_Narasimha_Swamy_Temple-Huzurnagar_Suryapet_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5822,7 +6626,13 @@
           "category": "temple",
           "blurb": "bharat petroleum fuel filling station located at Tunkimetla, Vikarabad, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/anantha-padmanabha-swamy-temple.jpg",
+            "credit": "telangana360.com",
+            "page": "https://www.telangana360.com/2017/04/anantha-padmanabha-swamy-temple.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q134325674",
           "wikiTitle": null,
           "links": {
@@ -5874,7 +6684,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bhoolokeshwar-temple.jpg",
+            "credit": "Google Maps",
+            "page": "https://www.google.com/maps/place/Bhukailash+Dwadasha+Devasthanam/@17.287791,77.5890756,797m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bc94023c1ed3255:0x1ed42861c619db57!8m2!3d17.287791!4d77.5890756!16s%2Fg%2F11b777l58j",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5897,7 +6713,13 @@
           "category": "lake",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kotpally-reservoir.jpg",
+            "credit": "pinterest.com",
+            "page": "https://www.pinterest.com/pin/kotpally-reservoir-vikarabad-telangana--715439090776825279/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5920,7 +6742,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bugga-rameshwaram-temple-ananthagiri.jpg",
+            "credit": "myholidayhappiness.com",
+            "page": "https://myholidayhappiness.com/place/telangana/hyderabad/bugga-rameshwaram-temple",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5959,7 +6787,13 @@
           "category": "fort",
           "blurb": "building in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pangal-fort-pangal-killa.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=3U5TQ3kp04c",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q11939981",
           "wikiTitle": null,
           "links": {
@@ -5982,7 +6816,13 @@
           "category": "temple",
           "blurb": "village in Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ranganayaka-swamy-temple-srirangapur.jpg",
+            "credit": "commons.wikimedia.org",
+            "page": "https://commons.wikimedia.org/wiki/File:Sri_Ranganayaka_Swamy_temple_Srirangapur,_Wanaparthy_Telangana,_India_-_7.jpg",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q97355724",
           "wikiTitle": "Srirangapur",
           "links": {
@@ -6005,7 +6845,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/venkateswara-swamy-temple-wanaparthy.webp",
+            "credit": "myindianproducts.com",
+            "page": "https://www.myindianproducts.com/travel/telangana/wanaparthy/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6057,7 +6903,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/wanaparthy-town-and-markets.jpg",
+            "credit": "tourism.telangana.gov.in",
+            "page": "https://tourism.telangana.gov.in/destinations/wanaparthy",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6080,7 +6932,13 @@
           "category": "fort",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/khilla-ghanpur-fort.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=nP9Yn35135Q",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q22936298",
           "wikiTitle": "Khilla Ghanpur",
           "links": {
@@ -6148,7 +7006,13 @@
           "category": "other",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/khush-mahal.jpg",
+            "credit": "alamy.com",
+            "page": "https://www.alamy.com/khush-mahal-also-known-as-kush-mahal-built-in-14th-century-it-has-been-built-within-the-walls-of-the-fort-located-in-warangal-telangana-india-image704019172.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6274,7 +7138,13 @@
           "category": "temple",
           "blurb": "village and mandal in Telangana with major temple ruins",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kolanupaka-jain-temple.jpg",
+            "credit": "tripadvisor.in",
+            "page": "https://www.tripadvisor.in/Attraction_Review-g19481339-d3705067-Reviews-Kolanupaka_Jain_Temple-Kolanupaka_Yadadri_Bhuvanagiri_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q106363526",
           "wikiTitle": "Kolanupaka",
           "links": {
@@ -6297,7 +7167,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/matsyagiri-lakshmi-narasimha-swamy-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=hgqSevEfJ-w",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6320,7 +7196,13 @@
           "category": "fort",
           "blurb": "village in Narayanapur mandal, Yadadri Bhuvanagiri district of Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/rachakonda-fort.webp",
+            "credit": "nomadsofindia.com",
+            "page": "https://nomadsofindia.com/trekking-destinations/rachakonda-fort-guide/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q7279103",
           "wikiTitle": null,
           "links": {
@@ -6401,7 +7283,13 @@
           "category": "temple",
           "blurb": "village and mandal in Telangana with major temple ruins",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kolanupaka-someshwara-temple.jpg",
+            "credit": "tripadvisor.de",
+            "page": "https://www.tripadvisor.de/LocationPhotos-g19481339-Kolanupaka_Yadadri_Bhuvanagiri_District_Telangana.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q106363526",
           "wikiTitle": "Kolanupaka",
           "links": {
@@ -6424,7 +7312,13 @@
           "category": "craft",
           "blurb": "census Town in Telangana, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pochampally-handloom-village.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=Ofwd9GJwj7w",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q3415080",
           "wikiTitle": "Bhoodan Pochampally",
           "links": {
@@ -6447,7 +7341,13 @@
           "category": "temple",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/swarnagiri-venkateswara-temple.webp",
+            "credit": "ourtemples.info",
+            "page": "https://ourtemples.info/temple/swarnagiri-sree-venkateswara-swamy-devasthanam-manepali-hills-swarnagiri-hills-bhuvanagiri-telangana-508116/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {

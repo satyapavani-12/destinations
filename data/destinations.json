@@ -215,7 +215,13 @@
           "category": "other",
           "blurb": "An eco-tourism project near Araku Valley showcasing tribal culture and lifestyle of the Konda Dora and Bagatha tribes, located in Pedalabudu village.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/girigram-darshini.jpg",
+            "credit": "arakutourismart.com",
+            "page": "https://arakutourismart.com/destination",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -323,7 +329,13 @@
           "category": "other",
           "blurb": "A perennial hill stream near Paderu known as the fish pool, home to a centuries-old Shiva temple where fish are believed to be protected by Lord Shiva.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/matsyagundam.jpg",
+            "credit": "tripxl.com",
+            "page": "https://tripxl.com/blog/places-to-visit-in-araku/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -460,7 +472,13 @@
           "category": "other",
           "blurb": "An eco-tourism destination between Vizag and Araku in the Eastern Ghats, offering bird watching, trekking, rock climbing, and bow & arrow shooting.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/tyda-nature-camp.jpg",
+            "credit": "seawatersports.com",
+            "page": "https://seawatersports.com/activities/tyda-nature-camp-in-andhra-pradesh",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -910,7 +928,13 @@
           "category": "other",
           "blurb": "human settlement in Kuppam mandal, Chittoor district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kangundi.jpg",
+            "credit": "telugu.news18.com",
+            "page": "https://telugu.news18.com/photogallery/andhra-pradesh/chittoor-kongundi-kota-thousand-year-history-nara-chandrababu-naidu-development-actions-ctr-tvk-mpk-local18-ws-kl-3021371.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q25567546",
           "wikiTitle": null,
           "links": {
@@ -1123,7 +1147,13 @@
           "category": "temple",
           "blurb": "A Hindu temple dedicated to Lord Venkateswara as Bala Balaji located in Appanapalli, Dr. B.R. Ambedkar Konaseema district, Andhra Pradesh, known as the 'Second Tirupati' of Konaseema.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/appanapalli-bala-balaji-temple.jpg",
+            "credit": "facebook.com",
+            "page": "https://www.facebook.com/watch/?v=1382156173029347",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1421,7 +1451,13 @@
           "category": "other",
           "blurb": "Also known as the Old Godavari Bridge, a historic stone railway bridge across the Godavari River in Rajahmundry, built in 1897 and now decommissioned.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/havelock-bridge.jpg",
+            "credit": "tripadvisor.be",
+            "page": "https://www.tripadvisor.be/Attraction_Review-g1155908-d25309634-Reviews-Old_Godavari_Havelock_Bridge-Rajahmundry_East_Godavari_District_Andhra_Pradesh.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1559,7 +1595,13 @@
           "category": "temple",
           "blurb": "An ancient Shiva temple in Rajahmundry, East Godavari district, originally a mosque, rebuilt in 1818 as a Hindu temple dedicated to Lord Shiva as Markandeyeswara.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/markandeya-swamy-temple.jpg",
+            "credit": "tripadvisor.com.br",
+            "page": "https://www.tripadvisor.com.br/Attraction_Review-g1155908-d3705533-Reviews-Markandeya_Temple-Rajahmundry_East_Godavari_District_Andhra_Pradesh.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -1798,7 +1840,13 @@
           "category": "other",
           "blurb": "Pattiseema is a village in Polavaram mandal of Eluru district, Andhra Pradesh, India. It is located on the bank of the River Godavari. It is a site of historical importance for Hindus. Famous temple named Sri Veerabhadra Swamy Temple is picturesquely located on a hillock known as Devakuta Parvatha located on an island in the midst of Godavari River.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pattiseema.jpg",
+            "credit": "telugu.abplive.com",
+            "page": "https://telugu.abplive.com/andhra-pradesh/pattiseema-pileline-burst-and-leaked-water-in-eluru-district-latest-news-170195",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q25566956",
           "wikiTitle": "Pattiseema",
           "links": {
@@ -2114,7 +2162,13 @@
           "category": "temple",
           "blurb": "An ancient Shiva temple in Pithapuram, Kakinada district, dedicated to Lord Shiva as Kukkuteswara (rooster form) with a crystal (Spatika) Shiva lingam and a single-stone Nandi, also housing the Puruhutika Devi Shakti Peetha.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kukkuteswara-swamy-temple.webp",
+            "credit": "wanderboat.ai",
+            "page": "https://wanderboat.ai/attractions/india/andhra-pradesh/sri-kukkuteswara-swamy-temple/zFNjKTYZTAqs_lEDs6bu7A",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2195,7 +2249,13 @@
           "category": "temple",
           "blurb": "One of the 18 Maha Shakti Peethas located within the Kukkuteswara Swamy Temple complex in Pithapuram, Kakinada district, dedicated to Goddess Puruhutika Devi, consort of Lord Shiva.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/puruhutika-devi-shakti-peetham.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=JKX3vb-grJA",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2218,7 +2278,13 @@
           "category": "temple",
           "blurb": "Talupulamma Temple is a Hindu pilgrimage site located in the village of Lova in Kakinada district of Andhra Pradesh, India. The presiding deity is a gramadevatha known as Talupulamma Thalli.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/talupulamma-lova-temple.jpg",
+            "credit": "telugu.samayam.com",
+            "page": "https://telugu.samayam.com/andhra-pradesh/rajahmundry/an-escalator-set-up-at-the-talupulamma-lova-temple-in-tuni-kakinada-district/articleshow/123919340.cms",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q12998510",
           "wikiTitle": "Talupulamma Temple, Lova",
           "links": {
@@ -2286,7 +2352,13 @@
           "category": "fort",
           "blurb": "building in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bandar-fort.webp",
+            "credit": "thehansindia.com",
+            "page": "https://www.thehansindia.com/andhra-pradesh/machilipatnam-16th-century-bandar-fort-on-the-brink-of-collapse-781305",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q17783490",
           "wikiTitle": null,
           "links": {
@@ -2309,7 +2381,13 @@
           "category": "other",
           "blurb": "cemetery in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/dutch-cemetery.jpg",
+            "credit": "alamy.com",
+            "page": "https://www.alamy.com/17th-century-dutch-cemetery-and-old-light-house-in-bheemunipatnam-andhra-pradesh-india-image651695719.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q17783524",
           "wikiTitle": null,
           "links": {
@@ -2332,7 +2410,13 @@
           "category": "other",
           "blurb": "An ancient Buddhist site in Ghantasala village, Krishna district, Andhra Pradesh, known for its excavated brick Buddhist stupa and carved limestone slabs.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ghantashala.jpg",
+            "credit": "meisterdrucke.uk",
+            "page": "https://www.meisterdrucke.uk/fine-art-prints/Indian-School/887885/Buddha-standing-up.-South-India,-Andhra-Pradesh,-Ghantashala.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2440,7 +2524,13 @@
           "category": "temple",
           "blurb": "An ancient Hindu temple dedicated to Lord Vishnu as Panduranga (Vithoba) located in Chilakalapudi, Machilipatnam, Krishna district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/panduranga-swamy-temple.jpg",
+            "credit": "tripadvisor.fr",
+            "page": "https://www.tripadvisor.fr/Attraction_Review-g2531464-d3732963-Reviews-Panduranga_Swamy_Temple-Machilipatnam_Krishna_District_Andhra_Pradesh.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2463,7 +2553,13 @@
           "category": "other",
           "blurb": "Pedana is a municipality and the headquarters of Pedana mandal under Machilipatnam revenue division of Krishna district of the Indian state of Andhra Pradesh. It is located at a distance of 8 km (5.0 mi) from the district headquarters, Machilipatnam.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pedana.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=pD5uYoTvbWo",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q2563472",
           "wikiTitle": "Pedana",
           "links": {
@@ -2531,7 +2627,13 @@
           "category": "temple",
           "blurb": "An old church in Kurnool district, Andhra Pradesh, reflecting the colonial era Christian heritage of the region.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/cole-centennial-church.webp",
+            "credit": "dreamstime.com",
+            "page": "https://www.dreamstime.com/coles-centennial-baptist-church-kurnool-andhra-pradesh-india-coles-centennial-baptist-church-kurnool-andhra-pradesh-image231306655",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2554,7 +2656,13 @@
           "category": "cave",
           "blurb": "Prehistoric rock paintings and caves located in Kurnool district, Andhra Pradesh, showing ancient human habitation and rock art.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ketavaram-caves.webp",
+            "credit": "travellerkaka.com",
+            "page": "https://travellerkaka.com/exclusive-of-kethavaram-rock-paintings-a-complete-history-attractions-and-travel-tips/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2606,7 +2714,13 @@
           "category": "temple",
           "blurb": "A Jain temple dedicated to Lord Mahaveer Swamy located in Kurnool district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mahaveer-swamy-temple.jpg",
+            "credit": "myadhyatm.com",
+            "page": "https://myadhyatm.com/shri-mahaveer-swami-jain-shwetamber-mandir-mahaveer-jain-temple-mahaveer-colonyadonikurnoolandhra-pradesh/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2703,7 +2817,13 @@
           "category": "lake",
           "blurb": "reservoir in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/cumbum-tank.jpg",
+            "credit": "thehindu.com",
+            "page": "https://www.thehindu.com/news/national/andhra-pradesh/Cumbum-tank-a-big-draw-in-Prakasam/article15001961.ece",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q34882049",
           "wikiTitle": null,
           "links": {
@@ -2726,7 +2846,13 @@
           "category": "other",
           "blurb": "village in Porumamilla mandal, YSR district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/markapuram.jpg",
+            "credit": "andhrajyothy.com",
+            "page": "https://www.andhrajyothy.com/2024/andhra-pradesh/prakasam/formation-of-markapuram-district-is-possible-only-with-tdp-1243715.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q12938324",
           "wikiTitle": null,
           "links": {
@@ -2778,7 +2904,13 @@
           "category": "other",
           "blurb": "The Poola Subbaiah Veligonda Project, also referred to as Veligonda Project, is an irrigation project located in Markapur, Markapuram district in Andhra Pradesh, India. When completed, the project will provide irrigational facilities to 447,000 acres and drinking water to 1.5 million people in 30 Mandals of fluoride and drought affected areas in Markapuram district, Nellore district and Kadapa district by diverting 43.5 TMC of floodwater from the Krishna River from foreshore of Srisailam Reservoir near Kollamvagu and proposed to store in Nallamalasagar Reservoir. The water for the project is drawn through two 18.8 km long tunnels across Nallamala hills. The project has been renamed to the \"Poola Subbaiah Veligonda Project\". It displaces around 20,946 families. The oustees have protested fo",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/veligonda-project.jpg",
+            "credit": "telugu.samayam.com",
+            "page": "https://telugu.samayam.com/andhra-pradesh/guntur/veligonda-project-marks-a-new-chapter-in-markapuram-development-minister-atchannaidu/articleshow/133644574.cms",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q19899139",
           "wikiTitle": "Poola Subbaiah Veligonda Project",
           "links": {
@@ -2933,7 +3065,13 @@
           "category": "cave",
           "blurb": "Cave series in Nandyala District, Andhra Pradesh",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/billa-surgam-caves.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=jO1xoz7Txbo",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q132195412",
           "wikiTitle": null,
           "links": {
@@ -2956,7 +3094,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Garuda Nandi, located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/garuda-nandi.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=o7XsTUUdTIk",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -2979,7 +3123,13 @@
           "category": "temple",
           "blurb": "An ancient temple dedicated to Goddess Ista Kameswari located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ista-kameswari-temple.jpg",
+            "credit": "tripadvisor.in",
+            "page": "https://www.tripadvisor.in/Attraction_Review-g2068870-d13002350-Reviews-Ista_Kameswari_Temple-Srisailam_Andhra_Pradesh.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3031,7 +3181,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Krishna Nandi, located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/krishna-nandi.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=82OGitm8Zcc",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3083,7 +3239,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Naga Nandi (Snake Nandi), located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/naga-nandi.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=kYeozEn1kmA",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3135,7 +3297,13 @@
           "category": "temple",
           "blurb": "Nandavaram is a village in the Banaganapalle mandal, Nandyal district of Andhra Pradesh, India.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nandavaram-chowdeswari-devi-temple.jpg",
+            "credit": "temples.bio",
+            "page": "https://www.temples.bio/temples/sri-chowdeswari-devi-temple-nandavaram-banaganapalli-nandyal",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6963201",
           "wikiTitle": "Nandavaram",
           "links": {
@@ -3158,7 +3326,13 @@
           "category": "other",
           "blurb": "A sacred site near Srisailam in Nandyal district where two streams - Paladhara and Panchadhara - flow, associated with Sage Agastya's penance.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/paladhara-panchadhara.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=o1Oxql0qcXU",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3181,7 +3355,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Prathama Nandi, located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/prathama-nandi.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=Erm210Nk7d0",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3233,7 +3413,13 @@
           "category": "other",
           "blurb": "A ropeway at Patalaganga, a sacred site near Srisailam in Nandyal district where pilgrims bathe in the holy waters before visiting the temple.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/patalaganga-ropeway.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=qJ0ftzwjhRg",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3256,7 +3442,13 @@
           "category": "temple",
           "blurb": "An ancient Ganesha temple near Srisailam in Nandyal district, believed to be the witness (Sakshi) to Lord Shiva's marriage with Goddess Parvati.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sakshi-ganapathi-temple.webp",
+            "credit": "yatrigo.com",
+            "page": "https://www.yatrigo.com/locations/srisailam/sakshi-ganapathi-temple-srisailam",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3279,7 +3471,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Shiva Nandi, located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/shiva-nandi.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=caidID4a2BI",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3302,7 +3500,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Soma Nandi, located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/soma-nandi.jpg",
+            "credit": "hindugallery.com",
+            "page": "https://hindugallery.com/nava-nandi-temples-nandyal/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3383,7 +3587,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Surya Nandi, located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/surya-nandi.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=ItlG76S4MgI",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3406,7 +3616,13 @@
           "category": "other",
           "blurb": "One of the eleven Nandi shrines around Srisailam, dedicated to Vinayaka Nandi (Ganesha), located in Nandyal district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/vinayaka-nandi.jpg",
+            "credit": "hindugallery.com",
+            "page": "https://hindugallery.com/nava-nandi-temples-nandyal/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3503,7 +3719,13 @@
           "category": "museum",
           "blurb": null,
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/bapu-museum.webp",
+            "credit": "eindiatourism.in",
+            "page": "https://eindiatourism.in/bapu-museum-vijaywada/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3670,7 +3892,13 @@
           "category": "cave",
           "blurb": "building in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mogalarajapuram-caves.jpg",
+            "credit": "indiavideo.org",
+            "page": "https://www.indiavideo.org/andhrapradesh/travel/mogalarajapuram-caves-vijayawada-2289.php",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q17986838",
           "wikiTitle": null,
           "links": {
@@ -3722,7 +3950,13 @@
           "category": "hill",
           "blurb": "A sacred ghat on the banks of the Krishna River in NTR district (Vijayawada), where devotees take holy dips during Purnami (full moon) days.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/punnami-ghat.webp",
+            "credit": "thehansindia.com",
+            "page": "https://www.thehansindia.com/andhra-pradesh/krishna-floods-boating-activity-halted-punnami-ghat-wears-deserted-look-568447",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -3979,7 +4213,13 @@
           "category": "hill",
           "blurb": "village in Seethampeta mandal, Parvathipuram Manyam district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/adali-view-point.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=_gLXDy9zkT0",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q15688547",
           "wikiTitle": null,
           "links": {
@@ -4002,7 +4242,13 @@
           "category": "other",
           "blurb": "An ITDA Park located in Parvathipuram Manyam district, Andhra Pradesh, serving as a recreational park developed by the Integrated Tribal Development Agency.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/itda-park.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=gLheur2PG3g",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4025,7 +4271,13 @@
           "category": "temple",
           "blurb": "An ancient Shiva temple in Parvathipuram Manyam district, Andhra Pradesh, dedicated to Lord Shiva as Kaasi Visweswara.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/kaasi-visweswara-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=pnhTilE6eDw",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4077,7 +4329,13 @@
           "category": "other",
           "blurb": "A scenic waterfall located in Parvathipuram Manyam district, Andhra Pradesh, amidst lush green forests.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/moganali-waterfalls.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=azZZm4UxmtU",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4100,7 +4358,13 @@
           "category": "temple",
           "blurb": "Sambara is a village and panchayat in Makkuva mandal of Parvathipuram Manyam district in Andhra Pradesh, India.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sambara-polamamba-temple.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=ZI1HxKmhnlA",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q7409004",
           "wikiTitle": "Sambara, Parvathipuram Manyam district",
           "links": {
@@ -4152,7 +4416,13 @@
           "category": "other",
           "blurb": "village in Salur mandal, Parvathipuram Manyam district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/thonam-waterfalls.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=T0Us3DCTHRc",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q12999443",
           "wikiTitle": null,
           "links": {
@@ -4204,7 +4474,13 @@
           "category": "temple",
           "blurb": "An ancient Lord Venkateswara temple located in Thotapalli, Parvathipuram Manyam district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/thotapalli-venkateswara-temple.jpg",
+            "credit": "instagram.com",
+            "page": "https://www.instagram.com/popular/thotapalli-venkateswara-swamy-temple/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4243,7 +4519,13 @@
           "category": "hill",
           "blurb": "village in Maredumilli mandal, Polavaram district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/gudisa-hill-station.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=h3jxC3SKCe0",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q12995695",
           "wikiTitle": null,
           "links": {
@@ -4295,7 +4577,13 @@
           "category": "other",
           "blurb": "A scenic hill range along the Godavari River in East Godavari and Alluri Sitharama Raju districts, Andhra Pradesh, famous for boat cruises through the Papi Hills gorge.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/papikondalu.webp",
+            "credit": "andhrajyothy.com",
+            "page": "https://www.andhrajyothy.com/2026/andhra-pradesh/papikondalu-boat-services-suspended-technical-issue-halts-tourism-in-polavaram-safety-inspection-ordered-1532872.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4363,7 +4651,13 @@
           "category": "other",
           "blurb": "village in Prakasam district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/gundamala-backwaters.jpg",
+            "credit": "roughguides.com",
+            "page": "https://www.roughguides.com/articles/andhra-pradesh-indias-unknown-backwaters-destination/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q25564063",
           "wikiTitle": null,
           "links": {
@@ -4547,7 +4841,13 @@
           "category": "temple",
           "blurb": "Vaishnavite temple in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sri-ranganathaswamy-temple.jpg",
+            "credit": "tripadvisor.com.br",
+            "page": "https://www.tripadvisor.com.br/Attraction_Review-g1457560-d3705293-Reviews-Sri_Ranganathaswamy_Temple-Nellore_Nellore_District_Andhra_Pradesh.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q7586229",
           "wikiTitle": null,
           "links": {
@@ -4673,7 +4973,13 @@
           "category": "other",
           "blurb": "A village in Sri Sathya Sai district, Andhra Pradesh, known for its rural charm and cultural significance in the Rayalaseema region.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/nimmalakunta.jpg",
+            "credit": "nimmalakuntaleatherpuppetrycraft.com",
+            "page": "https://www.nimmalakuntaleatherpuppetrycraft.com/gallery.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4754,7 +5060,13 @@
           "category": "other",
           "blurb": "One of the oldest and largest banyan trees in the world, located in Sri Sathya Sai district, Andhra Pradesh, covering several acres with its expansive canopy.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/timmamma-marrimanu.jpg",
+            "credit": "thehansindia.com",
+            "page": "https://www.thehansindia.com/andhra-pradesh/timmamma-marrimanu-in-kadiri-mandal-a-botanical-marvel-546504",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -4822,7 +5134,13 @@
           "category": "craft",
           "blurb": "village in Saravakota mandal, Srikakulam district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/budithi-brassware.jpg",
+            "credit": "dsource.in",
+            "page": "https://www.dsource.in/gallery/budithi-brassware-srikakulam-andhra-pradesh",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q13004114",
           "wikiTitle": null,
           "links": {
@@ -5035,7 +5353,13 @@
           "category": "waterfall",
           "blurb": "A sacred waterfall and temple at the foothills of Tirumala in Tirupati district, dedicated to Lord Shiva as Kapileswara, with a natural waterfall cascading into a temple tank.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/japali-theertham.webp",
+            "credit": "tirupatihelps.com",
+            "page": "https://www.tirupatihelps.com/japali-theertham-a-sacred-lord-hanuman-in-tirumala/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5087,7 +5411,13 @@
           "category": "other",
           "blurb": "village in Chandragiri mandal, Tirupati district, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mamandur-forest-treks.webp",
+            "credit": "deccanchronicle.com",
+            "page": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mamandur-forest-treks-offers-blend-of-nature-history-and-adventure-1961651",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q13006166",
           "wikiTitle": null,
           "links": {
@@ -5168,7 +5498,13 @@
           "category": "museum",
           "blurb": "Science museum and educational center in Tirupati, Andhra Pradesh, India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/regional-science-centre.jpg",
+            "credit": "tripadvisor.in",
+            "page": "https://www.tripadvisor.in/Attraction_Review-g297587-d5123376-Reviews-Regional_Science_Centre-Tirupati_Chittoor_District_Andhra_Pradesh.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q133871678",
           "wikiTitle": null,
           "links": {
@@ -5191,7 +5527,13 @@
           "category": "other",
           "blurb": "A sacred waterfall and temple dedicated to Lord Shiva located in Chittoor district, Andhra Pradesh, about 45 km from Tirupati.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sadasiva-kona-waterfalls.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=Th-MPLGyzIM",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5214,7 +5556,13 @@
           "category": "wildlife",
           "blurb": "A biosphere reserve in the Eastern Ghats of Andhra Pradesh, covering parts of Chittoor and Kadapa districts, known for its rich biodiversity and the endangered Slender Loris.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/seshachalam-biosphere-reserve.webp",
+            "credit": "vajiramandravi.com",
+            "page": "https://vajiramandravi.com/current-affairs/seshachalam-hills-biosphere-reserve/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5266,7 +5614,13 @@
           "category": "temple",
           "blurb": "A Hindu temple dedicated to Lord Shiva located in Tirupati district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/sri-kriva-manikya-swamy-temple.png",
+            "credit": "tirupatitirumalainfo.com",
+            "page": "https://tirupatitirumalainfo.com/sri-kariya-manikya-swamy-temple-nagari/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -5987,7 +6341,13 @@
           "category": "temple",
           "blurb": "A famous temple dedicated to Goddess Pydithalli Ammavaru in Vizianagaram city, Andhra Pradesh, known for its annual idol procession during Vijayadashami.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/pydithalli-ammavaru-temple.webp",
+            "credit": "telugu.news18.com",
+            "page": "https://telugu.news18.com/photogallery/andhra-pradesh/visakhapatnam-pyditalli-ammavari-utsavalu-at-vizianagaram-day-second-first-day-thollella-sambaram-very-grand-ngs-1466058.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6039,7 +6399,13 @@
           "category": "other",
           "blurb": "An ancient Rama temple located in Vizianagaram district, Andhra Pradesh, known for its historical and religious significance.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/ramatheertham.webp",
+            "credit": "ourtemples.info",
+            "page": "https://ourtemples.info/temple/sri-rama-temple-ramalayam-ramatheertham-vizianagaram-andhra-pradesh-535218/",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6165,7 +6531,13 @@
           "category": "temple",
           "blurb": "A Hindu temple dedicated to Goddess Mavullamma (Goddess Shakti) located in Bhimavaram, West Godavari district, Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/mavullamma-temple.jpg",
+            "credit": "andhrajyothy.com",
+            "page": "https://www.andhrajyothy.com/2021/andhra-pradesh/west-godavari/mavullamma-temple-re-open-wednesday-onwards-at-west-godavari-distngtsandhrapradesh-569221.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6188,7 +6560,13 @@
           "category": "beach",
           "blurb": "lighthouse in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/narsapur-crochet-cluster.webp",
+            "credit": "dir.indiamart.com",
+            "page": "https://dir.indiamart.com/west-godavari/crochet-tablecloth.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q57518490",
           "wikiTitle": null,
           "links": {
@@ -6211,7 +6589,13 @@
           "category": "beach",
           "blurb": "lighthouse in India",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/narsapur-lighthouse.jpg",
+            "credit": "sea-seek.com",
+            "page": "https://www.sea-seek.com/lighthouses/asia/india/andhra-pradesh/narasapur-point",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q57518490",
           "wikiTitle": null,
           "links": {
@@ -6291,7 +6675,13 @@
           "category": "other",
           "blurb": "A Godavari river backwater point near Narasapuram in West Godavari district, Andhra Pradesh, popular for its scenic views.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/valandhar-revu.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=wq1Unbus_Jg",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6358,7 +6748,13 @@
           "category": "other",
           "blurb": "A temple dedicated to Brahmamgari, a 17th century saint and prophet from YSR Kadapa district, Andhra Pradesh, known for his prophetic writings (Kalagnanam).",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/brahmamgari-matam.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=PdFuIn7LAXU",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q6965517",
           "wikiTitle": "Brahmamgari Matham",
           "links": {
@@ -6381,7 +6777,13 @@
           "category": "other",
           "blurb": "A historic temple town in YSR Kadapa district, Andhra Pradesh, famous for the Sri Lakshmi Venkateswara Swamy Temple, considered the threshold (Devuni Kadapa) to Tirumala.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/devuni-kadapa.jpg",
+            "credit": "famousindiantouristplaces.blogspot.com",
+            "page": "https://famousindiantouristplaces.blogspot.com/2011/07/kadapa-andhra-pradesh.html",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q19891318",
           "wikiTitle": "Devuni Kadapa",
           "links": {
@@ -6404,7 +6806,13 @@
           "category": "other",
           "blurb": "A village in YSR Kadapa district, Andhra Pradesh, known for its historical and cultural significance in the Rayalaseema region.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/gandi.jpg",
+            "credit": "timesofindia.indiatimes.com",
+            "page": "https://timesofindia.indiatimes.com/city/vijayawada/gandi-veeranjaneya-temple-in-kadapa-district-gets-28-crore-facelift/articleshow/131045766.cms",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": null,
           "wikiTitle": null,
           "links": {
@@ -6456,7 +6864,13 @@
           "category": "craft",
           "blurb": "A village in YSR Kadapa district famous for handloom sarees, particularly Madhavaram silk sarees, a traditional handloom craft of Andhra Pradesh.",
           "blurbTe": null,
-          "photo": null,
+          "photo": {
+            "src": "assets/photos/madhavaram-handloom-village.jpg",
+            "credit": "youtube.com",
+            "page": "https://www.youtube.com/watch?v=Aw4spk7uJAY",
+            "license": null,
+            "source": "web-image"
+          },
           "wikidata": "Q13006125",
           "wikiTitle": "Madhavaram, Annamayya",
           "links": {
