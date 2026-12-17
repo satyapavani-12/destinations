@@ -1,0 +1,323 @@
+/* Standalone informational pages — shares the atlas palette from styles.css */
+
+html,
+body.page {
+  height: auto;
+  min-height: 100%;
+}
+
+body.page {
+  overflow-x: hidden;
+  overflow-y: auto;
+  background:
+    radial-gradient(90% 60% at 50% -10%, rgba(234, 180, 95, 0.12), transparent 60%),
+    radial-gradient(70% 50% at 100% 100%, rgba(76, 181, 167, 0.1), transparent 65%),
+    var(--ink-900);
+  line-height: 1.6;
+}
+
+.site-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 22px 10px;
+}
+
+.site-head .brand {
+  color: var(--text);
+}
+
+.site-head .brand-title {
+  font-size: 18px;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  color: var(--text-dim);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 140ms ease, background 140ms ease, border-color 140ms ease;
+}
+
+.site-nav a:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--sand-bright);
+  border-color: rgba(234, 180, 95, 0.35);
+  background: var(--sand-soft);
+}
+
+.page-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 26px 22px 64px;
+}
+
+.page-hero {
+  margin: 0 0 26px;
+}
+
+.page-eyebrow {
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sand);
+  font-weight: 600;
+}
+
+.page-title {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(32px, 5vw, 46px);
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+
+.page-lead {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 16px;
+  color: var(--text-dim);
+}
+
+.page-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  backdrop-filter: blur(14px);
+  padding: clamp(22px, 4vw, 38px);
+  box-shadow: var(--shadow);
+}
+
+.page-card + .page-card {
+  margin-top: 18px;
+}
+
+.page-card h2 {
+  margin: 30px 0 10px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 23px;
+  letter-spacing: 0.01em;
+  color: var(--text);
+}
+
+.page-card h2:first-child {
+  margin-top: 0;
+}
+
+.page-card h3 {
+  margin: 22px 0 8px;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sand-bright);
+}
+
+.page-card p {
+  margin: 0 0 14px;
+  color: var(--text-dim);
+  max-width: 72ch;
+}
+
+.page-card p:last-child {
+  margin-bottom: 0;
+}
+
+.page-card ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  color: var(--text-dim);
+  max-width: 72ch;
+}
+
+.page-card li {
+  margin: 6px 0;
+}
+
+.page-card a {
+  color: var(--sand-bright);
+  text-decoration-color: rgba(234, 180, 95, 0.4);
+  text-underline-offset: 3px;
+}
+
+.page-card a:hover {
+  color: #ffe1b4;
+}
+
+.page-card strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.page-meta {
+  margin: 0 0 18px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+.contact-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 6px 0 22px;
+  padding: 20px 22px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(234, 180, 95, 0.35);
+  background: var(--sand-soft);
+}
+
+.contact-box-label {
+  margin: 0 0 4px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sand);
+  font-weight: 600;
+}
+
+.contact-mail {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(21px, 3.4vw, 28px);
+  color: var(--text);
+  word-break: break-word;
+}
+
+.contact-mail a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.contact-mail a:hover {
+  color: var(--sand-bright);
+}
+
+.btn-sand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(234, 180, 95, 0.55);
+  background: linear-gradient(140deg, var(--sand-bright), var(--sand));
+  color: #201608 !important;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.btn-sand:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px -12px rgba(234, 180, 95, 0.8);
+}
+
+.page-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.page-link-card {
+  display: block;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.03);
+  text-decoration: none;
+  transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+
+.page-link-card:hover {
+  border-color: rgba(234, 180, 95, 0.45);
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-1px);
+}
+
+.page-link-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.page-link-desc {
+  display: block;
+  font-size: 12px;
+  color: var(--text-faint);
+  line-height: 1.45;
+}
+
+.site-foot {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 22px 34px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.site-foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+
+.site-foot a {
+  color: var(--text-dim);
+  text-decoration: none;
+}
+
+.site-foot a:hover {
+  color: var(--sand-bright);
+}
+
+@media (max-width: 620px) {
+  .site-head {
+    padding: 18px 16px 6px;
+  }
+
+  .site-nav a {
+    padding: 6px 10px;
+    font-size: 12.5px;
+  }
+
+  .page-shell {
+    padding: 18px 16px 44px;
+  }
+
+  .site-foot {
+    padding: 18px 16px 28px;
+  }
+}
