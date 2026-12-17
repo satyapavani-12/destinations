@@ -234,6 +234,12 @@
     "photoCredit": "Nehareddy17, CC0",
     "blurb": "Konda Reddy Fort, also known as Kondareddy Buruju, is a historic Vijayanagara-era watchtower fort in Kurnool, Andhra Pradesh, offering panoramic views of the city."
   },
+  "adoni-fort": {
+    "nameTe": "ఆదోని కోట",
+    "coords": [77.2772899, 15.6473309],
+    "precision": "exact",
+    "blurb": "Adoni Fort is a historic hilltop fort in Adoni, Kurnool district, Andhra Pradesh. Built in the 16th century, it features massive stone walls and gates and was an important stronghold in the region."
+  },
   "mahaveer-swamy-temple": {
     "coords": [78.45104, 15.61637],
     "precision": "exact",

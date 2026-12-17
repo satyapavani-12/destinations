@@ -2491,16 +2491,16 @@
           "id": "adoni-fort",
           "index": 1,
           "name": "Adoni Fort",
-          "nameTe": "ఆదోని",
+          "nameTe": "ఆదోని కోట",
           "districtId": "kurnool",
           "coords": [
-            77.28,
-            15.63
+            77.2772899,
+            15.6473309
           ],
           "precision": "exact",
-          "coordsSource": "wikidata",
+          "coordsSource": "google-maps",
           "category": "fort",
-          "blurb": "Adoni or Adavani is a city in the Kurnool district in the Indian state of Andhra Pradesh. It is a municipality and the headquarters of Adoni Urban mandal, Adoni Rural mandal which administered under the Adoni revenue division. In the 2011 census of India, Adoni had a population of 166,345, making it the 16th most populous city in the state with an urban agglomeration population of 184,625.",
+          "blurb": "Adoni Fort is a historic hilltop fort in Adoni, Kurnool district, Andhra Pradesh. Built in the 16th century, it features massive stone walls and gates and was an important stronghold in the region.",
           "blurbTe": null,
           "photo": {
             "src": "assets/photos/adoni-fort.jpg",
