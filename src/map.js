@@ -751,7 +751,7 @@ export function createMap({ districts, outline, places, state = "ap", skipIntro 
     }
     whenReady(() => {
       // Telangana needs slightly closer 3D zoom than Andhra Pradesh.
-      const zoom3D = state === "ts" ? 15 : 14;
+      const zoom3D = state === "ts" ? 16 : 14;
       const options = {
         center: [lng, lat],
         zoom: zoom3D,
