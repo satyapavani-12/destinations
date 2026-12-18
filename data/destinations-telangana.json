@@ -866,11 +866,11 @@
           "nameTe": "గోల్కొండ",
           "districtId": "hyderabad",
           "coords": [
-            78.404169444,
-            17.383336111
+            78.4010522,
+            17.3833091
           ],
           "precision": "exact",
-          "coordsSource": "wikidata",
+          "coordsSource": "google-maps",
           "category": "fort",
           "blurb": "Golconda or Muhammadnagar is a fortified citadel and ruined city located on the western outskirts of Hyderabad, Telangana, India. The fort was initially built by Kakatiya ruler Pratāparudra in the 11th century out of mud walls, and was expanded into the current stone citadel by the Qutb Shahs. It was ceded to the Bahmani Kings from Musunuri Nayakas during the reign of Bahmani Sultan Mohammed Shah I, during the first Bahmani–Vijayanagara War. Following the death of Sultan Mahmood Shah, the Sultanate disintegrated and Sultan Quli, who had been appointed as the Governor of Hyderabad by the Bahmani Kings, fortified the city and made it the capital of the Sultanate of Golconda. Because of the vicinity of diamond mines, especially Kollur Mine, Golconda flourished as a trade centre of large diamo",
           "blurbTe": null,
@@ -3958,11 +3958,11 @@
           "nameTe": "నర్సాపూర్",
           "districtId": "medak",
           "coords": [
-            78.282777777,
-            17.738611111
+            78.3019331,
+            17.7194328
           ],
           "precision": "exact",
-          "coordsSource": "wikidata",
+          "coordsSource": "google-maps",
           "category": "other",
           "blurb": "village in Narsapur mandalam of Medak district, Telangana",
           "blurbTe": null,

@@ -697,9 +697,12 @@ a {
   border: 1px solid rgba(234, 180, 95, 0.42);
   background: var(--sand-soft);
   color: var(--sand-bright);
+  font-family: var(--font-ui);
   font-size: 12.5px;
+  line-height: 1.5;
   text-decoration: none;
-  transition: background 150ms ease, border-color 150ms ease;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
 }
 
 .action:hover {
@@ -714,6 +717,21 @@ a {
 
 .action-ghost:hover {
   background: rgba(255, 255, 255, 0.06);
+}
+
+.action-3d {
+  border-color: transparent;
+  background: linear-gradient(140deg, var(--sand-bright), var(--sand));
+  color: #201608;
+  font-weight: 600;
+  font-size: 12.5px;
+  line-height: 1.5;
+  box-shadow: 0 6px 16px -8px rgba(234, 180, 95, 0.7);
+}
+
+.action-3d:hover {
+  background: linear-gradient(140deg, #ffe0a6, var(--sand-bright));
+  transform: translateY(-1px);
 }
 
 .credit {

@@ -31,6 +31,7 @@ export const STRINGS = {
     place: "destination",
     searchNoResults: "No destination matches that search",
     showAll: "Show all",
+    view3d: "3D View",
   },
   te: {
     brand: "ఆంధ్రప్రదేశ్",
@@ -63,6 +64,7 @@ export const STRINGS = {
     place: "ప్రదేశం",
     searchNoResults: "ఈ శోధనకు ప్రదేశం లేదు",
     showAll: "అన్నీ చూపించు",
+    view3d: "3D దర్శనం",
   },
 };
 

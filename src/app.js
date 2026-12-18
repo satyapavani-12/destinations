@@ -279,6 +279,12 @@ async function boot() {
     return;
   }
 
+  // --------------------------------------------------------------- 3D view
+  $("place-3d")?.addEventListener("click", () => {
+    const place = currentPlaceId ? ui.getPlace(currentPlaceId) : null;
+    if (place) mapApi.flyToPlace3D(place);
+  });
+
   // ------------------------------------------------------------- routing
   let currentPlaceId = null;
   let currentDistrictId = null;

@@ -39,6 +39,16 @@ export const CATEGORY_GLYPHS = {
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const SKY_BASE = {
+  "sky-color": "#0a141b",
+  "horizon-color": "#2b3f47",
+  "fog-color": "#0a141b",
+  "sky-horizon-blend": 0.6,
+  "horizon-fog-blend": 0.5,
+  "fog-ground-blend": 0.4,
+  "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 4, 0.9, 8, 0.4, 12, 0],
+};
+
 function buildStyle({ districts, outline, places }) {
   // District names are drawn from their polylabel anchor points (computed in
   // tools/districts.mjs) so coastal districts do not label themselves in the sea.
@@ -105,15 +115,7 @@ function buildStyle({ districts, outline, places }) {
         clusterMaxZoom: 9,
       },
     },
-    sky: {
-      "sky-color": "#0a141b",
-      "horizon-color": "#2b3f47",
-      "fog-color": "#0a141b",
-      "sky-horizon-blend": 0.6,
-      "horizon-fog-blend": 0.5,
-      "fog-ground-blend": 0.4,
-      "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 4, 0.9, 8, 0.4, 12, 0],
-    },
+    sky: { ...SKY_BASE },
     layers: [
       { id: "bg", type: "background", paint: { "background-color": "#071115" } },
 
@@ -251,20 +253,26 @@ function buildStyle({ districts, outline, places }) {
         "source-layer": "building",
         minzoom: 13.5,
         paint: {
+          // Warm sandstone / stone tones so buildings look like real structures
+          // instead of crude black boxes when the camera gets close.
           "fill-extrusion-color": [
             "interpolate",
             ["linear"],
             ["coalesce", ["get", "render_height"], 8],
             0,
-            "#182329",
+            "#d9c099",
+            20,
+            "#e3cfa8",
             60,
-            "#2b3a41",
-            200,
-            "#41525a",
+            "#c8a97f",
+            120,
+            "#b59168",
+            300,
+            "#8d6e63",
           ],
           "fill-extrusion-height": ["coalesce", ["get", "render_height"], 8],
           "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
-          "fill-extrusion-opacity": 0.88,
+          "fill-extrusion-opacity": 0.92,
         },
       },
 
@@ -323,8 +331,32 @@ function buildStyle({ districts, outline, places }) {
         filter: ["!", ["has", "point_count"]],
         paint: {
           "circle-color": ["get", "color"],
-          "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 8, 14, 18],
-          "circle-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.16, 14, 0.1],
+          // Dots grow up to zoom 14, then shrink past it so they don't overwhelm
+          // the 3D close-up view of buildings.
+          "circle-radius": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            9,
+            8,
+            12,
+            14,
+            14,
+            10,
+            18,
+            4,
+          ],
+          "circle-opacity": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            9,
+            0.16,
+            14,
+            0.12,
+            18,
+            0.05,
+          ],
         },
       },
       {
@@ -334,7 +366,19 @@ function buildStyle({ districts, outline, places }) {
         filter: ["!", ["has", "point_count"]],
         paint: {
           "circle-color": ["get", "color"],
-          "circle-radius": ["interpolate", ["linear"], ["zoom"], 8.5, 3.2, 14, 6.5],
+          "circle-radius": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            8.5,
+            3,
+            12,
+            4.5,
+            14,
+            3,
+            18,
+            1.5,
+          ],
           "circle-stroke-color": "rgba(7,12,16,0.9)",
           "circle-stroke-width": 1.2,
         },
@@ -346,7 +390,19 @@ function buildStyle({ districts, outline, places }) {
         filter: ["==", ["get", "id"], ""],
         paint: {
           "circle-color": "#f6cd8a",
-          "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 6, 14, 13],
+          "circle-radius": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            9,
+            6,
+            12,
+            10,
+            14,
+            7,
+            18,
+            3,
+          ],
           "circle-stroke-color": "#ffffff",
           "circle-stroke-width": 2,
           "circle-opacity": 1,
@@ -424,6 +480,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
   let hoveredDistrictId = null;
   let styleReady = false;
   let pendingMode = null;
+  let currentMode = "satellite";
 
   const placeLayerIds = ["places-halo", "places-dot", "places-label"];
 
@@ -544,6 +601,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
 
   function setMode(mode) {
     const nextMode = modes[mode] ? mode : "satellite";
+    currentMode = nextMode;
     if (!styleReady) {
       pendingMode = nextMode;
       return;
@@ -680,6 +738,30 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     });
   }
 
+  // Fly to a place with a dramatic low-angle 3D camera so buildings stand out.
+  // Centers exactly on the landmark coordinates with a steep pitch for a
+  // dramatic "building pops up" 3D view.
+  function flyToPlace3D(place) {
+    if (!place?.coords) return;
+    const [lng, lat] = place.coords;
+    // Guard against malformed coords: must be two finite numbers [lng, lat].
+    if (typeof lng !== "number" || typeof lat !== "number" || !isFinite(lng) || !isFinite(lat)) {
+      console.warn(`flyToPlace3D: invalid coords for ${place.id}:`, place.coords);
+      return;
+    }
+    whenReady(() => {
+      const options = {
+        center: [lng, lat],
+        // Closer zoom + steeper pitch for a dramatic "building pops up" 3D view.
+        zoom: place.precision === "exact" ? 15.2 : 14.2,
+        pitch: place.precision === "exact" ? 68 : 62,
+        bearing: -20,
+      };
+      if (reducedMotion) map.jumpTo(options);
+      else map.flyTo({ ...options, duration: 2600, curve: 1.55, essential: true });
+    });
+  }
+
   function flyToDistrict(districtId) {
     const feature = districts.features.find((f) => f.properties.id === districtId);
     if (!feature) return false;
@@ -780,6 +862,8 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     setPlaceFilter,
     setSelectedPlace,
     fitToPlaces,
+    flyToPlace,
+    flyToPlace3D,
     getLanguage: () => lang,
   };
 }
