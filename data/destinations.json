@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-16T08:23:07.648Z",
   "meta": {
     "districtCount": 28,
-    "total": 228,
+    "total": 230,
     "visitedSeed": 109,
     "scoreTotal": 228,
     "photos": 157,
@@ -2574,7 +2574,7 @@
       "index": 13,
       "name": "Kurnool",
       "nameTe": "కర్నూలు",
-      "count": 6,
+      "count": 8,
       "hasPolygon": true,
       "polygonId": "kurnool",
       "parentId": null,
@@ -2754,6 +2754,64 @@
           "wikiTitle": "Orvakal",
           "links": {
             "wikipedia": "https://en.wikipedia.org/wiki/Orvakal"
+          },
+          "inPolygon": true
+        },
+        {
+          "id": "jagannatha-gattu-hill",
+          "index": 7,
+          "name": "Jagannatha Gattu Hill",
+          "nameTe": "జగన్నాథ గట్టు",
+          "districtId": "kurnool",
+          "coords": [
+            78.0323143,
+            15.7646544
+          ],
+          "precision": "exact",
+          "coordsSource": "google-maps",
+          "category": "hill",
+          "blurb": "A rocky hilltop shrine near Dinnedevarapadu on the outskirts of Kurnool, crowned by the Sri Rupala Sangameswara Swamy Temple and a towering Abhayanjaneya statue, with sweeping views over the city and surrounding plains.",
+          "blurbTe": null,
+          "photo": {
+            "src": "assets/photos/jagannatha-gattu-hill.jpg",
+            "credit": "Google Maps",
+            "page": "https://www.google.com/maps/place/Jagannatha+Gattu+Hill/@15.7646544,78.0323143,17z/data=!4m6!3m5!1s0x3bb5dd32c4483ee7:0xa1938aa26f20eae2!8m2!3d15.7646544!4d78.0323143!16s%2Fg%2F11p4_7rmsz",
+            "license": null,
+            "source": "web-image"
+          },
+          "wikidata": null,
+          "wikiTitle": null,
+          "links": {
+            "wikipedia": null
+          },
+          "inPolygon": true
+        },
+        {
+          "id": "jagannatha-gattu-cave-temple",
+          "index": 8,
+          "name": "Jagannatha Gattu Cave Temple",
+          "nameTe": "జగన్నాథ గట్టు గుహాలయం",
+          "districtId": "kurnool",
+          "coords": [
+            78.0347363,
+            15.7389947
+          ],
+          "precision": "exact",
+          "coordsSource": "google-maps",
+          "category": "temple",
+          "blurb": "An ancient rock-cut cave temple at Lakshmipuram, about 10 km from Kurnool, set among hills and a forested valley. The protected monument has shrines to Shiva and Lakshmi Jagannatha, a pillared temple tank at the foot of the hill and a stepped path up to the cave shrines.",
+          "blurbTe": null,
+          "photo": {
+            "src": "assets/photos/jagannatha-gattu-cave-temple.jpg",
+            "credit": "Google Maps",
+            "page": "https://www.google.com/maps/place/Jagannatha+Gattu+Cave+Temple/@15.7389947,78.0347363,17z/data=!4m6!3m5!1s0x3bb5dc0ec6760b8f:0x540faf2f23127a74!8m2!3d15.7389947!4d78.0347363!16s%2Fg%2F11c6s_v3vn",
+            "license": null,
+            "source": "web-image"
+          },
+          "wikidata": null,
+          "wikiTitle": null,
+          "links": {
+            "wikipedia": null
           },
           "inPolygon": true
         }

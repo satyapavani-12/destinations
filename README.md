@@ -1,6 +1,6 @@
 # Destinations 3D Explorer — Andhra Pradesh & Telangana
 
-An interactive, key-free 3D atlas of destinations across **Andhra Pradesh and Telangana**: choose a state from the top-middle dropdown, then explore every destination pinned on satellite terrain — **228 destinations across 28 district groups in Andhra Pradesh**, **235 across 33 districts in Telangana**, each with a real photograph and a short description. English and తెలుగు.
+An interactive, key-free 3D atlas of destinations across **Andhra Pradesh and Telangana**: choose a state from the top-middle dropdown, then explore every destination pinned on satellite terrain — **230 destinations across 28 district groups in Andhra Pradesh**, **235 across 33 districts in Telangana**, each with a real photograph and a short description. English and తెలుగు.
 
 Everything is static — plain HTML, CSS and ES modules. Open it on any static host;
 there is no build step, no server code and no API key.

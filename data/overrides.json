@@ -1345,5 +1345,29 @@
   "swarnagiri-venkateswara-temple": {
     "photo": "assets/photos/swarnagiri-venkateswara-temple.webp",
     "photoCredit": "ourtemples.info"
+  },
+  "jagannatha-gattu-hill": {
+    "nameTe": "జగన్నాథ గట్టు",
+    "coords": [
+      78.0323143,
+      15.7646544
+    ],
+    "precision": "exact",
+    "category": "hill",
+    "blurb": "A rocky hilltop shrine near Dinnedevarapadu on the outskirts of Kurnool, crowned by the Sri Rupala Sangameswara Swamy Temple and a towering Abhayanjaneya statue, with sweeping views over the city and surrounding plains.",
+    "photo": "assets/photos/jagannatha-gattu-hill.jpg",
+    "photoCredit": "Google Maps"
+  },
+  "jagannatha-gattu-cave-temple": {
+    "nameTe": "జగన్నాథ గట్టు గుహాలయం",
+    "coords": [
+      78.0347363,
+      15.7389947
+    ],
+    "precision": "exact",
+    "category": "temple",
+    "blurb": "An ancient rock-cut cave temple at Lakshmipuram, about 10 km from Kurnool, set among hills and a forested valley. The protected monument has shrines to Shiva and Lakshmi Jagannatha, a pillared temple tank at the foot of the hill and a stepped path up to the cave shrines.",
+    "photo": "assets/photos/jagannatha-gattu-cave-temple.jpg",
+    "photoCredit": "Google Maps"
   }
 }

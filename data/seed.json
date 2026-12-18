@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T08:45:37.215Z",
+  "generatedAt": "2026-12-18T05:41:07.866Z",
   "source": "locations.txt",
   "state": "ap",
   "meta": {
     "districtCount": 28,
-    "total": 228,
-    "declaredTotal": 228,
+    "total": 230,
+    "declaredTotal": 230,
     "visitedSeed": null,
     "scoreTotal": null,
     "warnings": []
@@ -615,8 +615,8 @@
       "id": "kurnool",
       "index": 13,
       "name": "Kurnool",
-      "declaredCount": 6,
-      "count": 6,
+      "declaredCount": 8,
+      "count": 8,
       "places": [
         {
           "id": "adoni-fort",
@@ -652,6 +652,18 @@
           "id": "orvakal-rock-garden",
           "index": 6,
           "name": "Orvakal Rock Garden",
+          "districtId": "kurnool"
+        },
+        {
+          "id": "jagannatha-gattu-hill",
+          "index": 7,
+          "name": "Jagannatha Gattu Hill",
+          "districtId": "kurnool"
+        },
+        {
+          "id": "jagannatha-gattu-cave-temple",
+          "index": 8,
+          "name": "Jagannatha Gattu Cave Temple",
           "districtId": "kurnool"
         }
       ]
