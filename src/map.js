@@ -752,13 +752,14 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     whenReady(() => {
       const options = {
         center: [lng, lat],
-        // Closer 3D zoom for a dramatic close-up on the landmark.
-        zoom: 17,
-        pitch: 72,
+        // Moderate 3D zoom — close enough to see the landmark but pulled back
+        // so the surrounding area stays in frame. Same for AP and Telangana.
+        zoom: 14,
+        pitch: 45,
         bearing: -20,
       };
       if (reducedMotion) map.jumpTo(options);
-      else map.flyTo({ ...options, duration: 2600, curve: 1.55, essential: true });
+      else map.flyTo({ ...options, duration: 2000, curve: 1.55 });
     });
   }
 
