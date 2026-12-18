@@ -647,7 +647,7 @@
       "index": 4,
       "name": "Hyderabad",
       "nameTe": "హైదరాబాదు",
-      "count": 24,
+      "count": 25,
       "hasPolygon": true,
       "polygonId": "hyderabad",
       "parentId": null,
@@ -1349,6 +1349,29 @@
           "wikiTitle": "Paigah Tombs",
           "links": {
             "wikipedia": "https://en.wikipedia.org/wiki/Paigah_Tombs"
+          },
+          "inPolygon": true
+        },
+        {
+          "id": "telangana-state-secretariat",
+          "index": 25,
+          "name": "Telangana State Secretariat",
+          "nameTe": null,
+          "districtId": "hyderabad",
+          "coords": [
+            78.4699238,
+            17.4098484
+          ],
+          "precision": "exact",
+          "coordsSource": "google-maps",
+          "category": "other",
+          "blurb": "Telangana State Secretariat is the administrative headquarters of the Government of Telangana, located in Hyderabad.",
+          "blurbTe": null,
+          "photo": null,
+          "wikidata": null,
+          "wikiTitle": "Telangana State Secretariat",
+          "links": {
+            "wikipedia": null
           },
           "inPolygon": true
         }
