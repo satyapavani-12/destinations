@@ -176,15 +176,6 @@ async function boot() {
     });
   }
 
-  // in-progress badge — shown only when Telangana is selected
-  const inProgressBadge = $("in-progress-badge");
-  function updateInProgressBadge() {
-    if (inProgressBadge) {
-      inProgressBadge.hidden = state !== "ts";
-    }
-  }
-  updateInProgressBadge();
-
   const ui = createUI({
     data,
     handlers: {
@@ -226,7 +217,6 @@ async function boot() {
         if (brandMark) {
           brandMark.textContent = state === "ts" ? "తెల" : "ఆం";
         }
-        updateInProgressBadge();
       },
     },
   });

@@ -2,8 +2,7 @@
 
 An interactive, key-free 3D atlas of destinations across **Andhra Pradesh and Telangana**: choose a state from the top-middle dropdown, then explore every destination pinned on satellite terrain — **230 destinations across 28 district groups in Andhra Pradesh**, **235 across 33 districts in Telangana**, each with a real photograph and a short description. English and తెలుగు.
 
-Everything is static — plain HTML, CSS and ES modules. Open it on any static host;
-there is no build step for the site itself, no server code and no API key.
+Everything is static — plain HTML, CSS and ES modules, plus static JSON data and images. Open it on any static host; there is no server code, runtime framework, bundler or API key. (`tools/build-dist.mjs` is only a packaging helper that copies the runtime files into `dist/` for Cloudflare deployment; it does not compile or transpile the site.)
 
 **Live site:** <https://attractions.eazyutils.com/>  
 **Repository:** <https://github.com/satyapavani-12/destinations>
@@ -20,7 +19,6 @@ there is no build step for the site itself, no server code and no API key.
 - **Deep links** — `#/place/araku-valley`, `#/district/alluri-sitarama-raju` (shareable, back button works).
 - **Telugu** — the toggle switches UI strings, place names, district names *and* map labels.
 - **Reduced motion and no-WebGL** — camera animations collapse to jumps when the OS asks for it, and a WebGL-less browser still gets the full district list.
-- **Telangana in progress** — an "In progress" badge appears in the header when Telangana is selected.
 - **Sponsor card** — a small EazyUtils card appears in the bottom-right at low zoom (`z <= 7`) and hides as you zoom into the map.
 - **Site information pages** — About, Contact (`hello@eazyutils.com`), Privacy Policy, Terms of Use and Disclaimer, linked from the desktop footer, the mobile district rail, and each page's header/footer. A **Follow on X** button links to <https://x.com/ajaymanimala>.
 

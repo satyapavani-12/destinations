@@ -252,27 +252,6 @@ a {
   color: var(--text);
 }
 
-/* in-progress badge — top right */
-.in-progress-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 2px 9px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: rgba(255, 255, 255, 0.08);
-  color: #ffb3b3;
-  font-size: 10.5px;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  margin-left: 8px;
-  white-space: nowrap;
-}
-
-.in-progress-badge[hidden] {
-  display: none !important;
-}
-
 .segmented {
   display: flex;
   padding: 3px;
