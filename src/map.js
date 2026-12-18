@@ -512,10 +512,11 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
   const modes = {
     satellite: {
       satellite: true,
-      water: false,
-      landcover: false,
-      hillshade: false,
-      buildings: false,
+      water: true,
+      landcover: true,
+      hillshade: true,
+      buildings: true,
+      exaggeration: 1.35,
       roads: "rgba(255,255,255,0.34)",
       background: "#071115",
     },
@@ -525,6 +526,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
       landcover: true,
       hillshade: true,
       buildings: false,
+      exaggeration: 1.55,
       roads: "#5d737c",
       background: "#0a151a",
     },
@@ -534,6 +536,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
       landcover: false,
       hillshade: false,
       buildings: true,
+      exaggeration: 1.3,
       roads: "#7d949c",
       background: "#0b141a",
     },
@@ -561,7 +564,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     } else {
       map.setPaintProperty("roads", "line-opacity", 0.9);
     }
-    map.setTerrain({ source: "dem", exaggeration: nextMode === "terrain" ? 1.55 : 1.3 });
+    map.setTerrain({ source: "dem", exaggeration: config.exaggeration });
   }
 
   // ------------------------------------------------------------ districts
