@@ -752,9 +752,10 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     whenReady(() => {
       const options = {
         center: [lng, lat],
-        // Closer zoom + steeper pitch for a dramatic "building pops up" 3D view.
-        zoom: place.precision === "exact" ? 15.2 : 14.2,
-        pitch: place.precision === "exact" ? 68 : 62,
+        // 3D view always zooms close regardless of coordinate precision:
+        // precision matters for 2D context, but 3D is a dramatic close-up.
+        zoom: 15.2,
+        pitch: 68,
         bearing: -20,
       };
       if (reducedMotion) map.jumpTo(options);
