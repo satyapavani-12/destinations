@@ -87,6 +87,13 @@ function buildStyle({ districts, outline, places }) {
         tileSize: 256,
         maxzoom: 13,
       },
+      demHillshade: {
+        type: "raster-dem",
+        tiles: [DEM],
+        encoding: "terrarium",
+        tileSize: 256,
+        maxzoom: 13,
+      },
       districts: { type: "geojson", data: districts, promoteId: "id" },
       districtLabels: { type: "geojson", data: districtLabels },
       outline: { type: "geojson", data: outline },
@@ -151,7 +158,7 @@ function buildStyle({ districts, outline, places }) {
       {
         id: "hillshade",
         type: "hillshade",
-        source: "dem",
+        source: "demHillshade",
         paint: {
           "hillshade-exaggeration": 0.55,
           "hillshade-shadow-color": "#04080a",
@@ -416,6 +423,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
   let activeDistrictId = null;
   let hoveredDistrictId = null;
   let styleReady = false;
+  let pendingMode = null;
 
   const placeLayerIds = ["places-halo", "places-dot", "places-label"];
 
@@ -443,7 +451,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
 
   function setLanguage(next) {
     lang = next;
-    if (!map.isStyleLoaded()) return;
+    if (!styleReady) return;
     const pick = (base, alt) =>
       lang === "te"
         ? ["coalesce", ["get", alt], ["get", base]]
@@ -454,8 +462,8 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
 
   map.on("load", () => {
     styleReady = true;
-    map.setTerrain({ source: "dem", exaggeration: 1.35 });
-    setMode("satellite");
+    setLanguage(lang);
+    setMode(pendingMode ?? "satellite");
     if (skipIntro) {
       homeView({ animate: false });
       return;
@@ -532,8 +540,12 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
   };
 
   function setMode(mode) {
-    if (!map.isStyleLoaded()) return;
-    const config = modes[mode] ?? modes.satellite;
+    const nextMode = modes[mode] ? mode : "satellite";
+    if (!styleReady) {
+      pendingMode = nextMode;
+      return;
+    }
+    const config = modes[nextMode];
     const visibility = (id, visible) =>
       map.setLayoutProperty(id, "visibility", visible ? "visible" : "none");
 
@@ -549,7 +561,7 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     } else {
       map.setPaintProperty("roads", "line-opacity", 0.9);
     }
-    map.setTerrain({ source: "dem", exaggeration: mode === "terrain" ? 1.55 : 1.3 });
+    map.setTerrain({ source: "dem", exaggeration: nextMode === "terrain" ? 1.55 : 1.3 });
   }
 
   // ------------------------------------------------------------ districts
