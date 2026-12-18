@@ -450,7 +450,7 @@ function bboxOfGeometry(geometry) {
   return box;
 }
 
-export function createMap({ districts, outline, places, skipIntro = false, onPlace, onDistrict }) {
+export function createMap({ districts, outline, places, state = "ap", skipIntro = false, onPlace, onDistrict }) {
   const map = new maplibregl.Map({
     container: "map",
     style: buildStyle({ districts, outline, places }),
@@ -750,11 +750,11 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
       return;
     }
     whenReady(() => {
+      // Telangana needs closer 3D zoom than Andhra Pradesh.
+      const zoom3D = state === "ts" ? 16 : 14;
       const options = {
         center: [lng, lat],
-        // Moderate 3D zoom — close enough to see the landmark but pulled back
-        // so the surrounding area stays in frame. Same for AP and Telangana.
-        zoom: 14,
+        zoom: zoom3D,
         pitch: 45,
         bearing: -20,
       };

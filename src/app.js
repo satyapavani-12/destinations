@@ -237,6 +237,7 @@ async function boot() {
         districts,
         outline,
         places: placesToGeoJSON(data),
+        state,
         skipIntro: Boolean(window.location.hash),
         onPlace: (id) => (id ? selectPlace(id, { fly: true }) : clearPlace()),
         onDistrict: (id) => selectDistrict(id),
