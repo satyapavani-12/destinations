@@ -1272,11 +1272,11 @@
           "nameTe": "బిర్లా మందిరం, హైదరాబాదు",
           "districtId": "hyderabad",
           "coords": [
-            78.4,
-            17.38
+            78.4690601,
+            17.4062367
           ],
           "precision": "exact",
-          "coordsSource": "wikidata",
+          "coordsSource": "google-maps",
           "category": "temple",
           "blurb": "Birla Mandir is a Hindu temple built on a 280 feet (85 m) high hillock called Naubath Pahad 13 acres (53,000 m2) plot in Hyderabad, Telangana, India. Naubat Pahad which was once also known as Band Rock so called because long ago all official communications from Mughals to the Nizams were proclaimed from this hill accompanied by music.",
           "blurbTe": null,
