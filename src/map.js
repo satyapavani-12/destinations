@@ -752,10 +752,9 @@ export function createMap({ districts, outline, places, skipIntro = false, onPla
     whenReady(() => {
       const options = {
         center: [lng, lat],
-        // 3D view always zooms close regardless of coordinate precision:
-        // precision matters for 2D context, but 3D is a dramatic close-up.
-        zoom: 15.2,
-        pitch: 68,
+        // Closer 3D zoom for a dramatic close-up on the landmark.
+        zoom: 17,
+        pitch: 72,
         bearing: -20,
       };
       if (reducedMotion) map.jumpTo(options);
