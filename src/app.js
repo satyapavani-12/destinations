@@ -282,12 +282,16 @@ async function boot() {
   // --------------------------------------------------------------- 3D view
   $("place-3d")?.addEventListener("click", () => {
     const place = currentPlaceId ? ui.getPlace(currentPlaceId) : null;
-    if (place) mapApi.flyToPlace3D(place);
+    if (place) {
+      is3DView = true;
+      mapApi.flyToPlace3D(place);
+    }
   });
 
   // ------------------------------------------------------------- routing
   let currentPlaceId = null;
   let currentDistrictId = null;
+  let is3DView = false;
   let searchTimer = 0;
 
   function writeHash(value, { push = true } = {}) {
@@ -302,7 +306,13 @@ async function boot() {
     currentPlaceId = id;
     ui.renderCard(id);
     ui.closeRail();
-    if (fly) mapApi.flyToPlace(place);
+    if (fly) {
+      // Stay in 3D view (close zoom, high pitch) when clicking places while
+      // in 3D view; otherwise use the normal 2D-style fly so the user doesn't
+      // zoom back out when switching locations.
+      if (is3DView) mapApi.flyToPlace3D(place);
+      else mapApi.flyToPlace(place);
+    }
     mapApi?.setSelectedPlace(id);
     if (!fromRoute) writeHash(`/place/${id}`);
     const district = ui.getDistrict(place.districtId);
@@ -315,6 +325,7 @@ async function boot() {
   function clearPlace() {
     if (!currentPlaceId) return;
     currentPlaceId = null;
+    is3DView = false;
     ui.hideCard();
     mapApi?.setSelectedPlace(null);
     writeHash("", { push: false });
@@ -323,6 +334,7 @@ async function boot() {
   function selectDistrict(id, { fromRoute = false } = {}) {
     const district = ui.getDistrict(id);
     if (!district) return;
+    is3DView = false;
     // Toggle: if clicking the already-active district, clear selection
     if (currentDistrictId === id) {
       currentDistrictId = null;
